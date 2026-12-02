@@ -40,6 +40,16 @@
   }
   const verdict = (v) => `<span class="verdict v${v}">${v > 0 ? "FRIEND" : v < 0 ? "FOE" : "–"}</span>`;
 
+  /* ---------------------------------------------------------- human spot-check (if one has been done) */
+  const H = D.human_check;
+  if (H) {
+    const pct = (v) => Math.round(v * 100) + "%";
+    document.getElementById("humanCheck").textContent =
+      `A human then labelled ${H.n} of the test sentences blind. They agreed with the AI's label ${pct(H.agreement)} of the time (Cohen's κ = ${H.kappa.toFixed(2)}). On the human labels, the loud list is right ${pct(H.loud.accuracy)} of the time, against ${pct(H.loud.baseline)} for always answering "neither".`;
+    document.getElementById("humanLimit").textContent =
+      `A human spot-check of ${H.n} sentences agreed with the AI's labels ${pct(H.agreement)} of the time (κ = ${H.kappa.toFixed(2)}), but the rest of the labels are still single-annotator.`;
+  }
+
   /* ---------------------------------------------------------- lexicons */
   function lex(el, L) {
     el.innerHTML = Object.entries(L).map(([cat, ws]) =>

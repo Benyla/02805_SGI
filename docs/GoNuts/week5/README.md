@@ -26,7 +26,7 @@ Run: `python docs/GoNuts/week5/build.py` (about 30 s; needs networkx and numpy).
 
 - 1,516 of 1,784 links (85%) have a sentence naming the target. There are 6,388 concordance lines after dropping 88 roster sentences.
 - **Loud** list (verbs and nouns, ±10 tokens): 448 friendly and 272 hostile pairs. **Strict** list (relationship nouns, ±4 tokens): 184 friendly and 27 hostile.
-- **Held-out test (100 random sentences):** the loud list is right on 59%, and answering "neither" every time gets 58%. Its FRIEND calls are right 6/14 and its FOE calls 9/25. Pooled over all 210 labels, which mixes in tuning sets, FRIEND is right 65% and FOE 35%.
+- **Held-out test (100 random sentences):** the loud list is right on 66%, and answering "neither" every time gets 58%. Its FRIEND calls are right 9/14 and its FOE calls 11/25. Pooled over all 210 labels, which mixes in tuning sets, FRIEND is right 71% and FOE 39%.
 - **Friend of a friend is a friend: likely.** Loud list: 81% vs 62% under the plain shuffle and 64% under the community-aware shuffle (p < 0.001). Strict list: 97% vs 90% community-aware, p ≈ 0.10 (26 triangles).
 - **Friend of my enemy:** loud 56% vs 63% community-aware, p ≈ 0.05. This is the direction balance predicts.
 - **Enemy of my enemy:** not answerable. The loud list's FOE calls are mostly wrong, and the strict list has only 4 such cases.
@@ -53,6 +53,17 @@ Run: `python docs/GoNuts/week5/build.py` (about 30 s; needs networkx and numpy).
   - The strict list's own held-out failure to beat the baseline is now stated.
   - Friend-of-enemy is marked as one of six cells tested.
   - Game buttons lock after an answer, and same-name pairs are flagged.
+
+## Label transcription fix (found by the spot-check page)
+
+- Building `spotcheck.html` showed that 16 of the 100 test labels in `handlabels.tsv` didn't match the labels written down while reading the sentences. Three were transposed around position 42, and positions 80–99 were shifted by one when the list was typed out.
+- They were restored from the original per-sentence notes, and the 50 dev and 60 strict labels were checked and were correct.
+- **Effect:** the loud list's held-out accuracy is 66%, not 59%, against a 58% baseline. FRIEND precision is 9/14, and FOE precision is 11/25.
+- The post's claim that the list "does no better than saying nothing" was wrong and has been rewritten: it beats the baseline, but only by a few points. The balance results don't use the test labels and are unchanged.
+
+## Human spot-check
+
+`spotcheck.html` (built by `make_spotcheck.py`) is a blind click-through of 30 random test sentences that works offline. It downloads `handlabels_human.tsv`. Put that file here and rerun `build.py`, and the post reports human–AI agreement (and Cohen's κ) and scores the word lists against the human labels.
 
 ## Missing / could be better
 

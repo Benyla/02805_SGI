@@ -375,6 +375,28 @@ def main():
                          "loud": li["pred"], "strict": si["pred"],
                          "cues": sorted(set(li["cues"]) | set(si["cues"])), "set": k})
 
+    # ------------------------------------------------ human spot-check of the AI labels (optional)
+    human = None
+    hpath = HERE / "handlabels_human.tsv"
+    if hpath.exists():
+        ai = {}
+        for l in open(HERE / "handlabels.tsv", encoding="utf-8"):
+            if not l.startswith("source\t") and l.strip():
+                a, b, g, s_ = l.rstrip("\n").split("\t")[:4]
+                ai[s_] = int(g)
+        pairs_h = []
+        for l in open(hpath, encoding="utf-8"):
+            if not l.startswith("source\t") and l.strip():
+                a, b, g, s_ = l.rstrip("\n").split("\t")[:4]
+                if s_ in ai and g.strip() in ("-1", "0", "1"):
+                    pairs_h.append((int(g), ai[s_]))
+        if pairs_h:
+            n_h = len(pairs_h)
+            po = sum(h == a for h, a in pairs_h) / n_h
+            pe = sum((sum(h == c for h, _ in pairs_h) / n_h) * (sum(a == c for _, a in pairs_h) / n_h) for c in (-1, 0, 1))
+            human = {"n": n_h, "agreement": po, "kappa": (po - pe) / (1 - pe) if pe < 1 else 1.0,
+                     "loud": score_file(hpath, "loud")[0], "strict": score_file(hpath, "strict")[0]}
+
     # ------------------------------------------------ what the cues are (loud)
     cue_count = {c: collections.Counter() for c in CATS_V1}
     for r in rows:
@@ -419,7 +441,7 @@ def main():
             "communities": len(comm), "modularity": float(nx.community.modularity(U, comm)),
             "labelled": len(game),
         },
-        "results": results, "validation": validation, "pooled": pooled,
+        "results": results, "validation": validation, "pooled": pooled, "human_check": human,
         "top_cues": top_cues, "false_hostile": false_hostile.most_common(10),
         "lexicon": {"loud": {c: sorted(w) for c, w in CATS_V1.items()},
                     "strict": {c: sorted(w) for c, w in CATS_V2.items()}},
