@@ -101,12 +101,23 @@
   /* ---------------------------------------------------------- validation table */
   const P = D.pooled;
   const pct = (v) => (v == null ? "–" : Math.round(v * 100) + "%");
+  const ci = (c) => (c ? `<span class="muted" style="font-size:12px">${Math.round(c[0] * 100)}–${Math.round(c[1] * 100)}%</span>` : "");
+  const frac = (k, n, c) => (n ? `<b>${k}/${n}</b> ${ci(c)}` : "–");
+  const setName = { dev: "dev (tuning)", test: "test (held out)", strict_sample: "strict sample (tuning)" };
+  const vrows = [];
+  for (const inst of ["loud", "strict"]) {
+    for (const k of ["dev", "test", "strict_sample"]) {
+      const v = D.validation[inst][k];
+      if (!v) continue;
+      const key = (inst === "loud" && k === "test");
+      vrows.push(`<tr${key ? ' style="background:#fff3b0"' : ""}><td class="l"><b style="color:${inst === "loud" ? FOE : FRIEND}">${inst}</b> · ${setName[k]}</td><td>${v.n}</td>` +
+        `<td><b>${pct(v.accuracy)}</b></td><td>${pct(v.baseline)}</td><td>${frac(v.pos_right, v.pos_n, v.precision_pos_ci)}</td><td>${frac(v.neg_right, v.neg_n, v.precision_neg_ci)}</td></tr>`);
+    }
+  }
   document.getElementById("vtable").innerHTML = `
-    <thead><tr><th class="l">When the list says…</th><th>Loud: right</th><th>Loud: says it</th><th>Strict: right</th><th>Strict: says it</th></tr></thead>
-    <tbody>
-      <tr><td class="l"><span class="verdict v1">FRIEND</span></td><td><b>${pct(P.loud.precision_pos)}</b></td><td>${P.loud.n_pos}×</td><td><b>${pct(P.strict.precision_pos)}</b></td><td>${P.strict.n_pos}×</td></tr>
-      <tr><td class="l"><span class="verdict v-1">FOE</span></td><td><b>${pct(P.loud.precision_neg)}</b></td><td>${P.loud.n_neg}×</td><td><b>${pct(P.strict.precision_neg)}</b></td><td>${P.strict.n_neg}×</td></tr>
-      <tr><td class="l" colspan="5" style="font-size:14px">Of the loud list's ${P.loud.n_neg} FOE calls, ${P.loud.none_neg} were sentences with no relation between the two and ${P.loud.wrong_sign_neg} were actually friendly. Pooled over all ${P.loud.n} labelled sentences.</td></tr>
+    <thead><tr><th class="l">List · sample</th><th>n</th><th>accuracy</th><th>"neither" baseline</th><th><span class="verdict v1">FRIEND</span> right</th><th><span class="verdict v-1">FOE</span> right</th></tr></thead>
+    <tbody>${vrows.join("")}
+      <tr><td class="l" colspan="6" style="font-size:14px">Pooled over all ${P.loud.n} sentences, the loud list's FRIEND calls are right ${pct(P.loud.precision_pos)} of the time and its FOE calls ${pct(P.loud.precision_neg)}. Of its ${P.loud.n_neg} FOE calls, ${P.loud.none_neg} had no relation between the two and ${P.loud.wrong_sign_neg} were actually friendly. Pooling mixes tuning and held-out sentences, so treat the highlighted row as the honest one.</td></tr>
     </tbody>`;
   document.getElementById("falseHostile").innerHTML = D.false_hostile.slice(0, 6).map(([w, n]) => `<span class="chip foe">${esc(w)}</span>`).join(" ");
   document.getElementById("pppTop").textContent = D.results.loud.ppp_top.slice(1, 6).map((d) => `${d.name.replace(/\s*\(.*\)$/, "")} ${d.n}`).join(", ");
@@ -136,17 +147,22 @@
         .text(long + (W < 560 ? "" : ` (${short})`));
     });
     const g = svg.selectAll("g.row").data(rows).join("g").attr("class", "row").attr("transform", (r) => `translate(0,${y(r)})`);
-    g.append("text").attr("x", 4).attr("dy", "0.35em").attr("font-size", 14).attr("font-weight", 700)
-      .attr("fill", (r) => (r.inst === "loud" ? FOE : FRIEND)).text((r) => r.inst + (W < 560 ? "" : " list"));
+    const lt = g.append("text").attr("x", 4).attr("dy", "-0.1em").attr("font-size", 14).attr("font-weight", 700)
+      .attr("fill", (r) => (r.inst === "loud" ? FOE : FRIEND));
+    lt.append("tspan").text((r) => r.inst + (W < 560 ? "" : " list"));
+    lt.append("tspan").attr("x", 4).attr("dy", "1.15em").attr("font-weight", 400).attr("font-size", 12)
+      .attr("fill", C("--ink-soft")).text((r) => `n = ${r.n}`);
     g.append("line").attr("x1", left).attr("x2", W - right).attr("stroke", "#ddd");
     g.filter((r) => r.null_lo != null).append("rect").attr("x", (r) => x(r.null_lo)).attr("width", (r) => Math.max(2, x(r.null_hi) - x(r.null_lo)))
       .attr("y", -9).attr("height", 18).attr("fill", "#bdb6aa").attr("opacity", 0.75);
+    g.filter((r) => r.cnull_lo != null).append("rect").attr("x", (r) => x(r.cnull_lo)).attr("width", (r) => Math.max(2, x(r.cnull_hi) - x(r.cnull_lo)))
+      .attr("y", -13).attr("height", 26).attr("fill", "none").attr("stroke", INK).attr("stroke-width", 1.5).attr("stroke-dasharray", "4 3");
     g.filter((r) => r.p_pos != null).append("circle").attr("cx", (r) => x(r.p_pos)).attr("r", (r) => Math.max(6, Math.min(13, 3 + Math.sqrt(r.n))))
       .attr("fill", (r) => (r.inst === "loud" ? FOE : FRIEND)).attr("stroke", INK).attr("stroke-width", 2.5);
-    g.append("text").attr("x", (r) => (r.p_pos != null ? x(r.p_pos) : left) + 18).attr("dy", "-0.9em").attr("font-size", 12)
-      .attr("fill", C("--ink-soft")).text((r) => (r.p_pos == null ? "no cases" : `n = ${r.n}`));
+    g.filter((r) => r.p_pos == null).append("text").attr("x", left + 6).attr("dy", "0.35em").attr("font-size", 12)
+      .attr("fill", C("--ink-soft")).text("no cases");
     g.append("rect").attr("x", left).attr("width", W - right - left).attr("y", -rowH / 2).attr("height", rowH).attr("fill", "transparent")
-      .on("mousemove", (e, r) => tip.show(e, `<b>${r.long}</b> (${r.inst} list)<br>observed: ${r.p_pos == null ? "–" : Math.round(r.p_pos * 100) + "%"} of ${r.n} cases<br>shuffled: ${r.null_lo == null ? "–" : Math.round(r.null_lo * 100) + "–" + Math.round(r.null_hi * 100) + "%"}${r.p_value != null ? `<br>p ≈ ${r.p_value.toFixed(3)}` : ""}`))
+      .on("mousemove", (e, r) => tip.show(e, `<b>${r.long}</b> (${r.inst} list)<br>observed: ${r.p_pos == null ? "–" : Math.round(r.p_pos * 100) + "%"} of ${r.n} cases<br>all signs shuffled: ${r.null_lo == null ? "–" : Math.round(r.null_lo * 100) + "–" + Math.round(r.null_hi * 100) + "%"}${r.p_value != null ? ` (p ${GN.fmt(r.p_value, "p")})` : ""}${r.cnull_lo != null ? `<br>community-aware: ${Math.round(r.cnull_lo * 100)}–${Math.round(r.cnull_hi * 100)}% (p ${GN.fmt(r.cp_value, "p")})` : ""}`))
       .on("mouseleave", () => tip.hide());
   }
 

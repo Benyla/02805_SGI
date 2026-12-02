@@ -26,16 +26,21 @@ Run: `python docs/GoNuts/week5/build.py` (about 30 s; needs networkx and numpy).
 
 - 1,516 of 1,784 links (85%) have a sentence naming the target. There are 6,388 concordance lines after dropping 88 roster sentences.
 - **Loud** list (verbs and nouns, ±10 tokens): 448 friendly and 272 hostile pairs. **Strict** list (relationship nouns, ±4 tokens): 184 friendly and 27 hostile.
-- **Validation (pooled over 210 labelled sentences):** FRIEND calls are right 65% (loud) and 67% (strict) of the time. FOE calls are right 35% (loud) and 24% (strict). Hostile words mostly describe a fight involving a third character.
-- Loud accuracy fell from 74% on dev to 59% on test. We report the test number.
-- **Friend of a friend is a friend.** This holds under both lists: 81% vs 62% null (p < 0.001) and 97% vs 86% (p ≈ 0.04).
-- **Enemy of my enemy.** Not answerable: the loud list's enemies are mostly wrong, and the strict list has only 4 such cases.
-- **Enemies across communities.** Tentative. Both lists put fewer hostile links inside a Louvain community than the shuffles do.
+- **Held-out test (100 random sentences):** the loud list is right on 59%, and answering "neither" every time gets 58%. Its FRIEND calls are right 6/14 and its FOE calls 9/25. Pooled over all 210 labels, which mixes in tuning sets, FRIEND is right 65% and FOE 35%.
+- **Friend of a friend is a friend: likely.** Loud list: 81% vs 62% under the plain shuffle and 64% under the community-aware shuffle (p < 0.001). Strict list: 97% vs 90% community-aware, p ≈ 0.10 (26 triangles).
+- **Friend of my enemy:** loud 56% vs 63% community-aware, p ≈ 0.05. This is the direction balance predicts.
+- **Enemy of my enemy:** not answerable. The loud list's FOE calls are mostly wrong, and the strict list has only 4 such cases.
+- **Enemies across communities: tentative.** Both lists put fewer hostile links inside a Louvain community than the shuffles do.
+
+## Validation done
+
+- **Scope/soundness review (Sonnet agent).** It flagged the pooled precision overclaim, the missing baseline, the null that ignores communities, the dropped friend-of-enemy case, the undefined terms and the undisclosed labeller. All were fixed: there is now a held-out table with Wilson intervals and the "neither" baseline, a community-aware null (signs shuffled within inside/between strata), a friend-of-enemy paragraph, definitions of wedge and closing link, and a disclosure that the AI labelled the sentences.
+- **Number audit (Haiku agent).** All 44 bound numbers resolve correctly. It found three mismatches, now fixed: "two-thirds" became "nearly two-thirds", the strict-sample provenance was corrected (13 of its 60 sentences are no longer signed after the lowercase fix), and the unverifiable "twenty heroes" was removed.
 
 ## Checks done
 
-- Name matching: collisions such as "She-Hulk", "Ghost Rider" and "Captain Marvel" go to the canonical page. Bracket qualifiers such as "(Ultimate Marvel character)" are not names. "Spider-Man Noir" is not "Spider-Man".
-- Cue words must be lower case. This fixed "Lethal **Foes**", "Superior **Foes** of Spider-Man" and "Doctor **Nemesis**". The bug was found while labelling the strict sample, so strict precision is slightly optimistic. The post says so.
+- Name matching: collisions such as "She-Hulk", "Ghost Rider" and "Captain Marvel" go to the canonical page. Bracket qualifiers are not names. "Spider-Man Noir" is not "Spider-Man".
+- Cue words must be lower case. This fixed "Lethal **Foes**", "Superior **Foes** of Spider-Man" and "Doctor **Nemesis**".
 - The friend–friend–friend triangles were read: they cluster around Spider-Man (22 of 106) and the X-Men.
 - Page rendered at 1280px and 390px with `tools/check_page.cjs`: no console errors, no unbound numbers, no horizontal overflow.
 
@@ -43,5 +48,5 @@ Run: `python docs/GoNuts/week5/build.py` (about 30 s; needs networkx and numpy).
 
 - No grammar. A window can't tell who did what to whom. A dependency parse (subject/object of the cue verb) is the obvious next step but belongs to later weeks.
 - Aliases such as "Peter Parker" for Spider-Man aren't matched yet, so some edges look sentence-less.
-- Hand labels are from one annotator. There is no inter-annotator agreement.
-- Validation-agent review: see the section below once it has run.
+- **All 210 labels were made by the AI assistant** (one annotator, no agreement check). **To do for the group:** relabel `handlabels.tsv` (100 test sentences) yourselves and rerun `build.py`. The page updates automatically.
+- Signs are decided per pair by majority vote, but validation is per sentence, so pair-level accuracy is unmeasured.

@@ -221,6 +221,22 @@ def main():
             return res
 
         obs_c, obs_cl, obs_w = census(base), closing(base), within(base)
+
+        # community-aware null: shuffle signs only among links of the same kind
+        # (inside one community vs between two), so the null keeps "friends live
+        # together" and asks whether triangles add anything beyond that
+        inside = np.array([cid[a] == cid[b] for a, b in edge_list])
+        def strat_perm():
+            sg = base.copy()
+            for mask in (inside, ~inside):
+                idx = np.where(mask)[0]
+                sg[idx] = nrng.permutation(base[idx])
+            return sg
+        ncl_s = {k: [] for k in ("pp", "pn", "nn")}
+        for _ in range(N_SHUFFLE):
+            c = closing(strat_perm())
+            for k in ncl_s:
+                ncl_s[k].append(c[k][0])
         nc, ncl, nw = [], {k: [] for k in ("pp", "pn", "nn")}, []
         for _ in range(N_SHUFFLE):
             sg = nrng.permutation(base)
@@ -244,6 +260,13 @@ def main():
                         "null_hi": float(np.percentile(arr, 97.5)) if len(arr) else None,
                         "p_value": (float((np.sum(np.abs(arr - mu) >= abs(p - mu)) + 1) / (len(arr) + 1))
                                     if den and len(arr) else None)}
+            a2 = np.array(ncl_s[k], float)
+            a2 = a2[~np.isnan(a2)]
+            if len(a2) and den:
+                m2 = float(a2.mean())
+                close[k].update({"cnull_mean": m2, "cnull_lo": float(np.percentile(a2, 2.5)),
+                                 "cnull_hi": float(np.percentile(a2, 97.5)),
+                                 "cp_value": float((np.sum(np.abs(a2 - m2) >= abs(p - m2)) + 1) / (len(a2) + 1))})
         tot = obs_c.sum()
         bal_null = (nc[:, 0] + nc[:, 2]) / np.maximum(nc.sum(1), 1)
         nw = np.array(nw, float)
@@ -303,7 +326,21 @@ def main():
         def rec(c):
             t = sum(v for (g, pp), v in conf.items() if g == c)
             return conf[(c, c)] / t if t else None
+        def wilson(k, m, z=1.96):
+            if not m:
+                return None
+            p = k / m
+            d = 1 + z * z / m
+            c = (p + z * z / (2 * m)) / d
+            h = z * np.sqrt(p * (1 - p) / m + z * z / (4 * m * m)) / d
+            return [float(c - h), float(c + h)]
+        pp_n = sum(v for (g, p), v in conf.items() if p == 1)
+        pn_n = sum(v for (g, p), v in conf.items() if p == -1)
+        gold_counts = [sum(v for (g, p), v in conf.items() if g == c) for c in (-1, 0, 1)]
         return {"n": n, "accuracy": sum(conf[(c, c)] for c in (-1, 0, 1)) / n,
+                "baseline": max(gold_counts) / n, "baseline_label": ["foe", "neither", "friend"][int(np.argmax(gold_counts))],
+                "pos_right": conf[(1, 1)], "pos_n": pp_n, "neg_right": conf[(-1, -1)], "neg_n": pn_n,
+                "precision_pos_ci": wilson(conf[(1, 1)], pp_n), "precision_neg_ci": wilson(conf[(-1, -1)], pn_n),
                 "precision_neg": prec(-1), "recall_neg": rec(-1),
                 "precision_pos": prec(1), "recall_pos": rec(1),
                 "pred_neg": sum(v for (g, p), v in conf.items() if p == -1),
@@ -394,7 +431,7 @@ def main():
     for inst, r in results.items():
         print(inst, "+", r["pos"], "−", r["neg"], "triangles", r["triangles"],
               {k: (v["p_pos"] and round(v["p_pos"], 3), v["n"], v["null_mean"] and round(v["null_mean"], 3),
-                   v["p_value"]) for k, v in r["closing"].items()},
+                   v["p_value"], v.get("cnull_mean") and round(v["cnull_mean"], 3), v.get("cp_value")) for k, v in r["closing"].items()},
               "within_neg", round(r["community"]["within_neg"], 3),
               (round(r["community"]["null_neg_lo"], 3), round(r["community"]["null_neg_hi"], 3)))
     for inst, v in pooled.items():
