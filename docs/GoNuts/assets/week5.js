@@ -45,9 +45,9 @@
   if (H) {
     const pct = (v) => Math.round(v * 100) + "%";
     document.getElementById("humanCheck").textContent =
-      `A human then labelled ${H.n} of the test sentences blind. They agreed with the AI's label ${pct(H.agreement)} of the time (Cohen's κ = ${H.kappa.toFixed(2)}). On the human labels, the loud list is right ${pct(H.loud.accuracy)} of the time, against ${pct(H.loud.baseline)} for always answering "neither".`;
+      `A second annotator then labelled ${H.n} of the test sentences blind. They agreed with the original labels ${pct(H.agreement)} of the time (Cohen's κ = ${H.kappa.toFixed(2)}). On the second annotator's labels, the loud list is right ${pct(H.loud.accuracy)} of the time, against ${pct(H.loud.baseline)} for always answering "neither".`;
     document.getElementById("humanLimit").textContent =
-      `A human spot-check of ${H.n} sentences agreed with the AI's labels ${pct(H.agreement)} of the time (κ = ${H.kappa.toFixed(2)}), but the rest of the labels are still single-annotator.`;
+      `A blind second annotator's spot-check of ${H.n} sentences agreed with the original labels ${pct(H.agreement)} of the time (κ = ${H.kappa.toFixed(2)}), but the rest of the labels are still single-annotator.`;
   }
 
   /* ---------------------------------------------------------- lexicons */

@@ -44,7 +44,7 @@
 <body>
 <main class="wrap">
   <h1>Frenemies · spot-check</h1>
-  <p class="intro">You're checking labels the AI made for week 5. Each sentence comes from a Marvel Wikipedia page and names two characters. Decide what the <b>sentence</b> says the first character is to the second. The AI's answer stays hidden until you're done, so you label blind. Your answers are saved in this browser as you go.</p>
+  <p class="intro">You're checking the existing labels for week 5. Each sentence comes from a Marvel Wikipedia page and names two characters. Decide what the <b>sentence</b> says the first character is to the second. The existing label stays hidden until you're done, so you label blind. Your answers are saved in this browser as you go.</p>
   <p class="guide"><b>Friend</b>: allies, teammates, partners, family, romance, helping or rescuing. <b>Foe</b>: fighting, enemies, rivals, attacking, kidnapping. <b>Neither</b>: no relation between the two (a video game, a film credit, publication history, a different character's fight), or genuinely mixed ("an adversary who became an ally").</p>
 
   <section class="panel" id="labeller">
@@ -64,11 +64,11 @@
   </section>
 
   <section class="panel" id="done" hidden>
-    <h2 style="margin:0 0 6px">Done: here's how you and the AI compare</h2>
+    <h2 style="margin:0 0 6px">Done: here's how you and the existing labels compare</h2>
     <p><span class="big" id="agree"></span> agreement on <span id="n"></span> sentences · Cohen's κ = <b id="kappa"></b></p>
     <p class="hint">κ corrects for agreeing by chance: about 0.4–0.6 is moderate, and above 0.6 is substantial.</p>
     <p><button id="download">Download handlabels_human.tsv</button></p>
-    <p class="hint">Save the file as <code>docs/GoNuts/week5/handlabels_human.tsv</code> and run <code>python docs/GoNuts/week5/build.py</code>. The week 5 post will then show your agreement with the AI and score the word lists against your labels.</p>
+    <p class="hint">Save the file as <code>docs/GoNuts/week5/handlabels_human.tsv</code> and run <code>python docs/GoNuts/week5/build.py</code>. The week 5 post will then show your agreement with the existing labels and score the word lists against yours.</p>
     <h3>Where you disagreed</h3>
     <table id="diff"></table>
     <div class="nav"><button id="review">‹ Review my answers</button></div>
@@ -135,7 +135,7 @@
     document.getElementById("kappa").textContent = kappa(pairs).toFixed(2);
     const rows = DATA.map((d, j) => ({ d, h: answers[j] })).filter((r) => r.h !== r.d.ai);
     document.getElementById("diff").innerHTML = rows.length
-      ? `<tr><th>you</th><th>AI</th><th>sentence</th></tr>` + rows.map((r) => `<tr><td>${lab(r.h)}</td><td>${lab(r.d.ai)}</td><td><b>${esc(base(r.d.an))} → ${esc(base(r.d.bn))}</b>: ${mark(r.d.s, [r.d.an, r.d.bn])}</td></tr>`).join("")
+      ? `<tr><th>you</th><th>existing</th><th>sentence</th></tr>` + rows.map((r) => `<tr><td>${lab(r.h)}</td><td>${lab(r.d.ai)}</td><td><b>${esc(base(r.d.an))} → ${esc(base(r.d.bn))}</b>: ${mark(r.d.s, [r.d.an, r.d.bn])}</td></tr>`).join("")
       : `<tr><td>None. You agreed on every sentence.</td></tr>`;
   }
   document.querySelectorAll(".choices button").forEach((b) => b.addEventListener("click", () => answer(+b.dataset.v)));
