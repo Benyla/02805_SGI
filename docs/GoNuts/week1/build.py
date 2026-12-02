@@ -301,7 +301,6 @@ def main():
     print("ret_how", ret_how.most_common(8))
     print("hubs", [(h["name"], h["in"], h["prose"], round(h["nav_share"], 2), h["rank_prose"]) for h in hubs[:10]])
     print("risers", out["risers"]); print("fallers", out["fallers"])
-    print("nav sources", out["nav_sources"])
     print("found today", snap_found, len(E), "new today", len(new_today))
     print("drift", drift); print("html check", html_check)
 

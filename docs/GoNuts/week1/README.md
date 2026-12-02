@@ -10,7 +10,7 @@ Every wiki-link is a letter from one page to another, and only 39% get an answer
 
 | File | What |
 |---|---|
-| `crawl.py` | Rendered-HTML crawl of the snapshot revisions (rate-limited; about 200 pages cached, used for the prose-link check) |
+| `crawl.py` | Rendered-HTML crawl of the snapshot revisions (rate-limited, ran in the background; 300 of 303 pages cached, used for the prose-link check) |
 | `../tools/fetch_wikitext.py` | Batched API fetch: today's wikitext, templates per page, navbox wikitext, redirects, snapshot-revision wikitext for 42 pages |
 | `build.py` | Classifies every snapshot link by location (lead / body / infobox / see also / gone), reciprocity by location with a configuration-model expectation and a namesake control, the lead "address book", hubs with and without template links, snapshot re-derivation, drift and merged pages |
 | `sender.json` | Everything the page reads |
@@ -23,7 +23,7 @@ Run: `python docs/GoNuts/week1/build.py` (a few seconds; needs the fetched files
 - **Where links are written:** 1,784 links: lead 172, body 1,423, infobox 16, see also 8, gone 165.
 - **Lead links are returned 81% of the time, body links 35%.** Degrees alone predict 9% and 6%. With namesake pairs removed it is 81% vs 34%. In 74 cases the reply is also in the lead.
 - **Spider-Man is named in 21 other pages' leads**, more than the next three combined. He receives 106 links and sends 9.
-- **Snapshot re-derived:** the snapshot-revision wikitext of 42 pages reproduces 248/248 course links. Conversely, the 248 links written in that text include 0 the course lacks. The snapshot is exactly the article wikitext's links, with navboxes excluded. Including navboxes would add 12,062 links (7.8× denser). All prose links checked against rendered HTML for about 200 pages are confirmed (see `html_check` in the JSON).
+- **Snapshot re-derived:** the snapshot-revision wikitext of 42 pages reproduces 248/248 course links. Conversely, the 248 links written in that text include 0 the course lacks. The snapshot is exactly the article wikitext's links, with navboxes excluded. Including navboxes would add 12,062 links (7.8× denser). All 1,589 prose links on the 300 crawled pages are confirmed against the rendered snapshot HTML.
 - **Drift since August:** 1,619 links are still written in the page text, 45 survive only in a navigation template, and 120 have vanished. 21 of 303 characters no longer have a page (redirects after merges or deletion discussions; all of Strikeforce: Morituri). Their pages account for 76 of the 165 links no longer in the text. Only 17 new links appeared.
 
 ## Checks done
