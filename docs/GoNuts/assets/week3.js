@@ -19,6 +19,10 @@
     <div class="meta">degree ${c.deg} · ${c.n_teams} team${c.n_teams === 1 ? "" : "s"}</div>
     <div style="margin-top:4px"><b>Links to:</b> ${c.nbr_top.slice(0, 5).map((n) => esc(short(n))).join(", ")}</div></div>`).join("");
   $("maxDetach").textContent = d3.max(D.top_z, (c) => c.detached);
+  document.querySelectorAll("[data-who]").forEach((el) => {
+    const c = D.chars.find((ch) => ch.name.startsWith(el.dataset.who));
+    el.textContent = !c ? "–" : el.dataset.f === "z" ? c.z.toFixed(1) : c[el.dataset.f];
+  });
 
   /* broker scatter */
   function drawBroker() {
@@ -40,13 +44,15 @@
       .on("mouseleave", () => tip.hide());
     const placed = [];
     const lab = D.top_z.slice(0, W < 560 ? 5 : 10).filter((d) => {
-      const bx = x(d.deg) + 8, by = y(d.bt) - 9, bw = short(d.name).length * 7, bh = 14;
-      if (bx + bw > W) return false;
+      const bw = short(d.name).length * 8, bh = 14;
+      d._left = x(d.deg) + 8 + bw > W - 4;
+      const bx = d._left ? x(d.deg) - 8 - bw : x(d.deg) + 8, by = y(d.bt) - 9;
       if (placed.some((p) => bx < p[0] + p[2] && bx + bw > p[0] && by < p[1] + p[3] && by + bh > p[1])) return false;
       placed.push([bx, by, bw, bh]);
       return true;
     });
-    svg.append("g").selectAll("text").data(lab).join("text").attr("x", (d) => x(d.deg) + 8).attr("y", (d) => y(d.bt) + 4)
+    svg.append("g").selectAll("text").data(lab).join("text").attr("x", (d) => (d._left ? x(d.deg) - 8 : x(d.deg) + 8)).attr("y", (d) => y(d.bt) + 4)
+      .attr("text-anchor", (d) => (d._left ? "end" : "start"))
       .attr("font", "700 13px Barlow Condensed").attr("fill", INK).attr("paint-order", "stroke").attr("stroke", "#fff").attr("stroke-width", 3)
       .text((d) => short(d.name));
   }
@@ -85,7 +91,7 @@
     const host = $("figMetro");
     host.innerHTML = "";
     const lines = D.lines, st = D.stations;
-    const colW = 17, rowH = 32, m = { l: 240, r: 20, t: 110, b: 16 };
+    const colW = 17, rowH = 32, m = { l: 240, r: 20, t: 120, b: 16 };
     const W = Math.max(GN.width(host.parentElement, 300), m.l + st.length * colW + m.r);
     const H = m.t + lines.length * rowH + m.b;
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("width", W).attr("height", H).attr("role", "img");
@@ -110,7 +116,7 @@
       ys.forEach((yy) => g.append("circle").attr("cx", xOf(j)).attr("cy", yy).attr("r", 5.5)
         .attr("fill", stationColour === "z" ? sc(s) : sc(s.deg)).attr("stroke", INK).attr("stroke-width", 1.5));
       g.append("rect").attr("x", xOf(j) - colW / 2).attr("width", colW).attr("y", m.t - 4).attr("height", H - m.t).attr("fill", "transparent");
-      if (j < 24) svg.append("text").attr("transform", `translate(${xOf(j) + 4},${m.t - 8}) rotate(-60)`).attr("font", "600 12px Barlow").attr("fill", INK).text(short(s.name));
+      if (j < 24) svg.append("text").attr("transform", `translate(${xOf(j) + 4},${m.t - 8}) rotate(-60)`).attr("font", "600 12px Barlow").attr("fill", INK).text(s.name.replace(/\s*\(.*\)$/, ""));
     });
   }
   document.querySelectorAll("[data-sc]").forEach((b) => b.addEventListener("click", () => {
@@ -136,9 +142,15 @@
     keys.forEach((k, i) => {
       svg.append("path").attr("d", d3.line().x((d, j) => x(j)).y((d) => y(d))(D.curves[k])).attr("fill", "none").attr("stroke", cols[k]).attr("stroke-width", k === "random" ? 2 : 3)
         .attr("stroke-dasharray", k === "random" ? "5 4" : null);
-      const last = D.curves[k][n];
-      if (W >= 560) svg.append("text").attr("x", W - m.r + 6).attr("y", y(last) + 4 + (k === "betweenness" ? -8 : k === "degree" ? 6 : k === "teams" ? -2 : 0)).attr("font", "700 13px Barlow Condensed").attr("fill", cols[k]).text(k);
     });
+    if (W >= 560) {
+      const labs = keys.map((k) => ({ k, y: y(D.curves[k][n]) })).sort((a, b) => a.y - b.y);
+      for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 15) labs[i].y = labs[i - 1].y + 15;
+      labs.forEach((l) => {
+        svg.append("line").attr("x1", x(n)).attr("x2", W - m.r + 4).attr("y1", y(D.curves[l.k][n])).attr("y2", l.y).attr("stroke", cols[l.k]).attr("stroke-width", 1);
+        svg.append("text").attr("x", W - m.r + 6).attr("y", l.y + 4).attr("font", "700 13px Barlow Condensed").attr("fill", cols[l.k]).text(l.k);
+      });
+    }
     if (W < 560) {
       const lg = svg.append("g").attr("transform", `translate(${m.l + 6},${m.t + 6})`);
       keys.forEach((k, i) => lg.append("text").attr("y", i * 15).attr("font", "700 12px Barlow Condensed").attr("fill", cols[k]).text(k));

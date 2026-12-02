@@ -60,9 +60,9 @@ def main():
     null = {k: [] for k in order}
     for i in range(N_NULL):
         R = gc.copy()
-        nx.double_edge_swap(R, nswap=10 * R.number_of_edges(), max_tries=10 ** 7, seed=int(rng.integers(1e9)))
-        if not nx.is_connected(R):
-            R = R.subgraph(max(nx.connected_components(R), key=len)).copy()
+        # connected swaps: every rewired copy keeps all 277 characters in one component,
+        # so its betweenness is on the same footing as the observed one
+        nx.connected_double_edge_swap(R, nswap=5 * R.number_of_edges(), seed=int(rng.integers(1e9)))
         b = nx.betweenness_centrality(R, normalized=True)
         for k in order:
             null[k].append(b.get(k, 0.0))
@@ -108,7 +108,8 @@ def main():
         nulls.append(np.mean([bool(perm[a] & perm[b]) for a, b in boxed_edges]))
     nulls = np.array(nulls)
     homophily = {"edges": len(boxed_edges), "observed": float(obs_share), "null_mean": float(nulls.mean()),
-                 "null_hi": float(np.percentile(nulls, 97.5)), "ratio": float(obs_share / nulls.mean())}
+                 "null_hi": float(np.percentile(nulls, 97.5)), "null_max": float(nulls.max()),
+                 "ratio": float(obs_share / nulls.mean())}
     # linked pairs that share NO team: who are the cross-team links?
 
     # ---------------------------------------------------- 4. removal attack
