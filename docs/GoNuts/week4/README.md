@@ -48,6 +48,16 @@ Run: `python docs/GoNuts/week4/build.py` (about 10 s, needs the `.venv` with inf
 - Every traveller story on the page was checked against `pulled_by` in the JSON.
 - Rendered at 1280px and 390px: no errors, no unbound numbers, no overflow.
 
+## Final validation round (Sonnet agent: brief, soundness, UI in headless Chrome)
+
+- **Brief and UI pass.** The earlier fixes were verified in code and JSON, and every control works.
+- **Fixed after the round:**
+  - The traveller list showed only 12 cards in JSON order, so the named stories (Plethon, Bessarion, Maritain…) weren't visible. Story travellers now come first, with a "show all N" button.
+  - The al-Afghani/Abduh pull is now stated accurately ("each other and Al-Farabi, Al-Ghazali, Avicenna").
+  - The jury-figure caption now says Infomap is a default-seed run and that the null covers Louvain only.
+  - "Close to one variable" was softened to "overlap heavily", and a not-like-for-like note was added to the 19th-century comparison.
+  - Phone map labels have a halo and show the row size.
+
 ## Missing / could be better
 
 - Movement labels cover only 23% of philosophers, mostly modern Western ones.

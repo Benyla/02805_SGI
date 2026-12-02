@@ -152,7 +152,9 @@ def main():
     stop = set(ENGLISH_STOP_WORDS) | FEM | MASC | {"she's", "he's", "she'd", "he'd", "she'll", "he'll"}
 
     def content_tokens(text):
-        return [w for w in (t.lower() for t in tokens(text)) if w not in stop and w not in names and len(w) > 2]
+        # contractions ("it's", "she's", "character's") are dropped: they leak pronouns and possessives
+        return [w for w in (t.lower() for t in tokens(text))
+                if w not in stop and w not in names and len(w) > 2 and "'" not in w and "’" not in w]
 
     doc = {k: content_tokens(P[k]) for k in ids}
 

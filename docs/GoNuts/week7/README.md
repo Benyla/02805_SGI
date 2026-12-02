@@ -29,7 +29,7 @@ If the Hugging Face download fails with a 401, an expired token on the machine i
   - Embeddings: AUC 0.81 but only 29% precision@1,434.
   - Co-mentions on third pages: AUC 0.59.
 - **NER can't see superheroes.** When it finds one of the characters it labels it PERSON 47% of the time and ORG 34% (Hulk, Wolverine, Cyclops, Spider-Man…). Only 19% of PERSON spans resolve to one of the 303; the most common unresolved ones are first names (Peter, Jean, Betsy, Wanda).
-- **The future.** 14 links were added between Aug and Dec 2026. Their median percentile among unlinked pairs is 99% under dictionary mentions (64% in the top 10%), 84% under embeddings and 50% under third-page co-mentions.
+- **The future.** 14 links were added between Aug and Dec 2026. In the August text, 10 of them joined characters whose pages already named each other, and 4 were invisible to names. The median percentile is about 99% under dictionary mentions, but one mention already reaches the top 1%. It is 84% under embeddings and 50% under third-page co-mentions.
 - **Shadow-only pairs.** Some are genuinely unlinked relationships (Phil Urich ↔ Spider-Man), some were linked later (Hellion → Wolverine), and some are credits or titles.
 
 ## Checks done
@@ -39,9 +39,17 @@ If the Hugging Face download fails with a 401, an expired token on the machine i
 - Embedding neighbours match the course's examples (Storm → Emma Frost, Jean Grey; Doctor Strange → Doctor Druid, Jericho Drumm).
 - Rendered at 1280px and 390px: no errors, no unbound numbers, no overflow.
 
+## Final validation round (Sonnet agent: brief, soundness, UI in headless Chrome)
+
+- **Brief and UI pass.** The percentile maths, AUC and network precision/recall were confirmed. The overlay, dragging and tooltips work.
+- **Fixed after the round:**
+  - **Alias bug:** "Phoenix Force" was never matched, because the node file labels the page "Phoenix (Guardians of the Galaxy)". Each page's own title is now a top-priority alias. Results were rebuilt: dictionary AUC 0.90, recall 81%, precision 75%. 10 of the 14 post-snapshot links were already named in August.
+  - The future claim now leads with that count instead of the inflated median (one mention puts a pair in the top 1%).
+  - The Rockslide note was corrected, and the redirect/infobox date leak is stated.
+  - The overlay defaults to "only the differences" so it's no longer an amber hairball. Tooltips are per signal, and the median bar no longer blocks the dots.
+
 ## Missing / could be better
 
 - The dictionary uses Wikipedia's own names, so it isn't independent of the links it rebuilds.
 - No coreference resolution.
 - The future test has only 14 links.
-- Validation-agent review: done in the final parallel round (see GoNuts/README.md).

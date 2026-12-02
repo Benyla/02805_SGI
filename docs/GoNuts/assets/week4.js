@@ -62,9 +62,10 @@
       const g = svg.append("g").attr("transform", `translate(0,${y0})`).style("cursor", "pointer").on("click", () => panel(c));
       g.append("rect").attr("x", 0).attr("width", W).attr("height", rowH).attr("fill", selected === c.id ? "rgba(180,138,44,.13)" : i % 2 ? "rgba(255,255,255,.25)" : "transparent");
       const lx = narrow ? 6 : 4, ly = narrow ? 13 : rowH / 2 - 4;
-      g.append("text").attr("x", lx).attr("y", ly).attr("font", "700 14px Cinzel").attr("fill", RUB).text(`${c.hub}'s row`);
+      g.append("text").attr("x", lx).attr("y", ly).style("font", "700 14px Cinzel").attr("fill", RUB)
+        .attr("paint-order", "stroke").attr("stroke", C("--vellum")).attr("stroke-width", 3).text(narrow ? `${c.hub}'s row · ${c.size}` : `${c.hub}'s row`);
       g.append("text").attr("x", lx + (narrow ? 0 : 0)).attr("y", ly + (narrow ? 0 : 17)).attr("dx", narrow ? `${c.hub.length * 8 + 70}px` : 0)
-        .attr("font", "italic 14px EB Garamond").attr("fill", C("--ink-soft"))
+        .style("font", "italic 14px EB Garamond").attr("fill", C("--ink-soft"))
         .text(narrow ? "" : `${READING[c.hub] || ""} · ${c.size}`);
       // median marker
       g.append("line").attr("x1", x(c.median)).attr("x2", x(c.median)).attr("y1", 6).attr("y2", rowH - 6).attr("stroke", INK).attr("stroke-width", 1.5).attr("stroke-dasharray", "2 2");
@@ -73,7 +74,7 @@
     const hash = (s) => { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return (Math.abs(h) % 1000) / 1000; };
     svg.append("g").selectAll("circle").data(nodes.filter((n) => mode !== "mov" || n.m)).join("circle")
       .attr("cx", (n) => x(Math.max(DOM[0], Math.min(DOM[DOM.length - 1], n.y))))
-      .attr("cy", (n) => m.t + rowIdx.get(n.c) * rowH + (narrow ? 22 : 8) + hash(n.id) * (rowH - (narrow ? 28 : 16)))
+      .attr("cy", (n) => m.t + rowIdx.get(n.c) * rowH + (narrow ? 26 : 8) + hash(n.id) * (rowH - (narrow ? 32 : 16)))
       .attr("r", (n) => Math.max(2.2, Math.min(7, Math.sqrt(n.d) * 0.7)))
       .attr("fill", colorOf).attr("opacity", (n) => (mode === "trav" && !travellers.has(n.id) ? 0.35 : 0.85))
       .attr("stroke", (n) => (mode === "trav" && travellers.has(n.id) ? INK : "none")).attr("stroke-width", 0.8)
@@ -117,7 +118,7 @@
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x0).tickSize(0).tickPadding(W > 520 ? 24 : 6).tickFormat((d) => D.methods[d].name))
       .selectAll("text").attr("font-size", 15).attr("font-weight", 600).attr("fill", INK);
-    svg.append("text").attr("x", m.l).attr("y", 10).attr("font", "13px EB Garamond").attr("fill", C("--ink-soft")).text("AMI");
+    svg.append("text").attr("x", m.l).attr("y", 10).style("font", "13px EB Garamond").attr("fill", C("--ink-soft")).text("AMI");
     methods.forEach((meth) => {
       juries.forEach((j) => {
         const v = D.scores[meth][j][key];
@@ -131,12 +132,12 @@
           svg.append("line").attr("x1", xx + x1.bandwidth() / 2).attr("x2", xx + x1.bandwidth() / 2).attr("y1", y(lo)).attr("y2", y(hi)).attr("stroke", INK).attr("stroke-width", 1.5);
           [lo, hi].forEach((v2) => svg.append("line").attr("x1", xx + x1.bandwidth() * 0.3).attr("x2", xx + x1.bandwidth() * 0.7).attr("y1", y(v2)).attr("y2", y(v2)).attr("stroke", INK));
         }
-        if (W > 520) svg.append("text").attr("x", xx + x1.bandwidth() / 2).attr("y", y(0) + 14).attr("text-anchor", "middle").attr("font", "12px EB Garamond").attr("fill", JC[j]).text(j);
+        if (W > 520) svg.append("text").attr("x", xx + x1.bandwidth() / 2).attr("y", y(0) + 14).attr("text-anchor", "middle").style("font", "12px EB Garamond").attr("fill", JC[j]).text(j);
       });
     });
     if (W <= 520) {
       const lg = svg.append("g").attr("transform", `translate(${m.l},${H - 10})`);
-      juries.forEach((j, i) => { lg.append("rect").attr("x", i * 80).attr("y", -9).attr("width", 10).attr("height", 10).attr("fill", JC[j]); lg.append("text").attr("x", i * 80 + 14).attr("font", "13px EB Garamond").text(j); });
+      juries.forEach((j, i) => { lg.append("rect").attr("x", i * 80).attr("y", -9).attr("width", 10).attr("height", 10).attr("fill", JC[j]); lg.append("text").attr("x", i * 80 + 14).style("font", "13px EB Garamond").text(j); });
     }
   }
   document.querySelectorAll("[data-sub]").forEach((b) => b.addEventListener("click", () => {
@@ -156,9 +157,9 @@
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(4));
     rows.forEach(([k, lab, col], i) => {
       const v = D.inside19[k].ami, yy = m.t + i * 40;
-      svg.append("text").attr("x", m.l - 8).attr("y", yy + 18).attr("text-anchor", "end").attr("font", "15px EB Garamond").attr("fill", INK).text(lab);
+      svg.append("text").attr("x", m.l - 8).attr("y", yy + 18).attr("text-anchor", "end").style("font", "15px EB Garamond").attr("fill", INK).text(lab);
       svg.append("rect").attr("x", m.l).attr("y", yy + 4).attr("width", x(v) - m.l).attr("height", 22).attr("fill", col);
-      svg.append("text").attr("x", x(v) + 6).attr("y", yy + 20).attr("font", "600 14px EB Garamond").attr("fill", INK).text(`${v.toFixed(2)}  (n=${D.inside19[k].n})`);
+      svg.append("text").attr("x", x(v) + 6).attr("y", yy + 20).style("font", "600 14px EB Garamond").attr("fill", INK).text(`${v.toFixed(2)}  (n=${D.inside19[k].n})`);
     });
   }
 
@@ -167,13 +168,26 @@
   let tfilter = "all";
   $("travFilter").innerHTML = `<span>Show travellers in:</span>` + [["all", `all rows (${D.travellers.length})`], ...groups.map(([h, v]) => [h, `${h}'s row (${v.length})`])]
     .map(([k, l]) => `<button data-tf="${esc(k)}" aria-pressed="${k === "all"}">${esc(l)}</button>`).join("");
+  // the travellers the text tells stories about come first, then the rest by distance
+  const STORY = ["Gemistos Plethon", "Bessarion", "Marsilio Ficino", "Franciscus Patricius", "Michel de Montaigne",
+    "Augustine of Hippo", "Boethius", "Pseudo-Dionysius the Areopagite", "Jacques Maritain", "Étienne Gilson",
+    "Jamal al-Din al-Afghani", "Muhammad Abduh", "Thomas More"];
+  const ranked = D.travellers.slice().sort((a, b) => {
+    const sa = STORY.indexOf(a.name), sb = STORY.indexOf(b.name);
+    return (sa < 0 ? 99 : sa) - (sb < 0 ? 99 : sb) || Math.abs(b.gap) - Math.abs(a.gap);
+  });
+  let showAll = false;
   function travList() {
-    const list = D.travellers.filter((t) => tfilter === "all" || t.comm_hub === tfilter).slice(0, 12);
+    const all = ranked.filter((t) => tfilter === "all" || t.comm_hub === tfilter);
+    const list = showAll ? all : all.slice(0, 12);
     $("travList").innerHTML = list.map((t) => `<div class="tcard"><h4>${esc(t.name)}</h4>
       <div class="gap">${t.gap < 0 ? "pulled forward" : "pulled back"} ${Math.abs(Math.round(t.gap))} years</div>
       <div>born ${yr(t.born)} · placed in <b>${esc(t.comm_hub)}'s row</b> (median ${yr(Math.round(t.comm_median))})</div>
       <div style="margin-top:4px"><i>pulled by</i> ${t.pulled_by.slice(0, 4).map((p) => `${esc(p.name)} <span class="muted">(${yr(p.born)})</span>`).join(", ")}</div>
-      <div class="muted" style="font-size:14px">${t.inside} links inside the row, ${t.outside} outside</div></div>`).join("");
+      <div class="muted" style="font-size:14px">${t.inside} links inside the row, ${t.outside} outside</div></div>`).join("") +
+      (all.length > 12 ? `<div class="tcard" style="display:grid;place-items:center"><button id="travMore" style="font:600 15px var(--body);padding:6px 14px;cursor:pointer">${showAll ? "show fewer" : `show all ${all.length}`}</button></div>` : "");
+    const more = document.getElementById("travMore");
+    if (more) more.addEventListener("click", () => { showAll = !showAll; travList(); });
   }
   $("travFilter").addEventListener("click", (e) => {
     const b = e.target.closest("[data-tf]");

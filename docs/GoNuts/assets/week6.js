@@ -53,7 +53,7 @@
     svg.append("rect").attr("x", m.l).attr("width", W - m.l - m.r).attr("y", y(0)).attr("height", H - m.b - y(0)).attr("fill", C("--m-soft")).attr("opacity", 0.35);
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 560 ? 3 : 6, "~s"));
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6));
-    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font", "12px Libre Franklin").attr("fill", C("--ink-soft")).text("total uses (log)");
+    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").style("font", "12px Libre Franklin").attr("fill", C("--ink-soft")).text("total uses (log)");
     svg.append("text").attr("x", m.l + 8).attr("y", m.t + 16).attr("font-family", "Playfair Display").attr("font-weight", 700).attr("fill", WC).text("↑ women's pages");
     svg.append("text").attr("x", m.l + 8).attr("y", H - m.b - 8).attr("font-family", "Playfair Display").attr("font-weight", 700).attr("fill", MC).text("↓ men's pages");
     const q = query.toLowerCase();
@@ -82,7 +82,7 @@
     });
     svg.append("g").selectAll("text").data(keep).join("text")
       .attr("x", (d) => x(d.nW + d.nM) + 6).attr("y", (d) => y(d.z) + 4)
-      .attr("font", "600 12px Libre Franklin").attr("fill", (d) => (color(d) === NEU ? INK : color(d)))
+      .style("font", "600 12px Libre Franklin").attr("fill", (d) => (color(d) === NEU ? INK : color(d)))
       .attr("paint-order", "stroke").attr("stroke", C("--paper")).attr("stroke-width", 3)
       .style("cursor", "pointer").on("click", (e, d) => card(d)).text((d) => d.w);
   }
@@ -107,7 +107,7 @@
     const rows = { f: 70, m: 150 };
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img");
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5));
-    svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 4).attr("text-anchor", "middle").attr("font", "12px Libre Franklin").attr("fill", C("--ink-soft"))
+    svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 4).attr("text-anchor", "middle").style("font", "12px Libre Franklin").attr("fill", C("--ink-soft"))
       .text("relationship index: 0 = all combat words, 1 = all relationship words");
     // simple deterministic beeswarm-ish jitter: stack by bins
     const bins = {};
@@ -117,8 +117,8 @@
       d._k = bins[b];
     });
     const yOf = (d) => rows[d.g] + ((d._k % 2 ? 1 : -1) * Math.ceil((d._k - 1) / 2) * 6.5);
-    svg.append("text").attr("x", 4).attr("y", rows.f + 4).attr("font", "700 14px Libre Franklin").attr("fill", WC).text(`women (${data.filter((d) => d.g === "f").length})`);
-    svg.append("text").attr("x", 4).attr("y", rows.m + 4).attr("font", "700 14px Libre Franklin").attr("fill", MC).text(`men (${data.filter((d) => d.g === "m").length})`);
+    svg.append("text").attr("x", 4).attr("y", rows.f + 4).style("font", "700 14px Libre Franklin").attr("fill", WC).text(`women (${data.filter((d) => d.g === "f").length})`);
+    svg.append("text").attr("x", 4).attr("y", rows.m + 4).style("font", "700 14px Libre Franklin").attr("fill", MC).text(`men (${data.filter((d) => d.g === "m").length})`);
     svg.append("g").selectAll("circle").data(data).join("circle")
       .attr("cx", (d) => x(d.share)).attr("cy", yOf).attr("r", 3.2)
       .attr("fill", (d) => (d.g === "f" ? WC : MC)).attr("opacity", 0.75)
@@ -126,7 +126,7 @@
       .on("mouseleave", () => tip.hide());
     [["f", D.stats.mean_W], ["m", D.stats.mean_M]].forEach(([g, v]) => {
       svg.append("line").attr("x1", x(v)).attr("x2", x(v)).attr("y1", rows[g] - 34).attr("y2", rows[g] + 34).attr("stroke", INK).attr("stroke-width", 2.5);
-      svg.append("text").attr("x", x(v) + 5).attr("y", rows[g] - 26).attr("font", "700 12px Libre Franklin").attr("fill", INK).text(`mean ${v.toFixed(2)}`);
+      svg.append("text").attr("x", x(v) + 5).attr("y", rows[g] - 26).style("font", "700 12px Libre Franklin").attr("fill", INK).text(`mean ${v.toFixed(2)}`);
     });
   }
 
@@ -141,7 +141,7 @@
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img");
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5));
     const g = svg.selectAll("g.r").data(data).join("g").attr("transform", (d, i) => `translate(0,${m.t + i * row + row / 2})`);
-    g.append("text").attr("x", 4).attr("dy", "0.35em").attr("font", "13px Libre Franklin").attr("fill", INK)
+    g.append("text").attr("x", 4).attr("dy", "0.35em").style("font", "13px Libre Franklin").attr("fill", INK)
       .text((d) => `${short(d.hub)}'s community`).append("tspan").attr("fill", C("--ink-faint")).text((d) => (W < 560 ? "" : `  ${d.nW} ♀ · ${d.nM} ♂`));
     g.append("line").attr("x1", (d) => x(d.m)).attr("x2", (d) => x(d.w)).attr("stroke", C("--hair")).attr("stroke-width", 4);
     g.append("circle").attr("cx", (d) => x(d.m)).attr("r", 7).attr("fill", MC);
@@ -166,13 +166,13 @@
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img");
     svg.append("line").attr("x1", x(0)).attr("x2", x(0)).attr("y1", m.t - 10).attr("y2", H - m.b).attr("stroke", C("--hair")).attr("stroke-dasharray", "3 3");
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(d3.format("+.2f")));
-    svg.append("text").attr("x", m.l).attr("y", H - 6).attr("font", "700 15px Playfair Display").attr("fill", MC).text("← he");
-    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font", "700 15px Playfair Display").attr("fill", WC).text("she →");
+    svg.append("text").attr("x", m.l).attr("y", H - 6).style("font", "700 15px Playfair Display").attr("fill", MC).text("← he");
+    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").style("font", "700 15px Playfair Display").attr("fill", WC).text("she →");
     for (const [key, col, name] of [["rel", WC, "relationship"], ["cmb", MC, "combat"]]) {
       const yy = rowY[key];
       const rows = data.filter((d) => d[key]);
-      if (W >= 560) svg.append("text").attr("x", 4).attr("y", yy + 4).attr("font", "700 13px Libre Franklin").attr("fill", col).text(name + " words");
-      else svg.append("text").attr("x", m.l).attr("y", yy - 46).attr("font", "700 12px Libre Franklin").attr("fill", col).text(name + " words");
+      if (W >= 560) svg.append("text").attr("x", 4).attr("y", yy + 4).style("font", "700 13px Libre Franklin").attr("fill", col).text(name + " words");
+      else svg.append("text").attr("x", m.l).attr("y", yy - 46).style("font", "700 12px Libre Franklin").attr("fill", col).text(name + " words");
       svg.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", yy).attr("y2", yy).attr("stroke", C("--hair"));
       svg.append("g").selectAll("circle").data(rows).join("circle")
         .attr("cx", (d) => x(d.x)).attr("cy", yy).attr("r", 4.5).attr("fill", col).attr("opacity", 0.55)
@@ -180,7 +180,7 @@
         .on("mouseleave", () => tip.hide());
       const mean = rows.reduce((s, d) => s + d.x, 0) / rows.length;
       svg.append("line").attr("x1", x(mean)).attr("x2", x(mean)).attr("y1", yy - 16).attr("y2", yy + 16).attr("stroke", INK).attr("stroke-width", 3);
-      svg.append("text").attr("x", x(mean)).attr("y", yy + 30).attr("text-anchor", "middle").attr("font", "700 11px Libre Franklin").attr("fill", INK).text(`mean ${mean >= 0 ? "+" : ""}${mean.toFixed(2)}`);
+      svg.append("text").attr("x", x(mean)).attr("y", yy + 30).attr("text-anchor", "middle").style("font", "700 11px Libre Franklin").attr("fill", INK).text(`mean ${mean >= 0 ? "+" : ""}${mean.toFixed(2)}`);
       // anchor labels, alternating above the dots, with greedy collision avoidance in 2 lanes
       const lanes = [[], [], []];
       rows.filter((d) => ANCHOR.has(d.w)).sort((a, b) => a.x - b.x).forEach((d) => {
@@ -190,7 +190,7 @@
         lanes[k].push([px - w / 2, px + w / 2]);
         const ly = yy - 14 - k * 16;
         svg.append("line").attr("x1", px).attr("x2", px).attr("y1", yy - 5).attr("y2", ly + 3).attr("stroke", col).attr("opacity", 0.4);
-        svg.append("text").attr("x", px).attr("y", ly).attr("text-anchor", "middle").attr("font", "600 12px Libre Franklin")
+        svg.append("text").attr("x", px).attr("y", ly).attr("text-anchor", "middle").style("font", "600 12px Libre Franklin")
           .attr("fill", col).attr("paint-order", "stroke").attr("stroke", C("--paper")).attr("stroke-width", 3).text(d.w);
       });
     }

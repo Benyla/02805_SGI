@@ -62,6 +62,18 @@ Every week was reviewed by smaller models:
 
 Their findings and the fixes are listed in each week's README and in the section below.
 
+### Final parallel round: what it changed
+
+- **All weeks** pass brief compliance and the browser test: no console errors, every control works, no overflow at 390px, and all links resolve. The hub's numbers load in light and dark mode.
+- **Bugs it found and we fixed:**
+  - The SVG font attribute was invalid on every page.
+  - Week 3's rewired null was biased by disconnected copies; it now uses connected swaps.
+  - Week 5's highlighter leaked markup.
+  - Week 6 still had contractions in the term contrast.
+  - Week 7 never matched "Phoenix Force".
+  - Week 1's "gone" category was mislabelled, and its snapshot claim is now tested in both directions.
+- **Overclaims softened:** in weeks 2, 3, 4, 5, 6 and 7. Each week's README lists the details.
+
 ## Open items for the group
 
 - **Week 5's 210 hand labels were made by the AI assistant.** Please relabel `week5/handlabels.tsv` (100 test sentences) yourselves and rerun `week5/build.py`. The page updates automatically.

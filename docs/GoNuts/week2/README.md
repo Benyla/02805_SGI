@@ -32,9 +32,17 @@ Run: `python docs/GoNuts/week2/build.py` (about 5 s).
 - The kernel method was validated on synthetic histories: about 0 for uniform, about 0.65 for the BA replay.
 - Rendered at 1280px and 390px: no errors, no unbound numbers, no overflow.
 
+## Final validation round (Sonnet agent: brief, soundness, UI in headless Chrome)
+
+- **Brief and UI pass.** 10/10 numbers checked, the slider and leaderboard work, and there are no console errors or overflow. The kernel logic and the one-sided shuffle p were confirmed correct.
+- **Fixed after the round:**
+  - The post now says the real α is also below the BA-replay range.
+  - It explains why the BA replay reaches about 0.65, not 1 (draws without repeats, in-degree + 1 weights, k = 0 left out of the fit). k = 0 is noted, and a bootstrap CI is listed as not done.
+  - "Fame is minted, not compounded" was softened to "no detectable compounding in story-time order".
+  - The kernel legend was moved out of the data, the phone ticker uses fewer ticks, and ticker lines have wider hover targets.
+
 ## Missing / could be better
 
 - Infobox debut years come from the current revision (Dec 2026), not the Aug snapshot (they rarely change).
 - 33 characters have no parseable debut year and are excluded.
 - α is fitted on k = 1–30 with √expected weights. Other fitting choices (cumulative kernel) aren't shown.
-- Validation-agent review: done in the final parallel round (see GoNuts/README.md).

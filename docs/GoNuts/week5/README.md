@@ -44,6 +44,16 @@ Run: `python docs/GoNuts/week5/build.py` (about 30 s; needs networkx and numpy).
 - The friend–friend–friend triangles were read: they cluster around Spider-Man (22 of 106) and the X-Men.
 - Page rendered at 1280px and 390px with `tools/check_page.cjs`: no console errors, no unbound numbers, no horizontal overflow.
 
+## Final validation round (Sonnet agent: brief, soundness, UI in headless Chrome)
+
+- **Brief and UI pass.** 14 numbers checked, all earlier fixes verified, and the reader and game work at both widths.
+- **Fixed after the round:**
+  - A highlighter bug inserted stray markup (`friend">best friend`). It is rewritten as a single pass, and a browser test over all 286 characters finds no leaks.
+  - "Random sign errors pull toward the null" was removed (errors cluster around hubs such as Spider-Man).
+  - The strict list's own held-out failure to beat the baseline is now stated.
+  - Friend-of-enemy is marked as one of six cells tested.
+  - Game buttons lock after an answer, and same-name pairs are flagged.
+
 ## Missing / could be better
 
 - No grammar. A window can't tell who did what to whom. A dependency parse (subject/object of the cue verb) is the obvious next step but belongs to later weeks.

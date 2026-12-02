@@ -52,6 +52,15 @@ Run: `python docs/GoNuts/week6/build.py` (about 90 s, needs the repo `.venv` wit
 - The male "ranked as a man" comparison was dropped because `\bman\b` matches inside "Spider-Man".
 - Rendered at 1280px and 390px with `tools/check_page.cjs`: no errors, no unbound numbers, no overflow.
 
+## Final validation round (Sonnet agent: brief, soundness, UI in headless Chrome)
+
+- **Brief and UI pass.** 8 claims checked. Word search, scatter clicks and tooltips work.
+- **Fixed after the round:**
+  - Contractions ("it's", "that's", "character's") still leaked into the term contrast. All tokens with an apostrophe are now dropped and the analysis rebuilt.
+  - All SVG labels used `.attr("font")`, which SVG ignores, so labels rendered too large and overlapped. This was fixed in every week's JS with `.style("font")`.
+  - "Holds inside teams" is now "in six of the seven communities".
+  - "Men are the default" is softened to "consistent with", the opening claim is attributed to critics, and the duel note says only two of the women's duels are psychic.
+
 ## Missing / could be better
 
 - The pages aren't split by section (biography vs reception), so we can't say whether the gap comes from the comics, the critics or the editors. This is the obvious next step.

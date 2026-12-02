@@ -29,11 +29,11 @@
       svg.append("rect").attr("x", x0).attr("y", m.t).attr("width", Math.max(1, w)).attr("height", H - m.t - m.b).attr("fill", COL[l])
         .on("mousemove", (e) => tip.show(e, `<b>${LABEL[l]}</b><br>${n} links (${Math.round(n / total * 100)}%)`)).on("mouseleave", () => tip.hide());
       const lab = `${LABEL[l]} ${n}`, labShort = `${l === "gone" ? "gone" : LABEL[l]} ${n}`;
-      if (w > lab.length * 8.6 + 12) svg.append("text").attr("x", x0 + 8).attr("y", m.t + 26).attr("fill", "#fff").attr("font", "700 14px Courier Prime").text(lab);
-      else if (w > labShort.length * 8.6 + 12) svg.append("text").attr("x", x0 + 8).attr("y", m.t + 26).attr("fill", "#fff").attr("font", "700 14px Courier Prime").text(labShort);
+      if (w > lab.length * 8.6 + 12) svg.append("text").attr("x", x0 + 8).attr("y", m.t + 26).attr("fill", "#fff").style("font", "700 14px Courier Prime").text(lab);
+      else if (w > labShort.length * 8.6 + 12) svg.append("text").attr("x", x0 + 8).attr("y", m.t + 26).attr("fill", "#fff").style("font", "700 14px Courier Prime").text(labShort);
       acc += n;
     });
-    svg.append("text").attr("x", m.l).attr("y", 18).attr("font", "14px Courier Prime").attr("fill", C("--ink-soft")).text(`all ${total.toLocaleString("en-US")} links in the snapshot →`);
+    svg.append("text").attr("x", m.l).attr("y", 18).style("font", "14px Courier Prime").attr("fill", C("--ink-soft")).text(`all ${total.toLocaleString("en-US")} links in the snapshot →`);
   }
 
   function drawAnswered() {
@@ -49,10 +49,10 @@
       const r = D.recip[l], y0 = m.t + i * rowH;
       const faded = r.n < 20;
       const g = svg.append("g").attr("opacity", faded ? 0.45 : 1);
-      g.append("text").attr("x", m.l - 10).attr("y", y0 + rowH / 2 + 5).attr("text-anchor", "end").attr("font", "700 14px Courier Prime").attr("fill", COL[l]).text(lbl(l));
+      g.append("text").attr("x", m.l - 10).attr("y", y0 + rowH / 2 + 5).attr("text-anchor", "end").style("font", "700 14px Courier Prime").attr("fill", COL[l]).text(lbl(l));
       g.append("rect").attr("x", m.l).attr("y", y0 + 8).attr("width", x(r.share) - m.l).attr("height", rowH - 16).attr("fill", COL[l]);
       g.append("line").attr("x1", x(r.expected)).attr("x2", x(r.expected)).attr("y1", y0 + 3).attr("y2", y0 + rowH - 3).attr("stroke", C("--ink")).attr("stroke-width", 3);
-      g.append("text").attr("x", x(r.share) + 6).attr("y", y0 + rowH / 2 + 5).attr("font", "700 14px Courier Prime").attr("fill", C("--ink")).text(narrow ? `${Math.round(r.share * 100)}%` : `${Math.round(r.share * 100)}%  (n=${r.n})`);
+      g.append("text").attr("x", x(r.share) + 6).attr("y", y0 + rowH / 2 + 5).style("font", "700 14px Courier Prime").attr("fill", C("--ink")).text(narrow ? `${Math.round(r.share * 100)}%` : `${Math.round(r.share * 100)}%  (n=${r.n})`);
       g.append("rect").attr("x", 0).attr("y", y0).attr("width", W).attr("height", rowH).attr("fill", "transparent")
         .on("mousemove", (e) => tip.show(e, `<b>${LABEL[l]}</b>: ${r.returned} of ${r.n} returned (${Math.round(r.share * 100)}%)<br>degrees alone predict ${Math.round(r.expected * 100)}%<br>without namesake pairs: ${r.share_no_namesake == null ? "–" : Math.round(r.share_no_namesake * 100) + "%"}`))
         .on("mouseleave", () => tip.hide());

@@ -59,6 +59,12 @@ def alias_table(N, P):
     title2id = {k.replace("_", " "): k for k in N}
     sources = []
     s1 = collections.defaultdict(set)
+    # the page's own title (node id), which can differ from the label in the node file
+    # ("Phoenix_Force" is labelled "Phoenix (Guardians of the Galaxy)")
+    for k in N:
+        t = re.sub(r"\s*\((character|comics|Marvel Comics|characters)\)$", "", k.replace("_", " ")).strip()
+        if len(t) >= 4:
+            s1[t].add(k)
     for k, vs in all_variants(list(N.values()), P).items():
         for v in vs:
             s1[v].add(k)
@@ -89,6 +95,9 @@ def alias_table(N, P):
 
 def main():
     N = {n["node_id"]: n for n in nodes()}
+    for k, n in N.items():   # show the page's real title where the node label disagrees with it
+        if k == "Phoenix_Force":
+            n["name"] = "Phoenix Force"
     ids = sorted(N)
     idx = {k: i for i, k in enumerate(ids)}
     P = pages()
@@ -220,19 +229,8 @@ def main():
     link_only_ex = sorted(link_only, key=lambda e: -(U.degree(e[0]) + U.degree(e[1])))[:10]
 
     # ---------------------------------------------------- the future: links added since the snapshot
-    sender = json.loads((ROOT / "week1" / "sender.json").read_text())
-    name2id = {v: k for k, v in N.items() for v in [N[k]["name"]]}
-    new_links = [(name2id[e["from"]], name2id[e["to"]]) for e in sender.get("new_examples", [])]
-    # rebuild the full list (the JSON keeps the first 12 examples): recompute from week1 build output
-    new_pairs = {tuple(sorted(p)) for p in new_links}
-    try:
-        import importlib.util
-        spec = importlib.util.spec_from_file_location("w1", ROOT / "week1" / "new_links.json")
-    except Exception:  # noqa: BLE001
-        pass
-    nl_path = ROOT / "week1" / "new_links.json"
-    if nl_path.exists():
-        new_pairs = {tuple(sorted(p)) for p in json.loads(nl_path.read_text())}
+    # links added to Wikipedia after the snapshot, as re-derived by week 1's build
+    new_pairs = {tuple(sorted(p)) for p in json.loads((ROOT / "week1" / "new_links.json").read_text())}
     new_pairs = {p for p in new_pairs if not U.has_edge(*p)}
     future = {}
     neg_mask = ~y
@@ -244,6 +242,7 @@ def main():
             v = sc[pair_index[p]]
             pct.append(float((neg < v).mean() + 0.5 * (neg == v).mean()))
         future[name] = {"median_percentile": float(np.median(pct)) if pct else None,
+                        "share_above_tie": float(np.mean([x > 0.6 for x in pct])) if pct else None,
                         "share_top10pct": float(np.mean([x >= 0.9 for x in pct])) if pct else None}
     future_pairs = []
     for a, b in sorted(new_pairs):
@@ -266,6 +265,7 @@ def main():
             "char_other": 1 - (char_labels["PERSON"] + char_labels["ORG"]) / tot_char,
             "person_resolved_share": lab_resolved["PERSON"] / lab_count["PERSON"],
             "new_links": len(new_pairs), "link_only": len(link_only),
+            "new_named": sum(1 for a, b in new_pairs if scores["dictionary mentions"][pair_index[(a, b)]] > 0),
         },
         "char_labels": char_labels.most_common(8),
         "org_examples": [t for (t, lab), c in resolved_names.most_common() if lab == "ORG"][:12],

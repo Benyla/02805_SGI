@@ -11,18 +11,32 @@
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   const HOSTILE = new Set([...D.lexicon.loud.hostile, ...D.lexicon.strict.hostile]);
+  // One pass over the RAW text: collect every name / cue span, then wrap them while escaping.
+  // (The old version re-scanned HTML it had just inserted, so a cue like "friend" could match
+  // inside class="friend".)
+  const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   function highlight(text, cues, names) {
-    let h = esc(text);
+    const spans = [];
+    const add = (re, cls) => {
+      let m;
+      while ((m = re.exec(text))) {
+        if (!m[0].length) { re.lastIndex++; continue; }
+        spans.push({ s: m.index, e: m.index + m[0].length, cls });
+      }
+    };
     (names || []).forEach((n) => {
       const base = n.replace(/\s*\(.*\)$/, "");
-      if (base.length > 2) h = h.split(esc(base)).join(`<mark class="name">${esc(base)}</mark>`);
+      if (base.length > 2) add(new RegExp(reEsc(base), "g"), "name");
     });
-    (cues || []).forEach((w) => {
-      const cls = HOSTILE.has(w) ? "foe" : "friend";
-      h = h.replace(new RegExp(`(^|[^\\w-])(${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})(?![\\w-])`, "g"),
-        `$1<mark class="${cls}">$2</mark>`);
-    });
-    return h;
+    (cues || []).forEach((w) => add(new RegExp(`(?<![\\w-])${reEsc(w)}(?![\\w-])`, "g"), HOSTILE.has(w) ? "foe" : "friend"));
+    spans.sort((a, b) => a.s - b.s || (b.e - b.s) - (a.e - a.s));
+    let out = "", pos = 0;
+    for (const sp of spans) {
+      if (sp.s < pos) continue;            // overlapping span: keep the earlier/longer one
+      out += esc(text.slice(pos, sp.s)) + `<mark class="${sp.cls}">${esc(text.slice(sp.s, sp.e))}</mark>`;
+      pos = sp.e;
+    }
+    return out + esc(text.slice(pos));
   }
   const verdict = (v) => `<span class="verdict v${v}">${v > 0 ? "FRIEND" : v < 0 ? "FOE" : "–"}</span>`;
 
@@ -72,12 +86,16 @@
     const g = deck[gi % deck.length];
     answered = false;
     document.getElementById("gSentence").innerHTML = highlight(g.s, [], [g.a, g.b]);
-    document.getElementById("gWho").innerHTML = `What is <b>${esc(g.a)}</b> to <b>${esc(g.b)}</b> in this sentence?`;
+    const sameBase = g.a.replace(/\s*\(.*\)$/, "") === g.b.replace(/\s*\(.*\)$/, "");
+    document.getElementById("gWho").innerHTML = `What is <b>${esc(g.a)}</b> to <b>${esc(g.b)}</b> in this sentence?` +
+      (sameBase ? ` <span class="muted">(two versions of one name)</span>` : "");
+    document.querySelectorAll(".choices [data-g]").forEach((b) => { b.disabled = false; b.style.outline = ""; });
     document.getElementById("gReveal").innerHTML = "";
   }
   function answer(v) {
     if (answered) return;
     answered = true;
+    document.querySelectorAll(".choices [data-g]").forEach((b) => { b.disabled = true; if (+b.dataset.g === v) b.style.outline = "3px solid var(--ink)"; });
     const g = deck[gi % deck.length];
     const tally = (k, pred) => { score[k][1]++; if (pred === g.gold) score[k][0]++; };
     tally("you", v); tally("loud", g.loud); tally("strict", g.strict);

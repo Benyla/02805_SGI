@@ -35,8 +35,8 @@
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img");
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5, "~d"));
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4, "~e"));
-    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font", "13px Barlow").attr("fill", C("--ink-soft")).text("degree");
-    svg.append("text").attr("x", m.l + 6).attr("y", m.t + 12).attr("font", "13px Barlow").attr("fill", C("--ink-soft")).text("betweenness");
+    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").style("font", "13px Barlow").attr("fill", C("--ink-soft")).text("degree");
+    svg.append("text").attr("x", m.l + 6).attr("y", m.t + 12).style("font", "13px Barlow").attr("fill", C("--ink-soft")).text("betweenness");
     svg.append("g").selectAll("circle").data(data.sort((a, b) => a.z - b.z)).join("circle")
       .attr("cx", (d) => x(d.deg)).attr("cy", (d) => y(d.bt)).attr("r", (d) => (d.z > 2 ? 6 : 4))
       .attr("fill", (d) => zCol(d.z)).attr("stroke", (d) => (d.z > 2 ? INK : "none")).attr("stroke-width", 1)
@@ -53,7 +53,7 @@
     });
     svg.append("g").selectAll("text").data(lab).join("text").attr("x", (d) => (d._left ? x(d.deg) - 8 : x(d.deg) + 8)).attr("y", (d) => y(d.bt) + 4)
       .attr("text-anchor", (d) => (d._left ? "end" : "start"))
-      .attr("font", "700 13px Barlow Condensed").attr("fill", INK).attr("paint-order", "stroke").attr("stroke", "#fff").attr("stroke-width", 3)
+      .style("font", "700 13px Barlow Condensed").attr("fill", INK).attr("paint-order", "stroke").attr("stroke", "#fff").attr("stroke-width", 3)
       .text((d) => short(d.name));
   }
 
@@ -70,8 +70,8 @@
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x));
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
     svg.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y(0)).attr("y2", y(0)).attr("stroke", "#999").attr("stroke-dasharray", "4 3");
-    svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 4).attr("text-anchor", "middle").attr("font", "13px Barlow").attr("fill", C("--ink-soft")).text("number of teams in the infobox");
-    svg.append("text").attr("transform", `translate(12,${(m.t + H - m.b) / 2}) rotate(-90)`).attr("text-anchor", "middle").attr("font", "13px Barlow").attr("fill", C("--ink-soft")).text("betweenness z vs rewired");
+    svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 4).attr("text-anchor", "middle").style("font", "13px Barlow").attr("fill", C("--ink-soft")).text("number of teams in the infobox");
+    svg.append("text").attr("transform", `translate(12,${(m.t + H - m.b) / 2}) rotate(-90)`).attr("text-anchor", "middle").style("font", "13px Barlow").attr("fill", C("--ink-soft")).text("betweenness z vs rewired");
     const hash = (s) => { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return (Math.abs(h) % 1000) / 1000 - 0.5; };
     svg.append("g").selectAll("circle").data(data).join("circle")
       .attr("cx", (d) => x(grp(d.t)) + x.bandwidth() / 2 + hash(d.id) * x.bandwidth() * 0.85).attr("cy", (d) => y(d.z))
@@ -80,7 +80,7 @@
     D.by_group.forEach((g) => {
       if (g.z_median == null) return;
       svg.append("line").attr("x1", x(g.g)).attr("x2", x(g.g) + x.bandwidth()).attr("y1", y(g.z_median)).attr("y2", y(g.z_median)).attr("stroke", INK).attr("stroke-width", 3);
-      svg.append("text").attr("x", x(g.g) + x.bandwidth() / 2).attr("y", 12).attr("text-anchor", "middle").attr("font", "600 12px Barlow").attr("fill", C("--ink-soft"))
+      svg.append("text").attr("x", x(g.g) + x.bandwidth() / 2).attr("y", 12).attr("text-anchor", "middle").style("font", "600 12px Barlow").attr("fill", C("--ink-soft"))
         .text(`n=${g.n} · median deg ${g.deg_median}`);
     });
   }
@@ -100,7 +100,7 @@
     lines.forEach((l, i) => {
       const members = st.map((s, j) => (s.lines.includes(l.team) ? j : -1)).filter((j) => j >= 0);
       const yy = m.t + i * rowH + rowH / 2;
-      svg.append("text").attr("x", m.l - 12).attr("y", yy + 5).attr("text-anchor", "end").attr("font", "700 16px Barlow Condensed").attr("fill", LINE_COLS[i])
+      svg.append("text").attr("x", m.l - 12).attr("y", yy + 5).attr("text-anchor", "end").style("font", "700 16px Barlow Condensed").attr("fill", LINE_COLS[i])
         .text(`${teamName(l.team)} (${l.size})`);
       svg.append("line").attr("x1", xOf(members[0])).attr("x2", xOf(members[members.length - 1])).attr("y1", yy).attr("y2", yy)
         .attr("stroke", LINE_COLS[i]).attr("stroke-width", 8).attr("stroke-linecap", "round");
@@ -116,7 +116,7 @@
       ys.forEach((yy) => g.append("circle").attr("cx", xOf(j)).attr("cy", yy).attr("r", 5.5)
         .attr("fill", stationColour === "z" ? sc(s) : sc(s.deg)).attr("stroke", INK).attr("stroke-width", 1.5));
       g.append("rect").attr("x", xOf(j) - colW / 2).attr("width", colW).attr("y", m.t - 4).attr("height", H - m.t).attr("fill", "transparent");
-      if (j < 24) svg.append("text").attr("transform", `translate(${xOf(j) + 4},${m.t - 8}) rotate(-60)`).attr("font", "600 12px Barlow").attr("fill", INK).text(s.name.replace(/\s*\(.*\)$/, ""));
+      if (j < 24) svg.append("text").attr("transform", `translate(${xOf(j) + 4},${m.t - 8}) rotate(-60)`).style("font", "600 12px Barlow").attr("fill", INK).text(s.name.replace(/\s*\(.*\)$/, ""));
     });
   }
   document.querySelectorAll("[data-sc]").forEach((b) => b.addEventListener("click", () => {
@@ -138,7 +138,7 @@
     const svg = d3.select(host).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img");
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6));
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format(".0%")));
-    svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 4).attr("text-anchor", "middle").attr("font", "13px Barlow").attr("fill", C("--ink-soft")).text("stations closed");
+    svg.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 4).attr("text-anchor", "middle").style("font", "13px Barlow").attr("fill", C("--ink-soft")).text("stations closed");
     keys.forEach((k, i) => {
       svg.append("path").attr("d", d3.line().x((d, j) => x(j)).y((d) => y(d))(D.curves[k])).attr("fill", "none").attr("stroke", cols[k]).attr("stroke-width", k === "random" ? 2 : 3)
         .attr("stroke-dasharray", k === "random" ? "5 4" : null);
@@ -148,12 +148,12 @@
       for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 15) labs[i].y = labs[i - 1].y + 15;
       labs.forEach((l) => {
         svg.append("line").attr("x1", x(n)).attr("x2", W - m.r + 4).attr("y1", y(D.curves[l.k][n])).attr("y2", l.y).attr("stroke", cols[l.k]).attr("stroke-width", 1);
-        svg.append("text").attr("x", W - m.r + 6).attr("y", l.y + 4).attr("font", "700 13px Barlow Condensed").attr("fill", cols[l.k]).text(l.k);
+        svg.append("text").attr("x", W - m.r + 6).attr("y", l.y + 4).style("font", "700 13px Barlow Condensed").attr("fill", cols[l.k]).text(l.k);
       });
     }
     if (W < 560) {
       const lg = svg.append("g").attr("transform", `translate(${m.l + 6},${m.t + 6})`);
-      keys.forEach((k, i) => lg.append("text").attr("y", i * 15).attr("font", "700 12px Barlow Condensed").attr("fill", cols[k]).text(k));
+      keys.forEach((k, i) => lg.append("text").attr("y", i * 15).style("font", "700 12px Barlow Condensed").attr("fill", cols[k]).text(k));
     }
   }
 
