@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 3 · Team Hoppers</title>
+<meta name="description" content="Who holds the Marvel universe together, and is it the characters who switch teams? Betweenness against a degree-preserving null, team homophily, removal attacks and a metro map of Marvel's teams.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gonuts.css">
+<style>
+  /* Week 3 is a metro system: white enamel signage, thick coloured lines,
+     interchange stations, a station-name typeface. Each team is a line. */
+  :root{
+    --bg:#f6f6f2; --card:#ffffff; --ink:#151515; --ink-soft:#4d4d4d; --ink-faint:#8a8a8a; --rule:#dedbd2;
+    --red:#e1251b; --blue:#0a5bd3; --green:#0f9d58; --yellow:#f5b400; --purple:#7b3fb3; --orange:#f26b1d; --teal:#00a3ad; --pink:#e0407b; --brown:#8d5a2b; --grey:#6b7280;
+    --sans:"Barlow", "Helvetica Neue", Arial, sans-serif; --cond:"Barlow Condensed", "Arial Narrow", sans-serif;
+    --gn-bar-bg: rgba(21,21,21,.95); --gn-bar-accent: var(--yellow);
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:60px; }
+  body{ margin:0; background:var(--bg); color:var(--ink); font:18px/1.6 var(--sans); }
+  a{ color:var(--blue); } a:hover{ color:var(--red); }
+  :focus-visible{ outline:3px solid var(--yellow); outline-offset:2px; }
+  .wrap{ max-width:1100px; margin:0 auto; padding:0 16px; }
+  h1,h2,h3{ margin:0; line-height:1.05; }
+  h2{ font:800 clamp(28px, 4.4vw, 42px)/1.05 var(--cond); text-transform:uppercase; letter-spacing:.01em; }
+  p{ margin:.65rem 0; }
+  .muted{ color:var(--ink-faint); }
+  code{ font:14px ui-monospace, monospace; background:#ecebe5; padding:1px 4px; border-radius:3px; }
+
+  .sign{ margin:28px 0 8px; background:var(--ink); color:#fff; border-radius:10px; padding:26px 28px 22px; position:relative; overflow:hidden; }
+  .sign .bars{ position:absolute; left:0; right:0; bottom:0; height:12px; display:flex; }
+  .sign .bars span{ flex:1; }
+  .sign .over{ font:700 14px var(--cond); letter-spacing:.2em; text-transform:uppercase; color:var(--yellow); }
+  .sign h1{ font:800 clamp(52px, 10vw, 112px)/0.92 var(--cond); text-transform:uppercase; margin:8px 0 10px; }
+  .sign .q{ font-size:21px; max-width:720px; color:#ddd; }
+  .pills{ display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+  .pill{ font:700 14px var(--cond); letter-spacing:.06em; text-transform:uppercase; padding:4px 10px; border-radius:999px; background:#fff; color:var(--ink); }
+  .pill b{ font-size:18px; margin-right:4px; }
+
+  section.stop{ background:var(--card); border-radius:10px; margin:26px 0; padding:22px 24px 18px; box-shadow:0 1px 0 var(--rule); border-left:12px solid var(--c, var(--blue)); }
+  @media (max-width:640px){ section.stop{ padding:16px 14px 14px; border-left-width:8px; } }
+  .stopname{ display:flex; align-items:center; gap:10px; font:700 14px var(--cond); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft); }
+  .stopname i{ width:18px; height:18px; border-radius:50%; border:5px solid var(--c, var(--blue)); background:#fff; display:inline-block; }
+  .stop h2{ margin:8px 0 8px; }
+  .check{ margin-top:14px; border:2px solid var(--ink); border-radius:8px; padding:10px 14px; font-size:16px; background:#fffbe6; }
+  .check b.t{ font:800 14px var(--cond); letter-spacing:.12em; text-transform:uppercase; margin-right:6px; }
+  figure{ margin:12px 0 6px; }
+  figure svg{ display:block; width:100%; height:auto; overflow:visible; }
+  figcaption{ font-size:14px; color:var(--ink-soft); }
+  .axis text{ font:13px var(--sans); fill:var(--ink-soft); }
+  .axis path, .axis line{ stroke:#bbb; }
+  .cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:10px; margin-top:10px; }
+  .card{ border:2px solid var(--ink); border-radius:8px; padding:10px 12px; font-size:15px; background:#fff; }
+  .card h4{ margin:0; font:800 19px var(--cond); text-transform:uppercase; }
+  .card .z{ font:800 26px var(--cond); color:var(--red); }
+  .card .meta{ color:var(--ink-soft); font-size:14px; }
+  .controls{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:15px; margin:8px 0; }
+  .controls button{ font:700 14px var(--cond); letter-spacing:.06em; text-transform:uppercase; border:2px solid var(--ink); background:#fff; border-radius:999px; padding:4px 12px; cursor:pointer; color:var(--ink); }
+  .controls button[aria-pressed=true]{ background:var(--ink); color:#fff; }
+  .metro{ overflow-x:auto; border:1px solid var(--rule); border-radius:8px; background:#fff; }
+  .metro figure svg{ width:auto; max-width:none; }
+  .verdict{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; margin-top:12px; }
+  @media (max-width:820px){ .verdict{ grid-template-columns:1fr; } }
+  .verdict div{ border-radius:8px; padding:12px 14px; color:#fff; }
+  .verdict h3{ font:800 22px var(--cond); text-transform:uppercase; margin:2px 0 6px; }
+  .notes{ columns:2 320px; column-gap:30px; font-size:16px; }
+  .notes h3{ font:800 15px var(--cond); letter-spacing:.12em; text-transform:uppercase; margin:6px 0 2px; break-after:avoid; }
+  .notes p{ break-inside:avoid; margin-top:0; }
+  footer.end{ text-align:center; font-size:13px; color:var(--ink-faint); padding:16px; }
+</style>
+</head>
+<body>
+<nav class="gn-bar" aria-label="Go Nuts">
+  <a class="gn-home" href="../index.html">Go Nuts</a>
+  <div class="gn-toc"><a href="#brokers">Brokers</a><a href="#hoppers">Hoppers</a><a href="#teams">Teams</a><a href="#map">Metro map</a><a href="#attack">Closures</a><a href="#verdict">Verdict</a></div>
+  <span class="gn-week">Week 3 · Centrality</span>
+</nav>
+
+<main class="wrap">
+  <header class="sign">
+    <div class="over">Go Nuts · Week 3 · All lines</div>
+    <h1>Team Hoppers</h1>
+    <p class="q">Some characters have been on a dozen teams. Are they the interchange stations that hold the Marvel universe together, or just its busiest stops?</p>
+    <div class="pills">
+      <span class="pill"><b data-v="stats.gc">…</b>stations (giant component)</span>
+      <span class="pill"><b data-v="stats.distinct_teams">…</b>teams in the infoboxes</span>
+      <span class="pill"><b data-v="stats.max_teams">…</b>teams for the busiest hopper</span>
+    </div>
+    <div class="bars" aria-hidden="true"><span style="background:var(--red)"></span><span style="background:var(--blue)"></span><span style="background:var(--green)"></span><span style="background:var(--yellow)"></span><span style="background:var(--purple)"></span><span style="background:var(--orange)"></span><span style="background:var(--teal)"></span></div>
+  </header>
+
+  <p>Betweenness counts how many shortest paths run through a character. In a network like Marvel's it mostly measures size, since big hubs sit on many paths simply because they have many links. Week 3's lesson is to ask what a measure says <em>beyond</em> degree. So we compare every character with <span data-v="params.null" data-fmt="int"></span> rewired versions of the network that keep every character's degree and scramble who links to whom. The result is a z-score: how many standard deviations a character's betweenness sits above what its degree alone would give it. Then we bring in the teams. Each page's infobox lists the teams a character has belonged to, which gives <span data-v="stats.distinct_teams"></span> teams across <span data-v="stats.with_teams"></span> characters.</p>
+
+  <!-- ================================================= 1 -->
+  <section class="stop" id="brokers" style="--c:var(--red)">
+    <div class="stopname"><i></i>Stop 1 · Brokers</div>
+    <h2>Who carries more traffic than their size predicts?</h2>
+    <figure id="figBroker" aria-label="Betweenness against degree for every character, coloured by z-score against the degree-preserving null"></figure>
+    <figcaption>Every dot is a character. Horizontal: degree (log). Vertical: betweenness (log). Colour: z-score against its own 100 rewired versions (blue below, grey as expected, red above). Outlined dots are more than 2 standard deviations above. Hover for names.</figcaption>
+    <p><span data-v="stats.n_z2"></span> characters sit more than two standard deviations above their null (only <span data-v="stats.n_zm2"></span> below). Some are big: <b>Black Widow</b> (z = <span data-v="top_z.0.z" data-fmt="f1"></span>), whose team list runs from the Avengers to the KGB, and <b>Hercules</b>, from the Avengers to the Argonauts. Many are small characters with only a handful of links, like <b>Nightmask</b> (degree <span data-v="top_z.1.deg"></span>), <b>Rockman</b> (degree <span data-v="top_z.3.deg"></span>) and <b>Ikaris</b>. They're <em>pocket gatekeepers</em>: their few links connect a small, self-contained corner to the rest. Nightmask's neighbours include Star Brand, Justice and Mark Hazzard: Merc, characters from Marvel's separate 1986 New Universe imprint. Ikaris leads to the Eternals (Makkari, Ajak, Thena), and Rockman to The Witness of The Twelve.</p>
+    <div class="cards" id="zCards"></div>
+    <div class="check"><b class="t">What we checked:</b> how much does each gatekeeper matter on its own? Removing a single one cuts off at most <span id="maxDetach"></span> characters from the giant component. Most pockets have two or three doors, not one. So a high z means "on most short paths into a pocket", not "the only bridge".</div>
+  </section>
+
+  <!-- ================================================= 2 -->
+  <section class="stop" id="hoppers" style="--c:var(--blue)">
+    <div class="stopname"><i></i>Stop 2 · Hoppers</div>
+    <h2>Do team hoppers broker?</h2>
+    <p>If brokers were team hoppers, the z-score should rise with the number of teams. It doesn't. Team count tracks <em>degree</em> closely (rank correlation <span data-v="stats.rho_teams_deg" data-fmt="f2"></span>) and so tracks raw betweenness (<span data-v="stats.rho_teams_bt" data-fmt="f2"></span>). Against the degree-aware z-score the correlation is <b data-v="stats.rho_teams_z" data-fmt="f2"></b> (p <span data-v="stats.p_teams_z" data-fmt="p"></span>), and after removing degree from both it is <span data-v="stats.partial" data-fmt="f2"></span>.</p>
+    <figure id="figHop" aria-label="Betweenness z-score by number of teams"></figure>
+    <figcaption>Each dot is a character with an infobox, grouped by how many teams it lists. The black bar is the group median. The busiest hoppers (6+ teams) have far more links, but their z-scores sit around zero like everyone else's.</figcaption>
+    <div class="check"><b class="t">What we checked:</b> teams come from the infobox "alliances" field of today's pages. <span data-v="stats.with_box"></span> of the <span data-v="stats.gc"></span> giant-component characters have an infobox, and the rest are left out of this test. Characters listed as an "alliance" (a partner rather than a team) were removed from the team lists.</div>
+  </section>
+
+  <!-- ================================================= 3 -->
+  <section class="stop" id="teams" style="--c:var(--green)">
+    <div class="stopname"><i></i>Stop 3 · Same line</div>
+    <h2>Teams do shape who links to whom</h2>
+    <p>Of the <span data-v="homophily.edges" data-fmt="int"></span> links between two characters that both list teams, <b data-v="homophily.observed" data-fmt="pct"></b> join characters who share at least one team. When the team lists are shuffled between characters <span data-v="params.label_shuffles" data-fmt="int"></span> times, it's <span data-v="homophily.null_mean" data-fmt="pct"></span> (never above <span data-v="homophily.null_hi" data-fmt="pct"></span>). That's <span data-v="homophily.ratio" data-fmt="x"></span> the chance rate. Teams are Marvel's lines, and most links run along them. The hoppers sit where many lines meet, which is why they're big. But big interchanges in the middle of the map aren't what holds the outskirts on.</p>
+  </section>
+
+  <!-- ================================================= 4 -->
+  <section class="stop" id="map" style="--c:var(--purple)">
+    <div class="stopname"><i></i>Stop 4 · Network map</div>
+    <h2>The Marvel metro</h2>
+    <p>The <span data-v="params.lines"></span> biggest teams, drawn as lines. Every character on at least one of them is a station. Characters on several lines become interchanges, joined by a vertical connector. Stations are ordered by how many of these lines they serve, and coloured by betweenness z-score. The first 24 are named, and you can hover the rest.</p>
+    <div class="controls" role="group" aria-label="station colour">
+      <span>Station colour:</span>
+      <button data-sc="z" aria-pressed="true">surprise (z)</button>
+      <button data-sc="deg" aria-pressed="false">degree</button>
+    </div>
+    <div class="metro" data-allow-scroll><figure id="figMetro" style="margin:0" aria-label="Metro map of the ten biggest Marvel teams"></figure></div>
+    <figcaption>Scroll sideways on a small screen. Hover a station for the character, its teams and its z-score.</figcaption>
+  </section>
+
+  <!-- ================================================= 5 -->
+  <section class="stop" id="attack" style="--c:var(--orange)">
+    <div class="stopname"><i></i>Stop 5 · Station closures</div>
+    <h2>Close the stations: what breaks the network?</h2>
+    <p>We close stations one at a time in four orders: biggest degree first, highest betweenness first, highest z first, and most teams first. We also close them at random (averaged over 20 runs). After each closure we measure what fraction of the original giant component is still connected.</p>
+    <figure id="figAttack" aria-label="Giant component size as characters are removed in different orders"></figure>
+    <p>After 30 closures: degree order leaves <span data-v="removal.degree.after30" data-fmt="pct"></span>, betweenness <span data-v="removal.betweenness.after30" data-fmt="pct"></span>, team count <span data-v="removal.teams.after30" data-fmt="pct"></span>, z-score <span data-v="removal.surprise (z).after30" data-fmt="pct"></span>, and random closures <span data-v="removal.random.after30" data-fmt="pct"></span>. Closing the hubs does the most damage. Closing the team hoppers or the surprising brokers first does less than closing the hubs. The network has no single fragile bridge. It's a dense centre that shrinks slowly, and pockets that fall off one by one.</p>
+  </section>
+
+  <!-- ================================================= verdict -->
+  <section class="stop" id="verdict" style="--c:var(--ink)">
+    <div class="stopname"><i></i>End of the line</div>
+    <h2>Hoppers are hubs, not bridges</h2>
+    <div class="verdict">
+      <div style="background:var(--blue)"><h3>Teams shape links</h3><p>Linked characters share a team <span data-v="homophily.ratio" data-fmt="x"></span> as often as chance.</p></div>
+      <div style="background:var(--red)"><h3>Hoppers aren't brokers</h3><p>Team count predicts degree, not betweenness beyond degree (ρ = <span data-v="stats.rho_teams_z" data-fmt="f2"></span>).</p></div>
+      <div style="background:var(--purple)"><h3>Gatekeepers are</h3><p>The surprising brokers are small characters on the paths into pockets: the New Universe, the Eternals, The Twelve.</p></div>
+    </div>
+    <h3 style="font:800 24px var(--cond);text-transform:uppercase;margin-top:20px">What surprised us</h3>
+    <p>We expected the hoppers to be the glue. Instead the glue is at the edges. In a dense centre every station is already connected many times over, and what's surprising are the obscure characters on the few paths out to the suburbs. The Avengers' busiest members don't hold Marvel together. Nightmask holds the New Universe on.</p>
+    <div class="notes">
+      <h3>Limitation</h3>
+      <p>Team lists are what Wikipedia's infoboxes say today. They're uneven: some list every one-issue team-up and some only the famous teams. Betweenness also treats every link as equally short, whether it's a passing mention or a lifelong partnership.</p>
+      <h3>Data</h3>
+      <p>The course's week-1 network (frozen August 2026), undirected giant component, with teams from the infobox "alliances" field (December 2026).</p>
+      <h3>Reproduce</h3>
+      <p><code>python docs/GoNuts/tools/infobox.py</code>, then <code>python docs/GoNuts/week3/build.py</code> (about 25 s, mostly the <span data-v="params.null"></span> rewired betweenness runs), which writes <code>week3/hoppers.json</code>.</p>
+      <h3>AI use</h3>
+      <p>Drafted with an AI assistant and checked against the JSON. Smaller AI models reviewed the scope, the numbers and the page.</p>
+    </div>
+  </section>
+</main>
+<nav class="gn-pager" aria-label="Weeks">
+  <a href="week2.html">‹ Week 2 · Old Money</a>
+  <a class="gn-next" href="week4.html">Week 4 · Time, Place or Thought? ›</a>
+</nav>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/gonuts.js"></script>
+<script src="../assets/week3.js"></script>
+</body>
+</html>
