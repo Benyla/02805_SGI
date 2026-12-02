@@ -63,8 +63,9 @@ def time_value(claims, pid):
     for c in claims.get(pid, []):
         dv = c.get("mainsnak", {}).get("datavalue")
         if dv and dv.get("type") == "time":
-            t = dv["value"]["time"]  # +1962-08-00T00:00:00Z
-            return t[1:11].replace("-00", "-01")
+            t = dv["value"]["time"]  # +1962-08-00T00:00:00Z or -0384-00-00T00:00:00Z
+            sign = "-" if t.startswith("-") else ""
+            return sign + t[1:11].replace("-00", "-01")
     return None
 
 

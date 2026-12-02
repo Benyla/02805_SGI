@@ -82,7 +82,11 @@ def wikidata_labels(nodes):
         born = None
         if p.get("born"):
             try:
-                y = int(p["born"][:5].replace("+", "")) if p["born"][0] in "+-" else int(p["born"][:4])
+                neg = p["born"].startswith("-")
+                y = int(p["born"].lstrip("+-")[:4])
+                # the first fetch dropped the sign of BC dates; the century list is BC-safe
+                if neg or n["era"] == "centuries BC":
+                    y = -abs(y)
                 born = y
             except ValueError:
                 pass
@@ -257,7 +261,7 @@ def main():
                         "stability": stability.get(k)} for k, p in methods.items()},
         "agreement": agreement, "scores": scores, "seed_spread": seed_spread,
         "jury_vs_jury": jury_vs_jury, "inside19": inside19,
-        "communities": comms, "travellers": travellers[:40], "era_short": ERA_SHORT,
+        "communities": comms, "travellers": travellers, "era_short": ERA_SHORT,
         "lang_top": lang_top, "nodes": node_out,
     }
     dump(out, HERE / "philosophers.json")
