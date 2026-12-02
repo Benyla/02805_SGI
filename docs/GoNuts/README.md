@@ -10,7 +10,7 @@ Seven free-form "Go Nuts" posts, one focused question per course week, each with
 | 2 | [Old Money](posts/week2.html) · [README](week2/README.md) | Is Marvel rich-get-richer? Attachment kernel measured in debut order vs shuffled history | ✅ done |
 | 3 | [Team Hoppers](posts/week3.html) · [README](week3/README.md) | Are team hoppers the bridges? Betweenness vs a degree-preserving null, team homophily, removal | ✅ done |
 | 4 | [Time, Place or Thought?](posts/week4.html) · [README](week4/README.md) | Do philosopher communities follow century, language or school? Time travellers | ✅ done |
-| 5 | [Frenemies](posts/week5.html) · [README](week5/README.md) | Signed links from sentences; structural balance; a word list on trial | ✅ done (labels made by AI, see below) |
+| 5 | [Frenemies](posts/week5.html) · [README](week5/README.md) | Signed links from sentences; structural balance; a word list on trial | ✅ done (AI labels, human spot-check κ = 0.60) |
 | 6 | [Written Differently](posts/week6.html) · [README](week6/README.md) | Does Wikipedia write women through relationships? Term contrast, index, Word2Vec axis | ✅ done |
 | 7 | [The Shadow Network](posts/week7.html) · [README](week7/README.md) | Rebuild the network from text (names, NER, embeddings); predict post-snapshot links | ✅ done |
 
@@ -76,6 +76,6 @@ Their findings and the fixes are listed in each week's README and in the section
 
 ## Open items for the group
 
-- **Week 5's 210 hand labels were made by the AI assistant.** Please relabel `week5/handlabels.tsv` (100 test sentences) yourselves and rerun `week5/build.py`. The page updates automatically.
+- **Week 5's labels were made by the AI assistant.** A blind human spot-check of 30 test sentences (`week5/spotcheck.html`) agrees 77% of the time (κ = 0.60). It is reported on the post.
 - Link locations (week 1), infobox teams (week 3) and debut years (week 2) come from today's Wikipedia (Dec 2026), not the Aug 2026 snapshot. The API's rate limits made fetching 303 old revisions impractical. Each post says so.
 - 21 of the 303 characters have been merged into other articles since August (week 1). They are missing from the infobox-based analyses.

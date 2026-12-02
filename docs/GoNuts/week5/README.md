@@ -65,9 +65,14 @@ Run: `python docs/GoNuts/week5/build.py` (about 30 s; needs networkx and numpy).
 
 `spotcheck.html` (built by `make_spotcheck.py`) is a blind click-through of 30 random test sentences that works offline. It downloads `handlabels_human.tsv`. Put that file here and rerun `build.py`, and the post reports human–AI agreement (and Cohen's κ) and scores the word lists against the human labels.
 
+**Done (group member, blind):**
+- 30 sentences, 77% agreement with the AI labels, Cohen's κ = 0.60.
+- 4 of the 7 disagreements are sentences the AI called "neither" where the human read an implied relationship.
+- On the human labels, the loud list is right on 60% of sentences against a 53% "neither" baseline. That agrees with the 66% vs 58% on the full test set, given n = 30.
+
 ## Missing / could be better
 
 - No grammar. A window can't tell who did what to whom. A dependency parse (subject/object of the cue verb) is the obvious next step but belongs to later weeks.
 - Aliases such as "Peter Parker" for Spider-Man aren't matched yet, so some edges look sentence-less.
-- **All 210 labels were made by the AI assistant** (one annotator, no agreement check). **To do for the group:** relabel `handlabels.tsv` (100 test sentences) yourselves and rerun `build.py`. The page updates automatically.
+- **The 210 labels were made by the AI assistant.** A human spot-check of 30 test sentences gives κ = 0.60 (see above). The other labels are still single-annotator.
 - Signs are decided per pair by majority vote, but validation is per sentence, so pair-level accuracy is unmeasured.
