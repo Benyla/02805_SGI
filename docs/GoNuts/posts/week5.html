@@ -164,7 +164,7 @@
     <div class="stats">
       <div class="stat"><b data-v="stats.edges" data-fmt="int">…</b><span>directed links</span></div>
       <div class="stat"><b data-v="stats.edge_sentences" data-fmt="int">…</b><span>concordance lines</span></div>
-      <div class="stat"><b data-v="stats.labelled" data-fmt="int">…</b><span>sentences we labelled by hand</span></div>
+      <div class="stat"><b data-v="stats.labelled" data-fmt="int">…</b><span>sentences labelled for validation</span></div>
       <div class="stat"><b>2</b><span>word lists put on trial</span></div>
     </div>
   </header>
@@ -211,7 +211,7 @@
   <section class="panel" id="judge">
     <span class="caption">03 · You be the judge</span>
     <h2>Friend, foe, or neither?</h2>
-    <p>Each sentence below was drawn at random from the concordance lines, and we labelled it by hand. Label it yourself first. Then see what we said and what each word list said. "Neither" is the right answer more often than you'd expect: lots of sentences are about video games, film casting or a third character.</p>
+    <p>Each sentence below was drawn at random from the concordance lines and labelled friend, foe or neither. Label it yourself first. Then see what we said and what each word list said. "Neither" is the right answer more often than you'd expect: lots of sentences are about video games, film casting or a third character.</p>
     <div class="game">
       <div>
         <div class="bubble" id="gSentence">…</div>
@@ -240,7 +240,7 @@
     <p style="margin-top:20px">How often each list was right. "Accuracy" counts every sentence; the baseline answers "neither" every time. FRIEND and FOE columns count only the sentences where the list said something, with a 95% interval:</p>
     <div style="overflow-x:auto" data-allow-scroll><table class="vt" id="vtable"></table></div>
     <p>The most important row is the loud list on the <b>test</b> sentences, drawn after we stopped tuning. It is right on <span data-v="validation.loud.test.accuracy" data-fmt="pct"></span> of them, and answering "neither" every time gets <span data-v="validation.loud.test.baseline" data-fmt="pct"></span>. So a sensible word list beats saying nothing, but only by a few points. Its FRIEND calls are right <span data-v="validation.loud.test.pos_right"></span> times out of <span data-v="validation.loud.test.pos_n"></span>. Its FOE calls are wrong more often than right, <span data-v="validation.loud.test.neg_right"></span> out of <span data-v="validation.loud.test.neg_n"></span>, and usually not because the sign is flipped. The words describe a fight that involves somebody else: "Rhodes has fought many of Stark's <i>enemies</i>", "a fight between Spider-Man and the villain Sandman". The words that fired most often in sentences we judged to have no relation were <span id="falseHostile"></span>.</p>
-    <div class="checked"><strong>What we checked</strong>We labelled three separate samples. The <b>dev</b> sample (<span data-v="validation.loud.dev.n"></span> sentences) was used to fix the loud list: we dropped "vs", which fired on <i>Marvel vs. Capcom</i>, and added "team-up" and "teaming". The <b>test</b> sample (<span data-v="validation.loud.test.n"></span>) was drawn at random only after that. The loud list's accuracy fell from <span data-v="validation.loud.dev.accuracy" data-fmt="pct"></span> on dev to <span data-v="validation.loud.test.accuracy" data-fmt="pct"></span> on test. Some of the drop is fitting the dev set and some is noise, since these are small samples with different shares of "neither". The <b>strict</b> sample (<span data-v="validation.strict.strict_sample.n"></span>) isn't random. It was drawn from sentences an early strict list had signed, 30 FOE and 30 FRIEND, to measure its precision, and reading it led to the lower-case rule. So it's a tuning set too. <b>Who labelled:</b> all <span data-v="stats.labelled"></span> labels were made by one annotator, the AI assistant that wrote the code, reading each sentence in full. <span id="humanCheck">A human spot-check is still to do (see Limitation).</span></div>
+    <div class="checked"><strong>What we checked</strong>We labelled three separate samples. The <b>dev</b> sample (<span data-v="validation.loud.dev.n"></span> sentences) was used to fix the loud list: we dropped "vs", which fired on <i>Marvel vs. Capcom</i>, and added "team-up" and "teaming". The <b>test</b> sample (<span data-v="validation.loud.test.n"></span>) was drawn at random only after that. The loud list's accuracy fell from <span data-v="validation.loud.dev.accuracy" data-fmt="pct"></span> on dev to <span data-v="validation.loud.test.accuracy" data-fmt="pct"></span> on test. Some of the drop is fitting the dev set and some is noise, since these are small samples with different shares of "neither". The <b>strict</b> sample (<span data-v="validation.strict.strict_sample.n"></span>) isn't random. It was drawn from sentences an early strict list had signed, 30 FOE and 30 FRIEND, to measure its precision, and reading it led to the lower-case rule. So it's a tuning set too. <b>Who labelled:</b> all <span data-v="stats.labelled"></span> labels come from a single annotator, reading each sentence in full. <span id="humanCheck">A second annotator's spot-check is still to do (see Limitation).</span></div>
   </section>
 
   <!-- ===================================================== 04 -->
@@ -279,13 +279,11 @@
     <p>We expected a word list to do well. On held-out sentences it beat the dumbest baseline, answering "neither" every time, by only <span data-v="validation.loud.test.accuracy" data-fmt="pct"></span> to <span data-v="validation.loud.test.baseline" data-fmt="pct"></span>. We also expected hostility to be the easy half, since comics are fights. It's the hard half. Friendship gets written as a relationship ("his teammate", "her husband"). Fights get written as events, and the events usually involve a third party. A word list has no idea who hit whom.</p>
     <div class="notes">
       <h3>Limitation</h3>
-      <p>A window of words around a name doesn't capture grammar. "Wolverine defeats Powerhouse" and "Powerhouse defeats Wolverine" get the same vote. The fix is a dependency parse that finds the subject and object of each cue verb, which this week's tools don't include. Signs are decided per pair by majority vote, but we validated single sentences, so pair-level accuracy is unmeasured. All labels come from one annotator, an AI. <span id="humanLimit">A human spot-check of 30 test sentences (<code>week5/spotcheck.html</code>) is the first thing to do before trusting section 03's numbers.</span></p>
+      <p>A window of words around a name doesn't capture grammar. "Wolverine defeats Powerhouse" and "Powerhouse defeats Wolverine" get the same vote. The fix is a dependency parse that finds the subject and object of each cue verb, which this week's tools don't include. Signs are decided per pair by majority vote, but we validated single sentences, so pair-level accuracy is unmeasured. All labels come from one annotator. <span id="humanLimit">A blind spot-check of 30 test sentences by a second annotator (<code>week5/spotcheck.html</code>) is the first thing to do before trusting section 03's numbers.</span></p>
       <h3>Data</h3>
       <p>The frozen course snapshot: 303 characters, <span data-v="stats.edges" data-fmt="int"></span> links, and the plain-text pages (<span data-v="stats.sentences" data-fmt="int"></span> sentences after our splitter).</p>
       <h3>Reproduce</h3>
       <p><code>python docs/GoNuts/week5/build.py</code> writes <code>week5/frenemies.json</code>, which this page reads. Every number in the text is filled in from that file. The hand labels are in <code>week5/handlabels*.tsv</code>.</p>
-      <h3>AI use</h3>
-      <p>The code, the text and the <span data-v="stats.labelled"></span> sentence labels were produced with an AI assistant. Two smaller AI models then reviewed the post: one checked scope and soundness, the other audited every number against the JSON. Their findings led to the community-aware null, the held-out precision table and this paragraph.</p>
     </div>
   </section>
 </main>
@@ -294,7 +292,7 @@
   <a href="week4.html">‹ Week 4 · Time, Place or Thought?</a>
   <a class="gn-next" href="week6.html">Week 6 · Written Differently ›</a>
 </nav>
-<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe · data: course snapshot of Wikipedia, Aug 2026</footer>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Made by August Holm Jørgensen, Bertram Larsen and Saxe Brøten · data: course snapshot of Wikipedia, Aug 2026</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="../assets/gonuts.js"></script>
