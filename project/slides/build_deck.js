@@ -166,79 +166,76 @@ Then count: ghost-like names hold 75% of mood-playlist slots, against 1% on the 
 
 // ================================================================ slide 2
 {
-  const s = newSlide("Network analysis", "2  ·  Network analysis: who makes the music?",
-    "Credits show hundreds of artists; recording codes show eight houses");
-  const x = M, w = 3.85, ch = 1.45, g = 0.45, y0 = 1.6, pad = 0.22;
-  const ys = [y0, y0 + ch + g, y0 + 2 * (ch + g)];
-  ys.forEach((y, i) => card(s, x, y, w, ch, i === 2 ? ANSWER : CARD, `flow card ${i + 1}`));
-  arrow(s, x + w / 2, ys[0] + ch + 0.06, x + w / 2, ys[1] - 0.06);
-  arrow(s, x + w / 2, ys[1] + ch + 0.06, x + w / 2, ys[2] - 0.06);
+  const s = newSlide("Network analysis", "2  ·  Network analysis: houses and links",
+    "Two networks: who makes the music, and how Spotify links it");
+  const cw = (W - 2 * M - 0.5) / 2, lx = M, rx = M + cw + 0.5;
 
-  const tx = x + pad, tw = w - 2 * pad;
-  text(s, "The credits say: self-released", { x: tx, y: ys[0] + 0.15, w: tw, h: 0.35, fontSize: 16, bold: true, color: NAVY });
-  text(s, [{ text: "Artist  ", options: { color: MUTED } }, { text: "<name>", options: { italic: true, breakLine: true } },
-           { text: "Label   ", options: { color: MUTED } }, { text: "<the same name>", options: { italic: true } }],
-       { x: tx, y: ys[0] + 0.52, w: tw, h: 0.5, fontSize: 13 });
-  text(s, [{ text: "55%", options: { bold: true, color: GHOST } }, { text: " of ghost-like names (real: 13%)" }],
-       { x: tx, y: ys[0] + 1.05, w: tw, h: 0.3, fontSize: 13 });
+  text(s, [{ text: "● ", options: { color: GHOST } }, { text: "ghost-like name      " },
+           { text: "● ", options: { color: REAL } }, { text: "real artist      " },
+           { text: "● ", options: { color: "1F1F1E" } }, { text: "house (left)" }],
+       { x: M, y: 1.4, w: W - 2 * M, h: 0.3, fontSize: 13, color: MUTED, align: "center" });
 
-  text(s, "The recording code says who", { x: tx, y: ys[1] + 0.15, w: tw, h: 0.35, fontSize: 16, bold: true, color: NAVY });
-  text(s, [{ text: "ISRC  ", options: { color: MUTED } }, { text: "SE69Z", options: { bold: true, color: GHOST } },
-           { text: " 26 00123" }], { x: tx, y: ys[1] + 0.52, w: tw, h: 0.35, fontSize: 16, fontFace: "Courier New" });
-  text(s, "First five characters = who registered the recording: the house",
-       { x: tx, y: ys[1] + 0.9, w: tw, h: 0.5, fontSize: 13 });
+  // 1 ownership: names around the house that registered their recordings
+  step(s, 1, "Who registered each name: the house", lx, 1.85, cw);
+  const hw = 4.88;
+  fig(s, "s2_houses.png", lx + (cw - hw) / 2, 2.4, hw,
+      "Ownership network: artist names around the house that registered their recordings");
+  text(s, [{ text: "House", options: { bold: true } },
+           { text: " = first 5 characters of a recording’s ISRC code, i.e. who registered it. " },
+           { text: "The credits say “self-released”; the codes say otherwise." }],
+       { x: lx, y: 5.5, w: cw, h: 0.68, fontSize: 13 });
 
-  text(s, "Link each name to its house", { x: tx, y: ys[2] + 0.15, w: tw, h: 0.35, fontSize: 16, bold: true, color: NAVY });
-  text(s, "A bipartite network: names on one side, the houses that registered their recordings on the other",
-       { x: tx, y: ys[2] + 0.55, w: tw, h: 0.8, fontSize: 13 });
+  // 2 recommendation: "Fans also like" links between the same names
+  step(s, 2, "Who Spotify links each name to", rx, 1.85, cw);
+  const nw = 5.6;
+  fig(s, "s2_network.png", rx + (cw - nw) / 2, 2.4, nw,
+      "Fans also like network between the same names, with the eight largest clusters named after their main home playlist");
+  text(s, [{ text: "Directed links", options: { bold: true } },
+           { text: " (drawn without arrows): each name → the artists on its “Fans also like” list. Clusters are named after their names’ most common " },
+           { text: "home playlist", options: { bold: true } },
+           { text: " (where a name has most slots)." }],
+       { x: rx, y: 5.5, w: cw, h: 0.68, fontSize: 13 });
 
-  // the network, fed by the third card
-  const nx = 4.95, nw = W - M - nx;
-  arrow(s, x + w + 0.08, ys[2] + ch / 2, nx - 0.02, ys[2] + ch / 2);
-  text(s, [{ text: "● ", options: { color: GHOST } }, { text: "ghost-like name    " },
-           { text: "● ", options: { color: REAL } }, { text: "real artist    " },
-           { text: "● ", options: { color: "1F1F1E" } }, { text: "house that registered them" }],
-       { x: nx, y: y0, w: nw, h: 0.3, fontSize: 13, color: MUTED, align: "center" });
-  const fw2 = nw * 0.86;
-  fig(s, "s2_houses.png", nx + (nw - fw2) / 2, y0 + 0.35, fw2, "Ownership network: artist names around the house that registered their recordings");
-  text(s, [{ text: "81%", options: { bold: true, color: GHOST, fontSize: 26, fontFace: HEAD } },
-           { text: " of ghost-like names come from just 8 houses (7 Swedish)", options: { bold: true } }],
-       { x: nx, y: 6.3, w: nw, h: 0.55, fontSize: 17, valign: "middle", align: "center" });
+  // bottom line of each column
+  card(s, lx, 6.25, cw, 0.68, ANSWER, "answer 1");
+  text(s, "81%", { x: lx + 0.2, y: 6.25, w: 1.1, h: 0.68, fontSize: 30, bold: true, color: GHOST, fontFace: HEAD,
+                   valign: "middle" });
+  text(s, "of ghost-like names come from just\n8 houses (7 of them Swedish)",
+       { x: lx + 1.35, y: 6.25, w: cw - 1.55, h: 0.68, fontSize: 14, bold: true, valign: "middle" });
+  card(s, rx, 6.25, cw, 0.68, ANSWER, "answer 2");
+  text(s, [{ text: "Next: ", options: { bold: true, color: GHOST } },
+           { text: "does Spotify funnel listeners from real artists to ghost-like names?", options: { bold: true } }],
+       { x: rx + 0.2, y: 6.25, w: cw - 0.4, h: 0.68, fontSize: 15, valign: "middle" });
 
   s.addNotes(
-`~3 min. Story: credits → recording code → network.
+`~3 min. Two networks built on the same names: left, who makes the music; right, how Spotify links it.
 
-The credits. On a ghost-like name's tracks, 55% list the artist's own name as the label, against 13% of the real artists on the same playlists. To a listener, each looks like an independent, self-released musician.
+1 Houses (left). In the credits, 55% of ghost-like names list their own name as the label (real artists: 13%), so each looks like a self-released musician. But every recording has an ISRC code, and its first five characters say who registered it (country + registrant). We call that the house; example: SE69Z is the largest house in our data. Linking every name to the house that registered most of its tracks gives a bipartite network: each dark dot is a house, the dots around it are its names; orange = ghost-like, blue = real.
+What it shows: real artists sit in many small houses. Ghost-like names pile up in a few huge ones: of the 2,311 ghost-like names with a code, 81% come from just eight houses with 194 to 377 names each. Seven of the eight use Swedish-issued codes, which fits the press reports. One is Firefly Entertainment, two belong to Overtone Studios (owned by Epidemic Sound), and for four no company appears anywhere in the credits.
+Caveat: a house is whoever registered the recording, a label or distributor, not necessarily the composer; 28% of mood slots have no code because the Deezer match failed.
 
-The recording code. Every recording has an ISRC; its first five characters identify who registered it (country + registrant). We call that the house. Example: SE69Z is the largest house in our data.
-
-The network. Link every name to the house that registered most of its tracks: a bipartite network. Each dark dot is a house, the dots around it are its names; orange = ghost-like, blue = real.
-
-What it shows. Real artists sit in many small houses. Ghost-like names pile up in a few huge ones: of the 2,311 ghost-like names with a code, 81% come from just eight houses with 194 to 377 names each. Seven of the eight use Swedish-issued codes, which fits the press reports. One is Firefly Entertainment, two belong to Overtone Studios (owned by Epidemic Sound), and for four no company appears anywhere in the credits.
-
-This does not depend on our flag: counting every slot by its own track's code, the eight largest houses registered 72% of coded mood-playlist slots, against 22% on genre playlists.
-
-Caveat: a house is whoever registered the recording, a label or distributor, not necessarily the composer; 28% of mood slots have no code because the Deezer match failed.`);
+2 "Fans also like" (right). Every artist page lists up to 20 similar artists. Each name gets a directed link to every name on its list that is also in our data (100,380 links collected; the drawing shows the largest connected group, without arrows). Louvain community detection splits it into clusters. We name each cluster after its main home playlist, the playlist where most of its names have most of their slots, and show the share of ghost-like names in it.
+At a glance the clusters look like playlists: Sleep, Jazz in the Background, Coffee Beats. Next question (slide 3): does Spotify use these links to funnel listeners from real artists to ghost-like names?`);
 }
 
 // ================================================================ slide 3
 {
-  const s = newSlide("NLP and recommender", "3  ·  NLP and the recommender",
-    "A listener can hardly tell, and the recommender mirrors the playlists");
+  const s = newSlide("Recommender and NLP", "3  ·  The recommender and NLP",
+    "The recommender mirrors the playlists, and a listener can hardly tell");
   const qx = M, qw = 3.1, fx = 4.0, fw = 4.9, ax = 9.3, aw = W - M - ax, rh = 2.3, pad = 0.22;
   const rows = [
-    { y: 1.5, n: 1, q: "Could a listener tell?",
+    { y: 1.5, n: 1, q: "Does Spotify funnel listeners to ghosts?",
+      how: "We compare the “Fans also like” links between real and ghost-like names with random links.",
+      fig: "s3_links.png", alt: "Fans-also-like links between real and ghost-like names, divided by chance",
+      a: [{ text: "No funnel.", options: { bold: true } }, { text: " Both directions are rarer than chance.", options: { breakLine: true } },
+          { text: "Clusters follow playlists ", options: { bold: true } }, { text: "(NMI\u00a00.70)", options: { color: GHOST, bold: true } },
+          { text: ", not houses (0.32).", options: {} }] },
+    { y: 3.95, n: 2, q: "Could a listener tell?",
       how: "For each thing a listener sees, we train a classifier (TF-IDF, CLIP, audio features) and test it on names it has not seen.",
       fig: "s3_auc.png", alt: "How well each kind of content predicts the flag (ROC AUC)",
       a: [{ text: "Name, titles and sound:", options: { bold: true } }, { text: " close to guessing.", options: { breakLine: true } },
           { text: "Only the bio gives it away, and just ", options: {} }, { text: "22%", options: { bold: true, color: GHOST } },
           { text: " of ghost-like names have one.", options: {} }] },
-    { y: 3.95, n: 2, q: "Does the recommender push listeners to ghosts?",
-      how: "We compare the “Fans also like” links between real and ghost-like names with random links.",
-      fig: "s3_links.png", alt: "Fans-also-like links between real and ghost-like names, divided by chance",
-      a: [{ text: "No.", options: { bold: true } }, { text: " Both directions are rarer than chance.", options: { breakLine: true } },
-          { text: "Keep the playlists fixed and most of the gap disappears: ", options: {} },
-          { text: "the links follow the playlists.", options: { bold: true } }] },
   ];
   rows.forEach((r) => {
     card(s, qx, r.y, qw, rh, CARD, `question ${r.n}`);
@@ -258,14 +255,14 @@ Caveat: a house is whoever registered the recording, a label or distributor, not
   s.addNotes(
 `~3 min. Two questions, each: question → result → answer.
 
+Does the recommender funnel listeners to ghosts? (The question from slide 2.) Every artist page lists up to 20 "Fans also like" artists. We compared the links with random links that keep each page's number of links (grey), and with random links that may only point into the same playlist (dark).
+We expected a funnel from real artists to ghosts. There is none: real → ghost is 0.48× chance and ghost → real 0.56×, both reduced. Inside the same playlist the gap almost closes (0.82× and 0.86×): listeners who found a name on Sleep also listen to other Sleep names. Louvain clusters match the home playlist (NMI 0.70) far more than the house (0.32). Same-house names are linked a bit more than playlists alone explain (1.37×).
+
 Could a listener tell? For each thing a listener sees we trained a simple classifier to predict the flag, using mood-playlist names only, and scored it on names it had not seen (ROC AUC: 0.5 is guessing, 1 is perfect).
 - Sound 0.52: nothing. On the same playlist, ghost tracks sound like real ones (tempo, loudness, brightness, timbre from 624 previews).
 - Artist names 0.61, track titles 0.63: close to guessing. 58% of ghost-like names are a "Firstname Lastname", exactly as many as real artists: they are built to look like people.
 - Covers 0.75: covers carry a house style.
 - Bios 0.89, the NLP result: ghost bios describe a mood (quiet, calm, stillness), real bios a career (album, released, debut); named entities appear in 88% of real bios but 43% of ghost bios. But only 22% of ghost-like names have a bio at all (91% of real).
-
-Does the recommender push listeners to ghosts? Every artist page lists up to 20 "Fans also like" artists. We compared the links with random links that keep each page's number of links (grey), and with random links that may only point into the same playlist (dark).
-We expected a funnel from real artists to ghosts. There is none: real → ghost is 0.48× chance and ghost → real 0.56×, both reduced. Inside the same playlist the gap almost closes (0.82× and 0.86×): listeners who found a name on Sleep also listen to other Sleep names. Louvain clusters match the home playlist (NMI 0.70) far more than the house (0.32). Same-house names are linked a bit more than playlists alone explain (1.37×).
 
 Conclusion: ghost-like names get their listeners from the playlists (68% were found mainly through one of our editorial playlists), not from the recommender. And recording codes are a cheap, public audit tool for who is behind a playlist.`);
 }

@@ -136,6 +136,40 @@ def s2_houses() -> None:
     save(fig, "s2_houses")
 
 
+def s2_network() -> None:
+    """The 'Fans also like' network: the 8 largest clusters numbered, with a key naming each after
+    the home playlist most of its names come from (same network as the paper's Fig. 4A)."""
+    from src.figures.fig4_recommender import network_data
+    n = network_data()
+    xy, ghost = n["xy"], n["ghost"]
+    fig = plt.figure(figsize=(5.9, 3.2))
+    ax = fig.add_axes([0, 0, 0.53, 1])
+    ax.add_collection(LineCollection(n["segs"], colors="#8f8e89", linewidths=0.1, alpha=0.12, zorder=1,
+                                     rasterized=True))
+    order = np.argsort(ghost)  # real first, ghosts on top
+    ax.scatter(xy[order, 0], xy[order, 1], s=1.6, c=np.where(ghost[order], GHOST, REAL), lw=0, zorder=2,
+               rasterized=True)
+    for c in n["clusters"]:
+        ax.scatter([c["x"]], [c["y"]], s=150, facecolor="white", edgecolor=INK, lw=0.9, zorder=5)
+        ax.text(c["x"], c["y"], str(c["k"]), fontsize=10, weight="bold", ha="center", va="center", color=INK,
+                zorder=6)
+    ax.set_xlim(xy[:, 0].min() - 1, xy[:, 0].max() + 1)
+    ax.set_ylim(xy[:, 1].min() - 1, xy[:, 1].max() + 1)
+    ax.set_aspect("equal", adjustable="datalim")
+    ax.set_axis_off()
+    # key: cluster number, home playlist, share of ghost-like names
+    kx = 0.565
+    fig.text(kx, 0.97, "Main home playlist", fontsize=11, color=MUTED, va="top")
+    fig.text(0.995, 0.97, "% ghost-like", fontsize=11, color=MUTED, va="top", ha="right")
+    for i, c in enumerate(n["clusters"]):
+        y = 0.86 - i * 0.108
+        fig.text(kx, y, str(c["k"]), fontsize=12, weight="bold", color=INK, va="center")
+        fig.text(kx + 0.04, y, c["name"], fontsize=11.5, color=INK, va="center")
+        fig.text(0.995, y, f"{c['share']:.0%}", fontsize=12, weight="bold", va="center", ha="right",
+                 color=GHOST if c["share"] >= 0.5 else REAL)
+    save(fig, "s2_network")
+
+
 # ------------------------------------------------------------------ slide 3
 def s3_auc() -> None:
     """How well each thing a listener sees predicts the flag (ROC AUC)."""
@@ -202,6 +236,7 @@ def main() -> None:
     s1_slots()
     s1_check()
     s2_houses()
+    s2_network()
     s3_auc()
     s3_links()
 

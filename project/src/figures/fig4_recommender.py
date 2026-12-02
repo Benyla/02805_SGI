@@ -76,7 +76,10 @@ def group_in_a_box(g: ig.Graph, cvec: np.ndarray) -> np.ndarray:
     return xy
 
 
-def panel_network(ax) -> None:
+def network_data() -> dict:
+    """The "Fans also like" network for panel A (and the talk's slide 2): node positions, edges,
+    ghost flags, and the 8 largest clusters ranked by share of ghost-like names, each named after
+    the home playlist most of its names come from."""
     df = pd.read_parquet(PROCESSED / "artist_features.parquet")
     e = load("fans_also_like_edges")
     e = e[e.source_artist_id.isin(df.index) & e.target_artist_id.isin(df.index)]
@@ -97,18 +100,29 @@ def panel_network(ax) -> None:
         np.save(path, xy)
     ghost = df.ghost.reindex(names).to_numpy(bool)
     E = np.array(giant.get_edgelist())
-    segs = np.stack([xy[E[:, 0]], xy[E[:, 1]]], 1)
-    ax.add_collection(LineCollection(segs, colors="#9f9e98", linewidths=0.1, alpha=0.12,
-                                     zorder=1, rasterized=True))
-    order = np.argsort(ghost)  # real first, ghosts on top
-    ax.scatter(xy[order, 0], xy[order, 1], s=2.2, c=np.where(ghost[order], GHOST, REAL), lw=0,
-               zorder=2, rasterized=True)
-    # label the largest communities in two outer columns with leader lines
     pa = placement()
     home = pa.groupby("artist_id").name.agg(lambda s: s.value_counts().index[0])
     lab = pd.DataFrame({"c": cvec, "x": xy[:, 0], "y": xy[:, 1], "g": ghost,
                         "home": home.reindex(names).to_numpy()})
-    # label the largest clusters directly on top of them (white halo keeps text readable)
+    # the 8 largest clusters, numbered by share of ghost-like names (highest first)
+    top8 = lab.c.value_counts().index[:8]
+    top8 = sorted(top8, key=lambda c: -lab.loc[lab.c == c, "g"].mean())
+    clusters = []
+    for k, c in enumerate(top8, start=1):
+        d = lab[lab.c == c]
+        clusters.append(dict(k=k, x=d.x.median(), y=d.y.median(), name=d.home.value_counts().index[0].strip(),
+                             share=d.g.mean()))
+    return dict(xy=xy, segs=np.stack([xy[E[:, 0]], xy[E[:, 1]]], 1), ghost=ghost, clusters=clusters)
+
+
+def panel_network(ax) -> None:
+    n = network_data()
+    xy, ghost = n["xy"], n["ghost"]
+    ax.add_collection(LineCollection(n["segs"], colors="#9f9e98", linewidths=0.1, alpha=0.12,
+                                     zorder=1, rasterized=True))
+    order = np.argsort(ghost)  # real first, ghosts on top
+    ax.scatter(xy[order, 0], xy[order, 1], s=2.2, c=np.where(ghost[order], GHOST, REAL), lw=0,
+               zorder=2, rasterized=True)
     xmin, xmax = xy[:, 0].min(), xy[:, 0].max()
     ymin, ymax = xy[:, 1].min(), xy[:, 1].max()
     pad = 0.015 * (xmax - xmin)
@@ -117,16 +131,11 @@ def panel_network(ax) -> None:
     ax.set_aspect("equal", adjustable="box")
     # number the largest clusters on the network and explain the numbers in a key below
     key = []
-    # the 8 largest clusters, numbered by share of ghost-like names (highest first)
-    top8 = lab.c.value_counts().index[:8]
-    top8 = sorted(top8, key=lambda c: -lab.loc[lab.c == c, "g"].mean())
-    for k, c in enumerate(top8, start=1):
-        d = lab[lab.c == c]
-        name = d.home.value_counts().index[0].strip()
-        ax.scatter([d.x.median()], [d.y.median()], s=58, facecolor="white", edgecolor=TEXT, lw=0.7, zorder=5)
-        ax.text(d.x.median(), d.y.median(), str(k), fontsize=6, fontweight="bold", ha="center", va="center",
+    for c in n["clusters"]:
+        ax.scatter([c["x"]], [c["y"]], s=58, facecolor="white", edgecolor=TEXT, lw=0.7, zorder=5)
+        ax.text(c["x"], c["y"], str(c["k"]), fontsize=6, fontweight="bold", ha="center", va="center",
                 color=TEXT, zorder=6)
-        key.append(f"$\\bf{{{k}}}$  {name} ({d.g.mean():.0%})")
+        key.append(f"$\\bf{{{c['k']}}}$  {c['name']} ({c['share']:.0%})")
     for k, line in enumerate(key):
         col, row = divmod(k, 4)
         ax.text(-0.02 + 0.7 * col, -0.06 - 0.034 * row, line, transform=ax.transAxes, ha="left", va="top",
