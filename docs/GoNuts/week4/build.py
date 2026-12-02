@@ -40,7 +40,8 @@ ERA_ORDER = ["centuries BC", "1st through 10th centuries", "11th through 14th ce
              "15th and 16th centuries", "17th century", "18th century", "19th century"]
 ERA_SHORT = ["BC", "1st–10th c.", "11th–14th c.", "15th–16th c.", "17th c.", "18th c.", "19th c."]
 ERA_MID = [-400, 600, 1250, 1500, 1650, 1750, 1850]   # fallback birth year when Wikidata has none
-TRAVEL_YEARS = 500      # a traveller sits this far from their community's median birth year
+TRAVEL_YEARS = 500      # (kept for reference)
+IQR_MARGIN = 300        # a traveller is born >= 300 years outside their community's middle half
 MIN_COMM = 15
 
 
@@ -184,6 +185,35 @@ def main():
             vals_c = [jury_score(p, lab, common)[0] for p in runs[m]]
             seed_spread[m][j] = {"min": min(vals), "max": max(vals), "mean": float(np.mean(vals)),
                                  "min_common": min(vals_c), "max_common": max(vals_c)}
+    # null: Louvain on degree-preserving rewired copies of the network -> AMI with each jury
+    null_ami = {j: [] for j in juries}
+    for s_ in range(10):
+        R = gc.copy()
+        nx.double_edge_swap(R, nswap=10 * R.number_of_edges(), max_tries=10 ** 7, seed=s_)
+        pr = louvain(R, s_)
+        for j, lab in juries.items():
+            null_ami[j].append(jury_score(pr, lab, common)[0])
+    null_out = {j: {"mean": float(np.mean(v)), "max": float(np.max(v))} for j, v in null_ami.items()}
+    # granularity-fair juries: every jury cut to its 7 most common labels (eras have 7)
+    def topk(lab, k=7):
+        cnt = collections.Counter(lab[n] for n in common if lab[n] is not None)
+        keep = {x for x, _ in cnt.most_common(k)}
+        return {n: (lab[n] if lab[n] in keep else None) for n in order}
+    birth_bins = {n: int(np.searchsorted(np.percentile([born[m] for m in common], [100 / 7 * i for i in range(1, 7)]), born[n])) for n in order}
+    fair = {}
+    for j, lab in (("time", era), ("time_bins", birth_bins), ("place", topk(lang)), ("thought", topk(mov))):
+        sub = [n for n in common if lab[n] is not None]
+        fair[j] = {"ami": jury_score(methods["louvain"], lab, sub)[0], "n": len(sub),
+                   "k": len({lab[n] for n in sub})}
+    # Infomap seed range
+    im_runs = [infomap_partition(gc, seed=s_) for s_ in range(1, 11)]
+    seed_spread["infomap"] = {}
+    for j, lab in juries.items():
+        vals_c = [jury_score(p, lab, common)[0] for p in im_runs]
+        vals = [jury_score(p, lab)[0] for p in im_runs]
+        seed_spread["infomap"][j] = {"min": min(vals), "max": max(vals), "mean": float(np.mean(vals)),
+                                     "min_common": min(vals_c), "max_common": max(vals_c)}
+
     # how much do the juries agree with each other? (on the common subset)
     jury_vs_jury = {f"{a}|{b}": ami([juries[a][n] for n in common], [juries[b][n] for n in common])
                     for a in juries for b in juries if a < b}
@@ -221,7 +251,10 @@ def main():
         if c["id"] not in big:
             continue
         gap = born[n] - c["median"]
-        if abs(gap) >= TRAVEL_YEARS:
+        outside_iqr = born[n] < c["q1"] - IQR_MARGIN or born[n] > c["q3"] + IQR_MARGIN
+        n_inside = sum(1 for m in gc[n] if cid[m] == cid[n])
+        is_hub = nodes[n]["name"] == c["hub"]
+        if outside_iqr and gc.degree(n) >= 3 and n_inside >= 2 and not is_hub:
             inside = [(m, gc[n][m]["weight"]) for m in gc[n] if cid[m] == cid[n]]
             outside = [(m, gc[n][m]["weight"]) for m in gc[n] if cid[m] != cid[n]]
             travellers.append({
@@ -233,6 +266,8 @@ def main():
                 "desc": nodes[n]["description"][:220],
             })
     travellers.sort(key=lambda t: -abs(t["gap"]))
+    anchors = [{"name": c["hub"], "comm": c["id"], "median": c["median"],
+                "born": born[next(n for n in part[c["id"]] if nodes[n]["name"] == c["hub"])]} for c in comms if c["id"] in big]
     # how many famous ancients get dragged forward vs moderns pulled back
     trav_back = sum(1 for t in travellers if t["gap"] < 0)
     trav_fwd = sum(1 for t in travellers if t["gap"] > 0)
@@ -244,7 +279,7 @@ def main():
     q = {k: nx.community.modularity(gc, p, weight=None if k != "louvain_w" else "weight") for k, p in methods.items()}
     lang_top = collections.Counter(lang[n] for n in order if lang[n]).most_common(10)
     out = {
-        "params": {"seeds": len(SEEDS), "travel_years": TRAVEL_YEARS, "min_comm": MIN_COMM},
+        "params": {"seeds": len(SEEDS), "iqr_margin": IQR_MARGIN, "min_comm": MIN_COMM, "null_rewires": 10, "infomap_seeds": 10},
         "stats": {
             "nodes": len(nodes), "gc_nodes": gc.number_of_nodes(), "gc_edges": gc.number_of_edges(),
             "gc_weight": int(sum(w for _, _, w in gc.edges(data="weight"))),
@@ -259,6 +294,8 @@ def main():
         "methods": {k: {"name": method_names[k], "n_comm": len(p), "q": q[k],
                         "n_big": sum(1 for c in p if len(c) >= MIN_COMM),
                         "stability": stability.get(k)} for k, p in methods.items()},
+        "null_rewired": null_out, "fair": fair, "anchors": anchors,
+        "aristotle_inside": next((sum(1 for m in gc[n] if cid[m] == cid[n]) for n in order if nodes[n]["name"] == "Aristotle"), None),
         "agreement": agreement, "scores": scores, "seed_spread": seed_spread,
         "jury_vs_jury": jury_vs_jury, "inside19": inside19,
         "communities": comms, "travellers": travellers, "era_short": ERA_SHORT,
@@ -271,6 +308,7 @@ def main():
         print(m, {j: (round(v["ami"], 3), v["n"], round(v["ami_common"], 3)) for j, v in s.items()})
     print("jury vs jury", {k: round(v, 3) for k, v in jury_vs_jury.items()})
     print("inside 19th", inside19)
+    print("null", null_out); print("fair", fair); print("infomap spread", seed_spread["infomap"])
     print("travellers", len(travellers), [(t["name"], t["born"], t["comm_hub"], round(t["comm_median"])) for t in travellers[:12]])
 
 

@@ -79,7 +79,7 @@
       .attr("stroke", (n) => (mode === "trav" && travellers.has(n.id) ? INK : "none")).attr("stroke-width", 0.8)
       .on("mousemove", (e, n) => {
         const t = travellers.get(n.id);
-        tip.show(e, `<b>${esc(n.name)}</b> · born ${yr(n.y)}${n.wd ? "" : " (century midpoint)"}<br>${esc(n.l || "language unknown")}${n.m ? " · " + esc(n.m) : ""}<br>${n.d} links${t ? `<br><b>time traveller</b>: ${Math.abs(Math.round(t.gap))} years from this row's median` : ""}`);
+        tip.show(e, `<b>${esc(n.name)}</b> · born ${yr(n.y)}${n.wd ? "" : " (century midpoint)"}<br>${esc(n.l || "language unknown")}${n.m ? " · " + esc(n.m) : ""}<br>${n.d} links${t ? `<br><b>time traveller</b>: born ${Math.abs(Math.round(t.gap))} years from this row's median` : ""}`);
       })
       .on("mouseleave", () => tip.hide())
       .on("click", (e, n) => panel(D.communities.find((c) => c.id === n.c)));
@@ -182,8 +182,13 @@
     $("travFilter").querySelectorAll("[data-tf]").forEach((o) => o.setAttribute("aria-pressed", o === b));
     travList();
   });
-  const ar = D.travellers.find((t) => t.name === "Aristotle");
-  if (ar) $("aristotle").textContent = `Even so, most of Aristotle's own links (${ar.outside} of ${ar.inside + ar.outside}) go outside that row.`;
+  const an = D.anchors.find((a) => a.name === "Aristotle");
+  if (an) $("aristotleGap").textContent = Math.round(an.median - an.born).toLocaleString("en-US");
+  const arNode = D.nodes.find((n) => n.name === "Aristotle");
+  if (arNode) {
+    const inside = D.aristotle_inside, total = arNode.d;
+    if (inside != null) $("aristotle").textContent = `Even so, most of his own links (${total - inside} of ${total}) go outside it.`;
+  }
 
   legend(); drawMap(); drawJury(); draw19(); travList();
   GN.onResize(() => { drawMap(); drawJury(); draw19(); });
