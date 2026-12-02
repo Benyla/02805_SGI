@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 5 · Frenemies</title>
+<meta name="description" content="Is the enemy of my enemy my friend? We give every Marvel wiki-link a sign from the sentence that makes it, test structural balance, and put the word list itself on trial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/gonuts.css">
+<style>
+  /* Week 5 is a comic book: newsprint, halftone dots, inked panel borders,
+     yellow caption boxes. Red is foe, blue is friend, everywhere. */
+  :root{
+    --paper:#fbf3dc; --paper-2:#f4e7c2; --ink:#141414; --ink-soft:#3b3530; --ink-faint:#6d655c;
+    --foe:#d7261e; --foe-soft:#f7c9c4; --friend:#1d63c9; --friend-soft:#c9dcf7;
+    --pow:#ffd23f; --none:#8a8378; --panel:#fffdf6;
+    --display:"Bangers", "Impact", system-ui, sans-serif;
+    --body:"Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --gn-bar-bg: rgba(20,20,20,.92); --gn-bar-accent: var(--pow);
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:64px; }
+  body{
+    margin:0; color:var(--ink); font:18px/1.6 var(--body);
+    background-color:var(--paper);
+    background-image: radial-gradient(rgba(215,38,30,.10) 1.2px, transparent 1.4px);
+    background-size: 9px 9px;
+  }
+  a{ color:var(--friend); }
+  a:hover{ color:var(--foe); }
+  :focus-visible{ outline:3px solid var(--pow); outline-offset:2px; }
+  .wrap{ max-width:1040px; margin:0 auto; padding:0 16px; }
+  h1,h2,h3{ font-family:var(--display); font-weight:400; letter-spacing:.03em; line-height:1.05; margin:0; }
+  p{ margin:.7rem 0; }
+  .muted{ color:var(--ink-faint); }
+  code{ font-size:.88em; background:var(--paper-2); padding:1px 5px; border-radius:3px; }
+
+  /* ------------------------------------------------ cover */
+  .cover{ position:relative; margin:28px auto 8px; padding:28px 24px 24px; background:var(--pow);
+    border:4px solid var(--ink); box-shadow:10px 10px 0 var(--ink); overflow:hidden; }
+  .cover::before{ content:""; position:absolute; inset:0; pointer-events:none;
+    background-image: radial-gradient(rgba(0,0,0,.13) 1.4px, transparent 1.6px); background-size:7px 7px; }
+  .cover > *{ position:relative; }
+  .issue{ display:flex; gap:12px; align-items:center; font:700 13px/1 var(--body); letter-spacing:.14em; text-transform:uppercase; }
+  .issue .no{ background:var(--ink); color:var(--pow); padding:6px 9px; font-family:var(--display); font-size:20px; letter-spacing:.06em; }
+  .cover h1{ font-size:clamp(64px, 15vw, 156px); color:var(--foe); margin:10px 0 4px;
+    -webkit-text-stroke:3px var(--ink); text-shadow:6px 6px 0 var(--ink); transform:rotate(-2deg); }
+  .cover h1 span{ color:var(--friend); }
+  .cover .q{ font:700 clamp(20px, 3.2vw, 28px)/1.25 var(--body); max-width:760px; margin:8px 0 18px; }
+  .burst{ position:absolute; right:18px; top:18px; width:132px; height:132px; display:grid; place-items:center;
+    background:var(--foe); color:#fff; font-family:var(--display); font-size:22px; text-align:center; line-height:1;
+    clip-path:polygon(50% 0,61% 18%,82% 8%,79% 30%,100% 35%,84% 51%,98% 69%,76% 71%,78% 93%,59% 82%,48% 100%,39% 81%,18% 92%,21% 70%,0 63%,17% 49%,4% 30%,25% 28%,22% 6%,41% 18%);
+    transform:rotate(9deg); }
+  @media (max-width:640px){ .burst{ display:none; } }
+  .stats{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px; }
+  @media (max-width:640px){ .stats{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  .stat{ background:var(--panel); border:3px solid var(--ink); padding:10px 12px; box-shadow:4px 4px 0 var(--ink); }
+  .stat b{ display:block; font-family:var(--display); font-size:34px; line-height:1; letter-spacing:.03em; }
+  .stat span{ font-size:14px; color:var(--ink-soft); }
+
+  /* ------------------------------------------------ panels */
+  .panel{ background:var(--panel); border:3px solid var(--ink); box-shadow:7px 7px 0 var(--ink);
+    padding:22px 22px 18px; margin:38px 0; position:relative; }
+  .panel > h2{ font-size:clamp(34px, 6vw, 52px); margin:6px 0 10px; }
+  .caption{ display:inline-block; background:var(--pow); border:3px solid var(--ink); padding:3px 10px;
+    font:700 13px/1.3 var(--body); letter-spacing:.12em; text-transform:uppercase; transform:rotate(-1deg);
+    position:absolute; top:-18px; left:16px; }
+  .lede{ font-size:20px; }
+  .checked{ margin-top:18px; border-top:3px dashed var(--ink); padding-top:12px; font-size:16px; }
+  .checked strong{ font-family:var(--display); font-weight:400; font-size:22px; letter-spacing:.04em; margin-right:6px; }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media (max-width:760px){ .grid2{ grid-template-columns:1fr; } }
+  .chip{ display:inline-block; padding:0 7px; border:2px solid var(--ink); border-radius:999px; font-size:13px;
+    font-weight:700; margin:2px 3px 2px 0; background:#fff; white-space:nowrap; }
+  .chip.foe{ background:var(--foe-soft); } .chip.friend{ background:var(--friend-soft); }
+  mark.foe{ background:var(--foe-soft); color:inherit; border-bottom:2px solid var(--foe); padding:0 2px; }
+  mark.friend{ background:var(--friend-soft); color:inherit; border-bottom:2px solid var(--friend); padding:0 2px; }
+  mark.name{ background:var(--pow); color:inherit; padding:0 2px; }
+  .verdict{ font-family:var(--display); font-size:16px; letter-spacing:.05em; padding:1px 7px; border:2px solid var(--ink); }
+  .v1{ background:var(--friend); color:#fff; } .v-1{ background:var(--foe); color:#fff; } .v0{ background:#eee; color:var(--ink-soft); }
+
+  /* ------------------------------------------------ instruments */
+  .inst{ border:3px solid var(--ink); padding:12px 14px; background:#fff; }
+  .inst h3{ font-size:30px; }
+  .inst.loud h3{ color:var(--foe); } .inst.strict h3{ color:var(--friend); }
+  .inst .words{ font-size:14px; max-height:120px; overflow:auto; margin-top:6px; }
+
+  /* ------------------------------------------------ concordance reader */
+  .controls{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:10px 0 12px; }
+  select{ max-width:100%; }
+  select, button, input[type=search]{ font:600 16px var(--body); border:3px solid var(--ink); background:#fff;
+    padding:6px 10px; color:var(--ink); }
+  button{ cursor:pointer; box-shadow:3px 3px 0 var(--ink); }
+  button:hover{ background:var(--pow); }
+  button:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink); }
+  .reader{ max-height:520px; overflow:auto; border:3px solid var(--ink); background:#fff; }
+  .rrow{ padding:10px 12px; border-bottom:2px dotted #bbb; }
+  .rrow h4{ margin:0 0 4px; font:700 16px var(--body); display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .rrow p{ margin:4px 0; font-size:15px; line-height:1.5; }
+  .rrow .nosent{ font-style:italic; color:var(--ink-faint); }
+  .legend{ font-size:14px; color:var(--ink-soft); }
+
+  /* ------------------------------------------------ game */
+  .game{ display:grid; grid-template-columns:1.4fr 1fr; gap:18px; }
+  @media (max-width:820px){ .game{ grid-template-columns:1fr; } }
+  .bubble{ position:relative; background:#fff; border:3px solid var(--ink); border-radius:22px; padding:18px 20px;
+    font-size:19px; line-height:1.5; min-height:150px; }
+  .bubble::after{ content:""; position:absolute; left:42px; bottom:-22px; border:11px solid transparent;
+    border-top:14px solid var(--ink); }
+  .who{ margin:28px 0 10px; font-weight:700; }
+  .choices{ display:flex; gap:10px; flex-wrap:wrap; }
+  .choices button{ font-family:var(--display); font-size:22px; letter-spacing:.05em; padding:6px 16px; }
+  .choices .bf{ background:var(--friend-soft); } .choices .bx{ background:var(--foe-soft); }
+  .reveal{ margin-top:12px; font-size:16px; min-height:80px; }
+  .score{ border:3px solid var(--ink); background:#fff; padding:12px; }
+  .score table{ width:100%; border-collapse:collapse; font-size:16px; }
+  .score td, .score th{ padding:5px 4px; border-bottom:1px solid #ddd; text-align:left; }
+  .score td.n{ text-align:right; font-variant-numeric:tabular-nums; font-weight:700; }
+
+  /* ------------------------------------------------ figures */
+  .fig{ margin:14px 0 4px; }
+  .fig svg{ display:block; width:100%; height:auto; overflow:visible; }
+  .fig figcaption{ font-size:15px; color:var(--ink-soft); margin-top:8px; }
+  .axis text{ font:13px var(--body); fill:var(--ink-soft); }
+  .axis path, .axis line{ stroke:var(--ink-soft); }
+  table.vt{ width:100%; border-collapse:collapse; font-size:15px; margin-top:10px; }
+  table.vt th, table.vt td{ border:2px solid var(--ink); padding:6px 8px; text-align:center; }
+  table.vt th{ background:var(--paper-2); }
+  table.vt td.l{ text-align:left; }
+
+  /* ------------------------------------------------ verdict */
+  .stamps{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; }
+  @media (max-width:820px){ .stamps{ grid-template-columns:1fr; } }
+  .stamp{ border:3px solid var(--ink); background:#fff; padding:14px; box-shadow:5px 5px 0 var(--ink); }
+  .stamp .tag{ display:inline-block; font-family:var(--display); font-size:26px; letter-spacing:.05em; padding:2px 10px;
+    border:4px solid currentColor; transform:rotate(-4deg); margin-bottom:8px; }
+  .stamp .tag.yes{ color:var(--friend); } .stamp .tag.no{ color:var(--foe); } .stamp .tag.maybe{ color:#b27c00; }
+  .stamp h3{ font-size:26px; margin:2px 0 6px; }
+  .notes{ columns:2 320px; column-gap:28px; font-size:16px; }
+  .notes h3{ font-size:22px; margin-top:4px; break-after:avoid; }
+  .notes p{ break-inside:avoid; }
+  footer.end{ text-align:center; font-size:14px; color:var(--ink-faint); padding:20px 16px 10px; }
+</style>
+</head>
+<body>
+<nav class="gn-bar" aria-label="Go Nuts">
+  <a class="gn-home" href="../index.html">Go Nuts</a>
+  <div class="gn-toc">
+    <a href="#reader">01 Lines</a><a href="#instruments">02 Instruments</a><a href="#judge">03 Judge</a>
+    <a href="#balance">04 Balance</a><a href="#river">05 Across</a><a href="#verdict">★ Verdict</a>
+  </div>
+  <span class="gn-week">Week 5 · Language I</span>
+</nav>
+
+<main class="wrap">
+  <header class="cover">
+    <div class="issue"><span class="no">#5</span> Marvel Wikipedia Comics · counting words</div>
+    <div class="burst">ENEMY OF MY ENEMY?!</div>
+    <h1>Frien<span>em</span>ies</h1>
+    <p class="q">Every Marvel wiki-link was written in a sentence. Read that sentence and the link gets a sign: friend or foe. Then the oldest question in social networks: <em>is the enemy of my enemy my friend?</em></p>
+    <div class="stats">
+      <div class="stat"><b data-v="stats.edges" data-fmt="int">…</b><span>directed links</span></div>
+      <div class="stat"><b data-v="stats.edge_sentences" data-fmt="int">…</b><span>concordance lines</span></div>
+      <div class="stat"><b data-v="stats.labelled" data-fmt="int">…</b><span>sentences we labelled by hand</span></div>
+      <div class="stat"><b>2</b><span>word lists put on trial</span></div>
+    </div>
+  </header>
+
+  <p class="lede">Heider's balance theory makes three predictions about triangles of people. The friend of my friend is my friend. The friend of my enemy is my enemy. The enemy of my enemy is my friend. Marvel's Wikipedia pages are full of friends and enemies, so the theory should be testable here. The tools are the ones from this week: concordance lines, a word list, and some counting. The hard part turned out to be whether a word list can tell a friend from a foe at all. Most of this post is about that question, because the answer decides which of the three predictions we can actually test.</p>
+
+  <!-- ===================================================== 01 -->
+  <section class="panel" id="reader">
+    <span class="caption">01 · Meanwhile, on every page…</span>
+    <h2>Every link has a line</h2>
+    <p>For each link A → B we pulled every sentence on A's page that names B. Names come from the page title and from the real name in brackets in the target's first sentence, so "Emil Blonsky" counts as the Abomination. That gives one concordance line per link. <b data-v="stats.edges_with_sentence" data-fmt="int"></b> of the <b data-v="stats.edges" data-fmt="int"></b> links (<span data-v="stats.edges_with_sentence_share" data-fmt="pct"></span>) have at least one sentence. For the other <b data-v="stats.edges_without_sentence" data-fmt="int"></b>, no sentence names the target. Some of these links live only in infoboxes, navigation templates and "See also" lists. Others use a name we don't match, like "Peter Parker" for Spider-Man. <a href="week1.html">Week 1</a> measures where links live on the page.</p>
+    <p>Some sentences relate nobody. <span data-v="stats.roster_sentences" data-fmt="int"></span> name five or more characters, like the Phoenix Force's tournament line-up of twenty heroes. These are rosters, and we drop them. For <span data-v="stats.roster_only" data-fmt="int"></span> links a roster was the only sentence there was.</p>
+    <div class="controls">
+      <label for="who">Read the lines for</label>
+      <select id="who"></select>
+      <label><input type="checkbox" id="onlycue"> only lines with a cue word</label>
+    </div>
+    <p class="legend">Cue words: <mark class="friend">friendly</mark> · <mark class="foe">hostile</mark>. Verdicts are shown as <span class="verdict v1">FRIEND</span> <span class="verdict v-1">FOE</span> <span class="verdict v0">–</span> for the loud and the strict word list.</p>
+    <div class="reader" id="readerList" aria-live="polite"></div>
+    <div class="checked"><strong>What we checked</strong>Name matching is case-sensitive and word-bounded. A name followed by another capitalised word doesn't count, so "Spider-Man Noir" isn't "Spider-Man". A name that several characters share ("She-Hulk", "Ghost Rider") goes to the one whose title is exactly that name. Three pages end up with no usable name (Human Torch (android), Jean Grey (X-Men film series), Spider-Man (Marvel Mangaverse)) because every form of their name belongs to someone else.</div>
+  </section>
+
+  <!-- ===================================================== 02 -->
+  <section class="panel" id="instruments">
+    <span class="caption">02 · Two instruments</span>
+    <h2>A loud word list and a strict one</h2>
+    <p>A sentence gets a sign from the words near the name. Each sentence votes friend, foe or nothing, and a pair's sign is the majority over every sentence on both pages. We built two word lists, and the second exists because the first failed its test (section 03).</p>
+    <div class="grid2">
+      <div class="inst loud">
+        <h3>Loud</h3>
+        <p>Actions and relationships within <b data-v="params.window_loud"></b> tokens of the name: <i>fought, defeated, killed, captured</i> against <i>helped, joined, rescued, teamed, married, sister</i>. It catches a lot and signs <b data-v="results.loud.pos" data-fmt="int"></b> pairs friend and <b data-v="results.loud.neg" data-fmt="int"></b> foe.</p>
+        <div class="words" id="lexLoud"></div>
+      </div>
+      <div class="inst strict">
+        <h3>Strict</h3>
+        <p>Only words that <em>name</em> a relationship, within <b data-v="params.window_strict"></b> tokens: <i>archenemy, foe, rival</i> against <i>ally, teammate, wife, brother</i>. It is quieter and signs <b data-v="results.strict.pos" data-fmt="int"></b> pairs friend and <b data-v="results.strict.neg" data-fmt="int"></b> foe.</p>
+        <div class="words" id="lexStrict"></div>
+      </div>
+    </div>
+    <div class="checked"><strong>What we checked</strong>A cue word only counts in lower case. Our first strict list called the Abomination's link to the Hulk hostile because of "The Amazing Spider-Man: <i>Lethal Foes</i>", and it read "Doctor <i>Nemesis</i>" as an enemy. Capitalised "Foes", "Nemesis" and "Friends" belong to titles and names, not relationships. We found this bug by reading the strict sample in section 03, so the strict numbers there are slightly optimistic.</div>
+  </section>
+
+  <!-- ===================================================== 03 -->
+  <section class="panel" id="judge">
+    <span class="caption">03 · You be the judge</span>
+    <h2>Friend, foe, or neither?</h2>
+    <p>Each sentence below was drawn at random from the concordance lines, and we labelled it by hand. Label it yourself first. Then see what we said and what each word list said. "Neither" is the right answer more often than you'd expect: lots of sentences are about video games, film casting or a third character.</p>
+    <div class="game">
+      <div>
+        <div class="bubble" id="gSentence">…</div>
+        <div class="who" id="gWho"></div>
+        <div class="choices">
+          <button class="bf" data-g="1">Friend</button>
+          <button class="bx" data-g="-1">Foe</button>
+          <button data-g="0">Neither</button>
+          <button id="gNext" title="skip to another sentence">Next ›</button>
+        </div>
+        <div class="reveal" id="gReveal" aria-live="polite"></div>
+      </div>
+      <div class="score">
+        <table>
+          <thead><tr><th>Agreement with our hand label</th><th class="n">right</th></tr></thead>
+          <tbody>
+            <tr><td>You</td><td class="n" id="sYou">0 / 0</td></tr>
+            <tr><td>Loud word list</td><td class="n" id="sLoud">0 / 0</td></tr>
+            <tr><td>Strict word list</td><td class="n" id="sStrict">0 / 0</td></tr>
+          </tbody>
+        </table>
+        <p class="muted" style="font-size:14px;margin-bottom:0">Scores count only the sentences you've labelled here. Our labels aren't gospel. We marked a sentence "neither" when it was mixed ("adversary… later his love interest and ally") or when the sign belonged to someone else.</p>
+      </div>
+    </div>
+
+    <p style="margin-top:20px">Over every sentence we labelled, this is how often each list was right <em>when it said something</em>:</p>
+    <table class="vt" id="vtable"></table>
+    <p>Friendly cues are mostly right. Hostile cues are mostly wrong, and usually not because the sign is flipped. The words describe a fight that involves somebody else: "Rhodes has fought many of Stark's <i>enemies</i>", "a fight between Spider-Man and the villain Sandman". The words that fired most often in sentences we judged to have no relation were <span id="falseHostile"></span>.</p>
+    <div class="checked"><strong>What we checked</strong>We labelled three separate random samples, so we never tested on the data we tuned on. The <b>dev</b> sample (<span data-v="validation.loud.dev.n"></span> sentences) was used to fix the loud list: we dropped "vs", which fired on <i>Marvel vs. Capcom</i>, and added "team-up" and "teaming". The <b>test</b> sample (<span data-v="validation.loud.test.n"></span>) was drawn only after that. The loud list's accuracy fell from <span data-v="validation.loud.dev.accuracy" data-fmt="pct"></span> on dev to <span data-v="validation.loud.test.accuracy" data-fmt="pct"></span> on test, a textbook case of fitting the dev set. The <b>strict</b> sample (<span data-v="validation.strict.strict_sample.n"></span>) was drawn from sentences the strict list had signed, to measure its precision.</div>
+  </section>
+
+  <!-- ===================================================== 04 -->
+  <section class="panel" id="balance">
+    <span class="caption">04 · The big fight</span>
+    <h2>Is the enemy of my enemy my friend?</h2>
+    <p>Take every triangle whose three links are all signed. Hide one link, look at the other two, and ask how often the hidden one is friendly. To see whether the answer means anything, shuffle the signs across the same links <span data-v="params.shuffles" data-fmt="int"></span> times. That keeps the triangles and the share of friends and foes, and destroys any structure. The grey band is where the shuffled networks land, 95% of the time.</p>
+    <figure class="fig" id="figBalance" aria-label="Probability that the closing link of a triangle is friendly, given its other two links, for both instruments, against a sign-shuffle null"></figure>
+    <figcaption class="muted" style="font-size:15px">Dot: observed share of friendly closing links. Grey bar: 95% range under sign shuffling. <i>n</i> is the number of (triangle, hidden link) cases. The strict list has very few enemies, so its foe rows rest on a handful of cases.</figcaption>
+    <p><b>Friend of a friend: yes, under both instruments.</b> With the loud list, <span data-v="results.loud.closing.pp.p_pos" data-fmt="pct"></span> of friend–friend wedges close with a friend, against <span data-v="results.loud.closing.pp.null_mean" data-fmt="pct"></span> in the shuffles (p <span data-v="results.loud.closing.pp.p_value" data-fmt="p"></span>). With the strict list it's <span data-v="results.strict.closing.pp.p_pos" data-fmt="pct"></span> against <span data-v="results.strict.closing.pp.null_mean" data-fmt="pct"></span> (p <span data-v="results.strict.closing.pp.p_value" data-fmt="p"></span>). Section 03 showed that friendly links are the trustworthy ones, so this result stands on solid words.</p>
+    <p><b>The enemy of my enemy: we can't tell.</b> The loud list has <span data-v="results.loud.closing.nn.n"></span> enemy–enemy cases and puts <span data-v="results.loud.closing.nn.p_pos" data-fmt="pct"></span> of them closing friendly, inside the null band. Two-thirds of its enemies aren't enemies, though, so this "no" is mostly noise. The strict list has only <span data-v="results.strict.closing.nn.n"></span> such cases. Wikipedia seldom names an enemy with a relationship word, and too rarely to settle Heider's most famous line.</p>
+    <div class="checked"><strong>What we checked</strong>The shuffle keeps the sign counts, so the band already allows for there being more friends than foes. We also read the triangles behind the strongest cell. Of the loud list's <span data-v="results.loud.ppp_n"></span> friend–friend–friend triangles, <span data-v="results.loud.ppp_top.0.n"></span> include <span data-v="results.loud.ppp_top.0.name"></span>, and the next most frequent members are mostly X-Men (<span id="pppTop"></span>). "Friend of a friend" here is partly "family of family" and "teammate of teammate", which is balance by construction. It's still a real finding about how Wikipedia writes these characters.</div>
+  </section>
+
+  <!-- ===================================================== 05 -->
+  <section class="panel" id="river">
+    <span class="caption">05 · Across the river</span>
+    <h2>Do enemies live in other communities?</h2>
+    <p>Run Louvain on the plain, unsigned network (<span data-v="stats.communities"></span> communities, modularity <span data-v="stats.modularity" data-fmt="f2"></span>). Then ask what share of friendly and hostile links fall <em>inside</em> a community. If signs ignored communities, foes would sit inside as often as the shuffled band says.</p>
+    <figure class="fig" id="figRiver" aria-label="Share of friendly and hostile links inside a community, per instrument, against a sign-shuffle null"></figure>
+    <p>Under both lists, hostile links sit inside a community less often than shuffled signs would: <span data-v="results.loud.community.within_neg" data-fmt="pct"></span> for loud (null <span data-v="results.loud.community.null_neg_lo" data-fmt="pct"></span>–<span data-v="results.loud.community.null_neg_hi" data-fmt="pct"></span>) and <span data-v="results.strict.community.within_neg" data-fmt="pct"></span> for strict (null <span data-v="results.strict.community.null_neg_lo" data-fmt="pct"></span>–<span data-v="results.strict.community.null_neg_hi" data-fmt="pct"></span>). Communities are friendlier inside than across. But the loud list's effect sits just outside the band, the strict list rests on only <span data-v="results.strict.neg"></span> hostile links, and both use our least reliable words. We call it tentative.</p>
+  </section>
+
+  <!-- ===================================================== verdict -->
+  <section class="panel" id="verdict">
+    <span class="caption">★ The verdict</span>
+    <h2>What survived both instruments</h2>
+    <div class="stamps">
+      <div class="stamp"><span class="tag yes">HOLDS</span><h3>Friend of my friend is my friend</h3><p>True under both word lists, and the friendly cues behind it are right about two times in three.</p></div>
+      <div class="stamp"><span class="tag no">CAN'T TELL</span><h3>Enemy of my enemy is my friend</h3><p>The loud list's enemies are mostly misreadings. The strict list finds too few to count. A word list isn't the instrument for this question.</p></div>
+      <div class="stamp"><span class="tag maybe">TENTATIVE</span><h3>Enemies live across communities</h3><p>Both lists agree in direction, just outside the shuffle band. It needs a better reading of the hostile sentences.</p></div>
+    </div>
+    <h3 style="font-size:30px;margin-top:26px">What surprised us</h3>
+    <p>We expected hostility to be the easy half, since comics are fights. It's the hard half. Friendship gets written as a relationship ("his teammate", "her husband"). Fights get written as events, and the events usually involve a third party. A word list has no idea who hit whom.</p>
+    <div class="notes">
+      <h3>Limitation</h3>
+      <p>A window of words around a name doesn't capture grammar. "Wolverine defeats Powerhouse" and "Powerhouse defeats Wolverine" get the same vote. The fix is a dependency parse that finds the subject and object of each cue verb. That's next week's toolbox, not this one.</p>
+      <h3>Data</h3>
+      <p>The frozen course snapshot: 303 characters, <span data-v="stats.edges" data-fmt="int"></span> links, and the plain-text pages (<span data-v="stats.sentences" data-fmt="int"></span> sentences after our splitter).</p>
+      <h3>Reproduce</h3>
+      <p><code>python docs/GoNuts/week5/build.py</code> writes <code>week5/frenemies.json</code>, which this page reads. Every number in the text is filled in from that file. The hand labels are in <code>week5/handlabels*.tsv</code>.</p>
+      <h3>AI use</h3>
+      <p>The code and the first drafts were written with an AI assistant. The hand labels were made by reading every sentence. Each claim on this page was checked against the JSON and the underlying text.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="gn-pager" aria-label="Weeks">
+  <a href="week4.html">‹ Week 4 · Time, Place or Thought?</a>
+  <a class="gn-next" href="week6.html">Week 6 · Written Differently ›</a>
+</nav>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe · data: course snapshot of Wikipedia, Aug 2026</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/gonuts.js"></script>
+<script src="../assets/week5.js"></script>
+</body>
+</html>

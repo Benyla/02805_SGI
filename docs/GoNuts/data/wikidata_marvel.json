@@ -1,0 +1,7646 @@
+{
+ "characters": {
+  "Q60146": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q9212",
+    "Q80919"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q1365108"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q96239200"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q47089006",
+    "Q1152040",
+    "Q23012785"
+   ],
+   "present_in_work": [
+    "Q115455309"
+   ],
+   "label": "Abomination",
+   "inception": null
+  },
+  "Q1735229": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q16251459"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115424329"
+   ],
+   "label": "Adam Warlock",
+   "inception": null
+  },
+  "Q1054789": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q469906"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Agent X",
+   "inception": null
+  },
+  "Q554230": {
+   "gender": [
+    "Q6581097",
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q5575969"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1618814",
+    "Q2712364",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q23012785",
+    "Q4386945",
+    "Q47089006",
+    "Q51995834",
+    "Q11032077",
+    "Q51879220"
+   ],
+   "present_in_work": [
+    "Q125471180"
+   ],
+   "label": "Ajak",
+   "inception": null
+  },
+  "Q3610734": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Alex Wilder",
+   "inception": null
+  },
+  "Q14475812": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q352292",
+    "Q599109"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q1152040",
+    "Q47089006",
+    "Q47090903"
+   ],
+   "present_in_work": [],
+   "label": "Anne Weying",
+   "inception": null
+  },
+  "Q2539373": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q1047918",
+    "Q3057681"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2005172",
+    "Q1083319",
+    "Q6394259"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Anole",
+   "inception": null
+  },
+  "Q2604744": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q7765843",
+    "Q10394716"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q3072707",
+    "Q3849448"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q47090903"
+   ],
+   "present_in_work": [],
+   "label": "Anya Corazón",
+   "inception": null
+  },
+  "Q4783369": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Arabian Knight",
+   "inception": null
+  },
+  "Q1277573": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q7089016",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115411239"
+   ],
+   "label": "Ares",
+   "inception": null
+  },
+  "Q4839658": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Backhand",
+   "inception": null
+  },
+  "Q2440279": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q311607",
+    "Q181900"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q4412856",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q2270826",
+    "Q115411239"
+   ],
+   "label": "Balder",
+   "inception": null
+  },
+  "Q1168463": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Battlestar",
+   "inception": null
+  },
+  "Q16839317": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q28020127"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q13091172"
+   ],
+   "label": "Baymax",
+   "inception": null
+  },
+  "Q1987662": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q675791"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960",
+    "Q22074477"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115411239"
+   ],
+   "label": "Beta Ray Bill",
+   "inception": null
+  },
+  "Q973050": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q938034",
+    "Q514974",
+    "Q1074284",
+    "Q2603976",
+    "Q5036576",
+    "Q7387302",
+    "Q2550236",
+    "Q111832939"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q569239",
+    "Q631369"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15711870",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q186446",
+    "Q520667",
+    "Q170612"
+   ],
+   "present_in_work": [
+    "Q221168",
+    "Q17042878",
+    "Q1340065",
+    "Q1990905",
+    "Q692715",
+    "Q2559819",
+    "Q383700",
+    "Q2608244",
+    "Q142322060"
+   ],
+   "label": "Betsy Braddock",
+   "inception": null
+  },
+  "Q2633611": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Bill Foster",
+   "inception": null
+  },
+  "Q4915814": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Bird-Brain",
+   "inception": null
+  },
+  "Q767453": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1858350",
+    "Q632771"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q110826383"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Black Bolt",
+   "inception": null
+  },
+  "Q912640": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q600790",
+    "Q609250"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q1333734",
+    "Q3194762"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q15711870",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q23012720"
+   ],
+   "present_in_work": [
+    "Q138333079"
+   ],
+   "label": "Black Cat",
+   "inception": null
+  },
+  "Q55605555": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Black Fox (Robert Paine)",
+   "inception": null
+  },
+  "Q4921080": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Black Jack Tarr",
+   "inception": null
+  },
+  "Q1149800": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Black Knight",
+   "inception": null
+  },
+  "Q3544444": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Black Marvel",
+   "inception": null
+  },
+  "Q998220": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q152098",
+    "Q322646",
+    "Q609250",
+    "Q632771"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q47090903",
+    "Q47102058"
+   ],
+   "present_in_work": [
+    "Q115424329"
+   ],
+   "label": "Black Panther",
+   "inception": null
+  },
+  "Q4921594": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Black Rider",
+   "inception": null
+  },
+  "Q369197": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q2527918",
+    "Q928358",
+    "Q691510",
+    "Q605093"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q3035892",
+    "Q2548090"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q782363"
+   ],
+   "label": "Black Widow",
+   "inception": null
+  },
+  "Q4923455": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Blackthorn",
+   "inception": null
+  },
+  "Q4923646": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q27947727",
+    "Q4762223"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1646179"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q128795952"
+   ],
+   "label": "Blackwulf",
+   "inception": null
+  },
+  "Q881024": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1892114",
+    "Q3072235",
+    "Q6715890"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q89049176",
+    "Q1114461",
+    "Q15711870",
+    "Q15773317",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q1152040",
+    "Q23012785",
+    "Q47102058",
+    "Q47090903",
+    "Q47089006",
+    "Q51908485"
+   ],
+   "present_in_work": [
+    "Q175011",
+    "Q3429263",
+    "Q159638",
+    "Q217008",
+    "Q583870",
+    "Q569934",
+    "Q2461966",
+    "Q401601",
+    "Q5935752",
+    "Q15984059"
+   ],
+   "label": "Blade",
+   "inception": null
+  },
+  "Q2906321": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Blazing Skull",
+   "inception": null
+  },
+  "Q119508142": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Blue Bullet",
+   "inception": null
+  },
+  "Q2016099": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Blue Diamond",
+   "inception": null
+  },
+  "Q4929083": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Blue Eagle",
+   "inception": null
+  },
+  "Q4929412": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1286406"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [
+    "Q4386945"
+   ],
+   "present_in_work": [],
+   "label": "Blue Marvel",
+   "inception": null
+  },
+  "Q3545619": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1994601",
+    "Q19560153"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461",
+    "Q15773347"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q19347291"
+   ],
+   "label": "Bob, Agent of Hydra",
+   "inception": null
+  },
+  "Q2735518": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q281762"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q128791227"
+   ],
+   "label": "Box",
+   "inception": null
+  },
+  "Q4955758": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q981976",
+    "Q256268"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q22074477",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Brain Drain",
+   "inception": null
+  },
+  "Q16987999": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Breeze Barton",
+   "inception": null
+  },
+  "Q113988109": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2603976"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q16658189",
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Brian Braddock",
+   "inception": null
+  },
+  "Q850685": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q67094518"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Bucky",
+   "inception": null
+  },
+  "Q4986067": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Bug",
+   "inception": null
+  },
+  "Q2267017": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q938034",
+    "Q1047918",
+    "Q2594763",
+    "Q3485603",
+    "Q5125501",
+    "Q4807121"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q631369",
+    "Q469794",
+    "Q2061990"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q22074477",
+    "Q15711870",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q186446",
+    "Q170612",
+    "Q47148949"
+   ],
+   "present_in_work": [
+    "Q25431158",
+    "Q1399747",
+    "Q1340065",
+    "Q383700",
+    "Q111550483"
+   ],
+   "label": "Cable",
+   "inception": null
+  },
+  "Q16828778": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Cammi",
+   "inception": null
+  },
+  "Q3888882": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q637245"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Khn'nr",
+   "inception": null
+  },
+  "Q2937657": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q67094518",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Captain Marvel",
+   "inception": null
+  },
+  "Q5036732": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Captain Midlands",
+   "inception": null
+  },
+  "Q5036840": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Captain Ultra",
+   "inception": null
+  },
+  "Q2973579": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Captain Universe",
+   "inception": null
+  },
+  "Q5039063": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q5920281",
+    "Q526461"
+   ],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Caretaker",
+   "inception": null
+  },
+  "Q5065882": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q19632"
+   ],
+   "first_appearance": [
+    "Q111449409"
+   ],
+   "creator": [
+    "Q631369",
+    "Q902536"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Ch'od",
+   "inception": null
+  },
+  "Q2957689": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q971041",
+    "Q599109"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115466677"
+   ],
+   "label": "Charcoal",
+   "inception": null
+  },
+  "Q734247": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Chase Stein",
+   "inception": null
+  },
+  "Q5122591": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q65967030",
+    "Q65048168"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Citizen V",
+   "inception": null
+  },
+  "Q2419540": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2323986",
+    "Q359610"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q21190845"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q139960375"
+   ],
+   "label": "Cloak and Dagger",
+   "inception": null
+  },
+  "Q4135919": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Coldblood",
+   "inception": null
+  },
+  "Q29098110": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q737778",
+    "Q3299451"
+   ],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Crane Mother",
+   "inception": null
+  },
+  "Q5185846": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Crippler",
+   "inception": null
+  },
+  "Q857921": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q2211423",
+    "Q8041529",
+    "Q938034"
+   ],
+   "first_appearance": [
+    "Q111312491"
+   ],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15711870",
+    "Q80447738",
+    "Q15773347",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q51996832"
+   ],
+   "present_in_work": [
+    "Q1399747",
+    "Q2307558",
+    "Q1365411",
+    "Q2253667",
+    "Q1340065",
+    "Q569934",
+    "Q369286",
+    "Q1990905",
+    "Q1509756",
+    "Q1436867",
+    "Q2461966",
+    "Q15984059",
+    "Q106182",
+    "Q219776",
+    "Q221168",
+    "Q217552",
+    "Q4985891",
+    "Q17042878",
+    "Q31188935",
+    "Q25431158",
+    "Q134208",
+    "Q111550483"
+   ],
+   "label": "Cyclops",
+   "inception": null
+  },
+  "Q113903754": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Dargo Ktor",
+   "inception": null
+  },
+  "Q5223578": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2731643"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2050824"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q11032077",
+    "Q2069787",
+    "Q1152040"
+   ],
+   "present_in_work": [],
+   "label": "Darkdevil",
+   "inception": null
+  },
+  "Q2539485": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Darkhawk",
+   "inception": null
+  },
+  "Q1631090": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q482421",
+    "Q128452",
+    "Q322646",
+    "Q938034",
+    "Q911971",
+    "Q609250",
+    "Q3236029",
+    "Q6484316",
+    "Q24807439",
+    "Q3485603",
+    "Q2527918",
+    "Q2053320",
+    "Q2457162",
+    "Q600790"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2061990",
+    "Q1994601"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q15711870",
+    "Q15773347",
+    "Q1569167",
+    "Q1975749"
+   ],
+   "superpower": [
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q217552",
+    "Q19347291",
+    "Q25431158",
+    "Q30544658",
+    "Q2446057",
+    "Q2337304",
+    "Q2627580",
+    "Q2073725",
+    "Q788134",
+    "Q729212",
+    "Q401601",
+    "Q134208",
+    "Q43401852"
+   ],
+   "label": "Deadpool",
+   "inception": null
+  },
+  "Q2526966": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q37230",
+    "Q911971"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q22074477"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Deathlok",
+   "inception": null
+  },
+  "Q5248565": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q2731643"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q8068222",
+    "Q7536463"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Debrii",
+   "inception": null
+  },
+  "Q16993964": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q47102058"
+   ],
+   "present_in_work": [],
+   "label": "Delroy Garrett",
+   "inception": null
+  },
+  "Q5266016": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Detroit Steel",
+   "inception": null
+  },
+  "Q5267281": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q3658341"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Devil Dinosaur",
+   "inception": null
+  },
+  "Q5267302": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q96239200"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Devil Hulk",
+   "inception": null
+  },
+  "Q3707609": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Digitek",
+   "inception": null
+  },
+  "Q3033512": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Doctor Druid",
+   "inception": null
+  },
+  "Q512578": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Doctor Nemesis",
+   "inception": null
+  },
+  "Q1761283": {
+   "gender": [],
+   "member_of": [
+    "Q2454583"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Doctor Spectrum",
+   "inception": null
+  },
+  "Q907767": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2264980",
+    "Q609250",
+    "Q632771"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q355652"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q5873008"
+   ],
+   "present_in_work": [
+    "Q1115055",
+    "Q115422697",
+    "Q1606284",
+    "Q2320247",
+    "Q138341192"
+   ],
+   "label": "Doctor Strange",
+   "inception": "1963-04-01"
+  },
+  "Q127868350": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q15720625",
+    "Q15773347"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q102180106",
+    "Q130322994"
+   ],
+   "label": "Dogpool",
+   "inception": null
+  },
+  "Q5297058": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1700107",
+    "Q2056434"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q22074477"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Doom 2099",
+   "inception": null
+  },
+  "Q5305233": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Dragon Lord",
+   "inception": null
+  },
+  "Q1869290": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Dusk",
+   "inception": null
+  },
+  "Q2604715": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2082275",
+    "Q609250",
+    "Q7427773",
+    "Q3937903"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q352292",
+    "Q352460"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461",
+    "Q15711870"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q1152040",
+    "Q47089006",
+    "Q47090903"
+   ],
+   "present_in_work": [
+    "Q125253864"
+   ],
+   "label": "Eddie Brock",
+   "inception": null
+  },
+  "Q3051712": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q3339210"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q720317",
+    "Q111738162"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Elsa Bloodstone",
+   "inception": null
+  },
+  "Q1995969": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q1764367",
+    "Q1922133",
+    "Q2295246",
+    "Q2109149"
+   ],
+   "first_appearance": [
+    "Q111658456"
+   ],
+   "creator": [
+    "Q631369",
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15711870",
+    "Q15773347",
+    "Q80447738"
+   ],
+   "superpower": [
+    "Q170612",
+    "Q47089006",
+    "Q54826084",
+    "Q4386945",
+    "Q818844"
+   ],
+   "present_in_work": [
+    "Q1399747",
+    "Q2253667",
+    "Q1340065",
+    "Q1990905",
+    "Q2461966",
+    "Q1501999",
+    "Q217552",
+    "Q223596"
+   ],
+   "label": "Emma Frost",
+   "inception": null
+  },
+  "Q2364510": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2295246"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q631369",
+    "Q723788"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q117333377",
+    "Q1399747"
+   ],
+   "label": "Empath",
+   "inception": null
+  },
+  "Q25136958": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Emrys Killebrew",
+   "inception": null
+  },
+  "Q5378913": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q95074"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Enigma",
+   "inception": null
+  },
+  "Q5402926": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q637245"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ethan Edwards",
+   "inception": null
+  },
+  "Q20656958": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q111292024",
+    "Q128452"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q720012",
+    "Q183352"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Egg",
+   "inception": null
+  },
+  "Q3545295": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1118413"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q4412856"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q2270826",
+    "Q115411239"
+   ],
+   "label": "Fandral",
+   "inception": null
+  },
+  "Q5437661": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Father Time",
+   "inception": null
+  },
+  "Q2604737": {
+   "gender": [
+    "Q44148"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q30170627",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Fin Fang Foom",
+   "inception": null
+  },
+  "Q3072826": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Firebird",
+   "inception": null
+  },
+  "Q2405958": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q7064033"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q525314",
+    "Q1395905"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q89050960",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q2069787",
+    "Q51879220",
+    "Q23012785",
+    "Q4386945",
+    "Q47089006"
+   ],
+   "present_in_work": [],
+   "label": "Firelord",
+   "inception": null
+  },
+  "Q5457942": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Flatman",
+   "inception": null
+  },
+  "Q5467422": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Force",
+   "inception": null
+  },
+  "Q1131389": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q6211103"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q30061600"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q6816341"
+   ],
+   "label": "Frankenstein's Monster",
+   "inception": null
+  },
+  "Q2624716": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1922133",
+    "Q2245206",
+    "Q3066590",
+    "Q13519922",
+    "Q152098"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [
+    "Q186446",
+    "Q170612",
+    "Q520667",
+    "Q818844",
+    "Q21451555",
+    "Q188681",
+    "Q6005390",
+    "Q5941569",
+    "Q182154",
+    "Q54805989",
+    "Q11032077",
+    "Q6863554"
+   ],
+   "present_in_work": [],
+   "label": "Franklin Richards",
+   "inception": null
+  },
+  "Q5505166": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q354298",
+    "Q1739601"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Frog-Man",
+   "inception": null
+  },
+  "Q3093070": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q911971",
+    "Q3485603",
+    "Q3566948"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q1994601",
+    "Q2061990"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "G. W. Bridge",
+   "inception": null
+  },
+  "Q3055537": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Gargoyle",
+   "inception": null
+  },
+  "Q3098468": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2053320",
+    "Q5125501",
+    "Q3566948",
+    "Q3485603"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q1994601",
+    "Q2061990"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q22074477"
+   ],
+   "superpower": [
+    "Q47148949",
+    "Q4386945",
+    "Q47089006"
+   ],
+   "present_in_work": [],
+   "label": "Garrison Kane",
+   "inception": null
+  },
+  "Q3099457": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Gauntlet",
+   "inception": null
+  },
+  "Q775371": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q30147469",
+    "Q95074"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Genis-Vell",
+   "inception": null
+  },
+  "Q868958": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q30061294"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q6778190"
+   ],
+   "label": "Ghost Rider",
+   "inception": null
+  },
+  "Q5557137": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q3072235",
+    "Q609250",
+    "Q152098"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q5920281"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q2069787",
+    "Q6005390",
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q39069593"
+   ],
+   "label": "Danny Ketch",
+   "inception": null
+  },
+  "Q836748": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q609250",
+    "Q2527918",
+    "Q152098",
+    "Q3072235",
+    "Q605093",
+    "Q6518146",
+    "Q600790"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q981976",
+    "Q93938",
+    "Q3313499"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q2069787",
+    "Q6005390",
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q41754",
+    "Q41854"
+   ],
+   "label": "Johnny Blaze",
+   "inception": null
+  },
+  "Q2420331": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q834240",
+    "Q3706268"
+   ],
+   "first_appearance": [
+    "Q111472042"
+   ],
+   "creator": [
+    "Q631369",
+    "Q902536"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960"
+   ],
+   "superpower": [
+    "Q51879220",
+    "Q4386945",
+    "Q23012785",
+    "Q6005390",
+    "Q47089021",
+    "Q8041586",
+    "Q47089006"
+   ],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Gladiator",
+   "inception": null
+  },
+  "Q3546467": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q127689807"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Golem",
+   "inception": null
+  },
+  "Q3359399": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Gorgon",
+   "inception": null
+  },
+  "Q3032140": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115453642"
+   ],
+   "label": "Gremlin",
+   "inception": null
+  },
+  "Q1410619": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q281762",
+    "Q5260103",
+    "Q4897256",
+    "Q3032336",
+    "Q836745"
+   ],
+   "first_appearance": [
+    "Q111536677"
+   ],
+   "creator": [
+    "Q631369",
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15711870",
+    "Q22074477"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Guardian",
+   "inception": null
+  },
+  "Q12964384": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Guardsman",
+   "inception": null
+  },
+  "Q25352613": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q721192"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q931597"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q55636519",
+    "Q122942546",
+    "Q60766453",
+    "Q138339278",
+    "Q137369127"
+   ],
+   "label": "Gwenpool",
+   "inception": null
+  },
+  "Q2057532": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [
+    "Q115455495"
+   ],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115455309",
+    "Q115466677"
+   ],
+   "label": "Henry Pym",
+   "inception": null
+  },
+  "Q5653016": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [
+    "Q115456440"
+   ],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q4049343"
+   ],
+   "label": "Happy Sam Sawyer",
+   "inception": null
+  },
+  "Q124706947": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q15623926"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hawkeye",
+   "inception": null
+  },
+  "Q5706247": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Helix",
+   "inception": null
+  },
+  "Q25214275": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hellfire",
+   "inception": null
+  },
+  "Q107176961": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q897750",
+    "Q2295246"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2005172",
+    "Q1083319",
+    "Q6394259"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q186446"
+   ],
+   "present_in_work": [],
+   "label": "Hellion",
+   "inception": null
+  },
+  "Q534889": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q2594763",
+    "Q605093",
+    "Q5575969"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q30168244",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q6005390",
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q16386323",
+    "Q2270826",
+    "Q115411239"
+   ],
+   "label": "Hercules",
+   "inception": null
+  },
+  "Q4497911": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q21009831"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q108640888"
+   ],
+   "label": "Hit-Monkey",
+   "inception": null
+  },
+  "Q2053102": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hornet",
+   "inception": null
+  },
+  "Q5923690": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hrimhari",
+   "inception": null
+  },
+  "Q188760": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q3566255",
+    "Q609250"
+   ],
+   "first_appearance": [
+    "Q115453680"
+   ],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q96239200",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q115453642",
+    "Q115466677",
+    "Q383700"
+   ],
+   "label": "Hulk",
+   "inception": "1962-05-01"
+  },
+  "Q3549256": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q96239200"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hulk 2099",
+   "inception": null
+  },
+  "Q2526766": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2837716",
+    "Q1100780"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hulkling",
+   "inception": null
+  },
+  "Q3325409": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Human Fly",
+   "inception": null
+  },
+  "Q584585": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q152098",
+    "Q2594763",
+    "Q13519922",
+    "Q3066590",
+    "Q1965367",
+    "Q5434199"
+   ],
+   "first_appearance": [
+    "Q115424368"
+   ],
+   "creator": [
+    "Q311607",
+    "Q181900"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768",
+    "Q15711870",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q2069787",
+    "Q51879220"
+   ],
+   "present_in_work": [
+    "Q115424329"
+   ],
+   "label": "Human Torch",
+   "inception": null
+  },
+  "Q1004568": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [
+    "Q115441246"
+   ],
+   "creator": [
+    "Q2012746"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q22074483",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Human Torch",
+   "inception": null
+  },
+  "Q2944353": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Hybrid",
+   "inception": null
+  },
+  "Q3550487": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q7581908",
+    "Q2454583",
+    "Q2527918",
+    "Q322646",
+    "Q16547117"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q981976",
+    "Q723788"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115466677"
+   ],
+   "label": "Hyperion",
+   "inception": null
+  },
+  "Q2320351": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1618814"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1618814"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ikaris",
+   "inception": null
+  },
+  "Q113624919": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Illuminator",
+   "inception": null
+  },
+  "Q20857996": {
+   "gender": [],
+   "member_of": [
+    "Q1858350"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q95074"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Inferno",
+   "inception": null
+  },
+  "Q1194243": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2264980",
+    "Q600790",
+    "Q609250",
+    "Q2527918",
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q981976",
+    "Q1365108",
+    "Q1837116"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617",
+    "Q15773317"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q3850391"
+   ],
+   "label": "Iron Fist",
+   "inception": null
+  },
+  "Q1447287": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q897867",
+    "Q1074284"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2837716",
+    "Q1100780"
+   ],
+   "universe": [
+    "Q2246088",
+    "Q111746321"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Iron Lad",
+   "inception": null
+  },
+  "Q288516": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2601147",
+    "Q911971",
+    "Q20899644"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q720012",
+    "Q3313196"
+   ],
+   "universe": [
+    "Q116671834"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15632617",
+    "Q22074477",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q7880218",
+    "Q3548023"
+   ],
+   "label": "Ultimate Iron Man",
+   "inception": null
+  },
+  "Q6072691": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Iron Man 2020",
+   "inception": null
+  },
+  "Q3155104": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768",
+    "Q1975749",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q83788671"
+   ],
+   "present_in_work": [],
+   "label": "Isaiah Bradley",
+   "inception": null
+  },
+  "Q3805581": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q2649737"
+   ],
+   "present_in_work": [],
+   "label": "Jack Frost",
+   "inception": null
+  },
+  "Q28433219": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Jack Monroe",
+   "inception": null
+  },
+  "Q16203548": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q25221879"
+   ],
+   "label": "Janice Lincoln",
+   "inception": null
+  },
+  "Q5350072": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q2211423",
+    "Q8041529"
+   ],
+   "first_appearance": [
+    "Q111312491"
+   ],
+   "creator": [
+    "Q181900"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15711870",
+    "Q15773347",
+    "Q1114461",
+    "Q107451060"
+   ],
+   "superpower": [
+    "Q186446",
+    "Q170612",
+    "Q1341441",
+    "Q818844",
+    "Q51879220"
+   ],
+   "present_in_work": [
+    "Q2307558",
+    "Q1365411",
+    "Q1340065",
+    "Q369286",
+    "Q1990905",
+    "Q1509756",
+    "Q2461966",
+    "Q347947",
+    "Q106182",
+    "Q219776",
+    "Q221168",
+    "Q197491",
+    "Q4985891",
+    "Q17042878",
+    "Q31188935",
+    "Q1399747",
+    "Q134208",
+    "Q111550483"
+   ],
+   "label": "Jean Grey",
+   "inception": null
+  },
+  "Q108366195": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q57317071",
+    "Q57541159"
+   ],
+   "instance_of": [
+    "Q15773347",
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q170612",
+    "Q186446",
+    "Q52146995",
+    "Q54805989",
+    "Q520667"
+   ],
+   "present_in_work": [
+    "Q2006869",
+    "Q31188935"
+   ],
+   "label": "Jean Grey",
+   "inception": null
+  },
+  "Q3545581": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q3237780",
+    "Q734854",
+    "Q338750"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Jeffrey Mace",
+   "inception": null
+  },
+  "Q1149808": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [
+    "Q114289230"
+   ],
+   "creator": [
+    "Q51057",
+    "Q1266750"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1115055"
+   ],
+   "label": "Brother Voodoo",
+   "inception": null
+  },
+  "Q2271377": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q2264980",
+    "Q609250"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q720012",
+    "Q6830551"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q15773317"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q51879220",
+    "Q47089006"
+   ],
+   "present_in_work": [
+    "Q18605540"
+   ],
+   "label": "Jessica Jones",
+   "inception": null
+  },
+  "Q2423326": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [
+    "Q111794074"
+   ],
+   "creator": [
+    "Q181900",
+    "Q355652"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q15773347",
+    "Q15711870",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "John Jameson",
+   "inception": null
+  },
+  "Q59665": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q2731643",
+    "Q11001793",
+    "Q1922133"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q631369",
+    "Q685944"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q5797488",
+    "Q1094617",
+    "Q1114461",
+    "Q15711870",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q51995834"
+   ],
+   "present_in_work": [
+    "Q1399747",
+    "Q1340065",
+    "Q569934",
+    "Q1501999",
+    "Q369286",
+    "Q106182",
+    "Q219776",
+    "Q221168",
+    "Q17042878"
+   ],
+   "label": "Jubilee",
+   "inception": null
+  },
+  "Q6313312": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [
+    "Q115456440"
+   ],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q4049343"
+   ],
+   "label": "Junior Juniper",
+   "inception": null
+  },
+  "Q3545426": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Justice",
+   "inception": null
+  },
+  "Q3193522": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q110826383"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Karnak",
+   "inception": null
+  },
+  "Q3546595": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Kid Colt",
+   "inception": null
+  },
+  "Q13512249": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Killpower",
+   "inception": null
+  },
+  "Q2323492": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Killraven",
+   "inception": null
+  },
+  "Q6416807": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Kismet",
+   "inception": null
+  },
+  "Q6432784": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q19632"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q737778",
+    "Q4913357"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q19623"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q47090903",
+    "Q47089006"
+   ],
+   "present_in_work": [],
+   "label": "Korvus",
+   "inception": null
+  },
+  "Q3545586": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Kristoff Vernard",
+   "inception": null
+  },
+  "Q2198161": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q13519922",
+    "Q927511",
+    "Q1922133",
+    "Q2211423",
+    "Q8041529"
+   ],
+   "first_appearance": [
+    "Q117196243"
+   ],
+   "creator": [
+    "Q631369",
+    "Q2570"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15773347",
+    "Q15711870"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Leech",
+   "inception": null
+  },
+  "Q23306598": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q51057",
+    "Q981976",
+    "Q1429217"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q3850391"
+   ],
+   "label": "Lei Kung",
+   "inception": null
+  },
+  "Q3272245": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Living Lightning",
+   "inception": null
+  },
+  "Q2267760": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q600790",
+    "Q2264980",
+    "Q152098",
+    "Q609250",
+    "Q2527918"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q633841",
+    "Q1484216",
+    "Q2053669"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q15773317"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q47089006"
+   ],
+   "present_in_work": [
+    "Q111610075",
+    "Q20646602",
+    "Q111609754",
+    "Q111609745",
+    "Q111609719",
+    "Q111609575"
+   ],
+   "label": "Luke Cage",
+   "inception": null
+  },
+  "Q2601925": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q3339210"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q22074483",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q4598403"
+   ],
+   "label": "Machine Man",
+   "inception": null
+  },
+  "Q16253735": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Magician",
+   "inception": null
+  },
+  "Q6734866": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q911971"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q116671834"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q95074",
+    "Q1831952"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q936172"
+   ],
+   "label": "Ultimate Captain Marvel",
+   "inception": null
+  },
+  "Q3280860": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1618814"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Makkari",
+   "inception": null
+  },
+  "Q2267846": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2569995",
+    "Q981976",
+    "Q525314",
+    "Q2655005"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q95117"
+   ],
+   "label": "Man-Thing",
+   "inception": null
+  },
+  "Q56159606": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q2911641",
+    "Q18327525"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Mania (symbiote)",
+   "inception": null
+  },
+  "Q6767974": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Mark Hazzard: Merc",
+   "inception": null
+  },
+  "Q3296041": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Robert Grayson",
+   "inception": null
+  },
+  "Q2186500": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q4646930",
+    "Q2731643"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q703897",
+    "Q355775"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q14831768"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785"
+   ],
+   "present_in_work": [],
+   "label": "Spider-Girl",
+   "inception": null
+  },
+  "Q2266209": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q6838043"
+   ],
+   "universe": [
+    "Q2246088",
+    "Q111738112"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q117288829",
+    "Q117288839"
+   ],
+   "label": "Miracleman",
+   "inception": null
+  },
+  "Q3859385": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q600790"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617",
+    "Q22074477"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Misty Knight",
+   "inception": null
+  },
+  "Q73544": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q51057",
+    "Q1341343"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q15773317"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q537911"
+   ],
+   "label": "Mockingbird",
+   "inception": null
+  },
+  "Q1037532": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q28020127"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Moon Knight",
+   "inception": "1975-08-01"
+  },
+  "Q1908572": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1837116",
+    "Q6846919",
+    "Q2053669"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Moondragon",
+   "inception": null
+  },
+  "Q6907797": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q362217",
+    "Q2062095"
+   ],
+   "universe": [
+    "Q2246088",
+    "Q111705746"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Moonglow",
+   "inception": null
+  },
+  "Q1087722": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q911971",
+    "Q3072235",
+    "Q6518146"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q981976",
+    "Q1365108"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q30061417",
+    "Q14831768",
+    "Q15711870",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q1152040",
+    "Q47090903",
+    "Q47102058",
+    "Q83788671"
+   ],
+   "present_in_work": [
+    "Q138333079",
+    "Q55405369"
+   ],
+   "label": "Morbius",
+   "inception": null
+  },
+  "Q6918346": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Motormouth",
+   "inception": null
+  },
+  "Q3316552": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q65048168"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ms. Marvel",
+   "inception": null
+  },
+  "Q6953757": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q386208"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "NFL Superpro",
+   "inception": null
+  },
+  "Q3876793": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Nightmask",
+   "inception": null
+  },
+  "Q8327297": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Nightwatch",
+   "inception": null
+  },
+  "Q3877735": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q897867"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q141190956",
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q1831952"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Noh-Varr",
+   "inception": null
+  },
+  "Q3877909": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Nomad",
+   "inception": null
+  },
+  "Q251321": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q281762"
+   ],
+   "first_appearance": [
+    "Q111599938"
+   ],
+   "creator": [
+    "Q631369",
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Northstar",
+   "inception": null
+  },
+  "Q2356215": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1333734",
+    "Q1395905"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q3850389"
+   ],
+   "label": "Nova",
+   "inception": null
+  },
+  "Q3885048": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q3740170",
+    "Q2527918"
+   ],
+   "first_appearance": [
+    "Q111353452"
+   ],
+   "creator": [
+    "Q981976",
+    "Q7983490"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Ogre",
+   "inception": null
+  },
+  "Q3358639": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [
+    "Q5245706"
+   ],
+   "creator": [
+    "Q469906"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Outlaw",
+   "inception": null
+  },
+  "Q10342795": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q2109149"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q1908787"
+   ],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Temper",
+   "inception": null
+  },
+  "Q3360766": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q95074"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Paladin",
+   "inception": null
+  },
+  "Q1051167": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q691510",
+    "Q609250",
+    "Q5491138"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q350153",
+    "Q3453604"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768",
+    "Q1114461",
+    "Q15773317"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Patsy Walker",
+   "inception": null
+  },
+  "Q3898777": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607",
+    "Q1484216"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q782363"
+   ],
+   "label": "Peggy Carter",
+   "inception": null
+  },
+  "Q4483669": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q5144153",
+    "Q338750",
+    "Q2550236"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q4386945"
+   ],
+   "present_in_work": [
+    "Q1915633"
+   ],
+   "label": "Phil Urich",
+   "inception": null
+  },
+  "Q8347897": {
+   "gender": [
+    "Q505371"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q2109149"
+   ],
+   "first_appearance": [
+    "Q111445962"
+   ],
+   "creator": [
+    "Q631369",
+    "Q902536"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q135678246",
+    "Q15711870",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q6005390",
+    "Q170612",
+    "Q186446",
+    "Q51879220",
+    "Q2069787",
+    "Q2966834",
+    "Q11032077",
+    "Q21451555",
+    "Q54805989"
+   ],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Phoenix Force",
+   "inception": null
+  },
+  "Q1235121": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q30147469"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1211225"
+   ],
+   "label": "Phyla-Vell",
+   "inception": null
+  },
+  "Q17014311": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Power Man",
+   "inception": null
+  },
+  "Q7236721": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Powerhouse",
+   "inception": null
+  },
+  "Q3410524": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q281762"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q128791227"
+   ],
+   "label": "Puck",
+   "inception": null
+  },
+  "Q1992429": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Quasar",
+   "inception": null
+  },
+  "Q929273": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q514974",
+    "Q2211423",
+    "Q371597",
+    "Q1858350",
+    "Q128452",
+    "Q2822366",
+    "Q2734743",
+    "Q3575679"
+   ],
+   "first_appearance": [
+    "Q111317151"
+   ],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q7575652",
+    "Q15711870",
+    "Q15773347",
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q23012785",
+    "Q47148394"
+   ],
+   "present_in_work": [
+    "Q1399747",
+    "Q2307558",
+    "Q1340065",
+    "Q369286",
+    "Q1990905",
+    "Q1509756",
+    "Q4985891",
+    "Q17042878",
+    "Q25431158",
+    "Q31188935"
+   ],
+   "label": "Quicksilver",
+   "inception": null
+  },
+  "Q258015": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q19632",
+    "Q2603976",
+    "Q4807121",
+    "Q111832939"
+   ],
+   "first_appearance": [
+    "Q112110300"
+   ],
+   "creator": [
+    "Q631369",
+    "Q475618",
+    "Q2570"
+   ],
+   "universe": [
+    "Q2246088",
+    "Q111732427"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q170612",
+    "Q186446",
+    "Q818844",
+    "Q54805989"
+   ],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Rachel Summers",
+   "inception": null
+  },
+  "Q7280286": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Radian",
+   "inception": null
+  },
+  "Q978851": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q7342065",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [
+    "Q95594414"
+   ],
+   "present_in_work": [
+    "Q2270826"
+   ],
+   "label": "Radioactive Man",
+   "inception": null
+  },
+  "Q3930550": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ravage 2099",
+   "inception": null
+  },
+  "Q3421361": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q19632"
+   ],
+   "first_appearance": [
+    "Q111472042"
+   ],
+   "creator": [
+    "Q631369",
+    "Q902536"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960",
+    "Q22074477"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Raza Longknife",
+   "inception": null
+  },
+  "Q2298436": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Red Guardian",
+   "inception": null
+  },
+  "Q7304777": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Red Raven",
+   "inception": null
+  },
+  "Q3422805": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Red Wolf",
+   "inception": null
+  },
+  "Q17015182": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Redneck",
+   "inception": null
+  },
+  "Q7332306": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ricochet",
+   "inception": null
+  },
+  "Q7334071": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Rikki Barnes",
+   "inception": null
+  },
+  "Q2276949": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q721268",
+    "Q355652"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q112032159"
+   ],
+   "label": null,
+   "inception": null
+  },
+  "Q638476": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2545790"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2323986",
+    "Q727703"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q88992950",
+    "Q1114461",
+    "Q89050913"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q20649425",
+    "Q401601",
+    "Q3662198",
+    "Q2073725"
+   ],
+   "label": "Rocket Raccoon",
+   "inception": null
+  },
+  "Q6586320": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1066486",
+    "Q810047"
+   ],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Rockman (comics)",
+   "inception": null
+  },
+  "Q962777": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q4023064"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2005172",
+    "Q1083319",
+    "Q111936975"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q127689807"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Rockslide",
+   "inception": null
+  },
+  "Q3088458": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2323986",
+    "Q723788"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q11422",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Rom",
+   "inception": null
+  },
+  "Q253251": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q65048168"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ronin",
+   "inception": null
+  },
+  "Q3446576": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1351554"
+   ],
+   "universe": [
+    "Q111727518"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q54826084",
+    "Q51996832"
+   ],
+   "present_in_work": [],
+   "label": "Ruby Summers",
+   "inception": null
+  },
+  "Q3453575": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1047918",
+    "Q2734743",
+    "Q3088476",
+    "Q2211423",
+    "Q8041529"
+   ],
+   "first_appearance": [
+    "Q111550522"
+   ],
+   "creator": [
+    "Q2907736",
+    "Q1677338"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15711870",
+    "Q15773347",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q2069787"
+   ],
+   "present_in_work": [
+    "Q111550483",
+    "Q1340065",
+    "Q25431158"
+   ],
+   "label": "Rusty Collins",
+   "inception": null
+  },
+  "Q2777040": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [
+    "Q115453642"
+   ],
+   "creator": [
+    "Q2323986",
+    "Q723788"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q931597"
+   ],
+   "label": "Sabra",
+   "inception": null
+  },
+  "Q3473863": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q981976",
+    "Q1484216"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q58797186",
+    "Q15773317"
+   ],
+   "superpower": [
+    "Q2069787",
+    "Q1341441",
+    "Q1892035"
+   ],
+   "present_in_work": [
+    "Q70209134"
+   ],
+   "label": "Satana",
+   "inception": null
+  },
+  "Q7430385": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Scaredycat",
+   "inception": null
+  },
+  "Q7430450": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Scarlet Scarab",
+   "inception": null
+  },
+  "Q3929460": {
+   "gender": [
+    "Q44148"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Scarlet Spider",
+   "inception": null
+  },
+  "Q929285": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [
+    "Q111317151"
+   ],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q21451555",
+    "Q23012720"
+   ],
+   "present_in_work": [
+    "Q134208",
+    "Q1399747"
+   ],
+   "label": "Scarlet Witch",
+   "inception": null
+  },
+  "Q7430600": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Scatterbrain",
+   "inception": null
+  },
+  "Q7435377": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Scorpio",
+   "inception": null
+  },
+  "Q7441548": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Sean and Chris",
+   "inception": null
+  },
+  "Q491609": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q2264980",
+    "Q371597",
+    "Q578371"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q1114638",
+    "Q6121682",
+    "Q3431609"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Sentry",
+   "inception": null
+  },
+  "Q3481318": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Shamrock",
+   "inception": null
+  },
+  "Q2262357": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q2826786",
+    "Q928358",
+    "Q600790",
+    "Q2594763",
+    "Q66023615",
+    "Q184560",
+    "Q108190777"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q964815",
+    "Q1376982"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Shang-Chi",
+   "inception": null
+  },
+  "Q2275950": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q1047918",
+    "Q8041445",
+    "Q938034",
+    "Q111832939"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q1994601",
+    "Q2061990"
+   ],
+   "universe": [
+    "Q2246088",
+    "Q111749160"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15773347"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q47090903",
+    "Q47089006",
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q25431158"
+   ],
+   "label": "Shatterstar",
+   "inception": null
+  },
+  "Q677627": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q691510",
+    "Q609250",
+    "Q152098",
+    "Q3066590",
+    "Q600790",
+    "Q13519922",
+    "Q5574746"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q1395905"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q96239200"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q1152040"
+   ],
+   "present_in_work": [],
+   "label": "She-Hulk",
+   "inception": null
+  },
+  "Q3841033": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q2457162"
+   ],
+   "first_appearance": [
+    "Q111648985"
+   ],
+   "creator": [],
+   "universe": [
+    "Q111648963",
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q96239200"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785"
+   ],
+   "present_in_work": [
+    "Q111648985"
+   ],
+   "label": "Lyra",
+   "inception": null
+  },
+  "Q7492168": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Shear",
+   "inception": null
+  },
+  "Q7505397": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q3110579",
+    "Q2570",
+    "Q5971758"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Shuri",
+   "inception": null
+  },
+  "Q7514430": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Silencer",
+   "inception": null
+  },
+  "Q7514881": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Silhouette",
+   "inception": null
+  },
+  "Q18754954": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q3013218",
+    "Q388589"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q14831768"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q47090903",
+    "Q47089006"
+   ],
+   "present_in_work": [],
+   "label": "Silk",
+   "inception": null
+  },
+  "Q7536965": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Skull the Slayer",
+   "inception": null
+  },
+  "Q7547285": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Snapdragon",
+   "inception": null
+  },
+  "Q7557064": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Solarman",
+   "inception": null
+  },
+  "Q3964376": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Solo",
+   "inception": null
+  },
+  "Q16210414": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Solomon Kane",
+   "inception": null
+  },
+  "Q3966459": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2837716",
+    "Q1100780"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q23012785",
+    "Q47148394"
+   ],
+   "present_in_work": [],
+   "label": "Speed",
+   "inception": null
+  },
+  "Q110692815": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Spider-Bitch",
+   "inception": null
+  },
+  "Q60719010": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Spider-Girl",
+   "inception": null
+  },
+  "Q79037": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [
+    "Q118419196"
+   ],
+   "creator": [
+    "Q181900",
+    "Q355652"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q15773347",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q47090903"
+   ],
+   "present_in_work": [
+    "Q25340029",
+    "Q138333079",
+    "Q569934",
+    "Q190145",
+    "Q182212",
+    "Q2337769",
+    "Q4254026",
+    "Q229808",
+    "Q383700",
+    "Q2633998",
+    "Q729212",
+    "Q27971937",
+    "Q1093923",
+    "Q68934496",
+    "Q27985819",
+    "Q113244935"
+   ],
+   "label": "Spider-Man",
+   "inception": "1962-08-01"
+  },
+  "Q48739522": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q6778174"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q14831768"
+   ],
+   "superpower": [
+    "Q47090903"
+   ],
+   "present_in_work": [],
+   "label": "Spider-Man",
+   "inception": null
+  },
+  "Q3966701": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q338750"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2686882",
+    "Q8329271",
+    "Q3660360",
+    "Q2756616"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q14831768",
+    "Q15711870",
+    "Q15773317"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q47090903",
+    "Q1152040",
+    "Q83788671"
+   ],
+   "present_in_work": [
+    "Q2597757",
+    "Q729212",
+    "Q29588607",
+    "Q76448600",
+    "Q123956515"
+   ],
+   "label": "Spider-Man Noir",
+   "inception": null
+  },
+  "Q48739508": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Spider-UK",
+   "inception": null
+  },
+  "Q2922722": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q65967030",
+    "Q67094518"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Spider-Woman",
+   "inception": null
+  },
+  "Q20979395": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q6162935"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q14831768",
+    "Q15711870"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q23012785",
+    "Q47090903",
+    "Q47089006"
+   ],
+   "present_in_work": [
+    "Q17630593",
+    "Q401601",
+    "Q28207200"
+   ],
+   "label": "Spider-Woman",
+   "inception": null
+  },
+  "Q1188309": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q911971",
+    "Q3052324",
+    "Q2594763"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q633841",
+    "Q3292795"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q14831768",
+    "Q15711870"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q47089006",
+    "Q23012785",
+    "Q124365451"
+   ],
+   "present_in_work": [
+    "Q6778190",
+    "Q3850394",
+    "Q129261411"
+   ],
+   "label": "Jessica Drew",
+   "inception": null
+  },
+  "Q3493623": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q5797488",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Spitfire",
+   "inception": null
+  },
+  "Q3968281": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Star Brand",
+   "inception": null
+  },
+  "Q3496918": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2545790"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q727703",
+    "Q1322947"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q110625676",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q3618106",
+    "Q746900",
+    "Q7968656",
+    "Q7768616",
+    "Q107214964"
+   ],
+   "label": "Star-Lord",
+   "inception": null
+  },
+  "Q3497149": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2569995",
+    "Q723788"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Starhawk",
+   "inception": null
+  },
+  "Q7602237": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Starr the Slayer",
+   "inception": null
+  },
+  "Q3497782": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q2323986",
+    "Q359610"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q931597"
+   ],
+   "label": "Steel Spider",
+   "inception": null
+  },
+  "Q2186821": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q115455309"
+   ],
+   "label": "Stingray",
+   "inception": null
+  },
+  "Q632212": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q152098",
+    "Q8041531",
+    "Q2109149",
+    "Q927511"
+   ],
+   "first_appearance": [
+    "Q534208"
+   ],
+   "creator": [
+    "Q51057",
+    "Q902536"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q15773347",
+    "Q15711870",
+    "Q80447738"
+   ],
+   "superpower": [
+    "Q29432877",
+    "Q51879220"
+   ],
+   "present_in_work": [
+    "Q534208",
+    "Q1399747",
+    "Q1340065",
+    "Q369286",
+    "Q1990905",
+    "Q1509756",
+    "Q1436867",
+    "Q2461966",
+    "Q1365411",
+    "Q2253667",
+    "Q569934",
+    "Q15984059",
+    "Q106182",
+    "Q219776",
+    "Q221168",
+    "Q4985891",
+    "Q17042878",
+    "Q31188935",
+    "Q25431158",
+    "Q383700",
+    "Q2608244"
+   ],
+   "label": "Storm",
+   "inception": null
+  },
+  "Q7622370": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Straw Man",
+   "inception": null
+  },
+  "Q7642672": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q66442954"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Super Rabbit",
+   "inception": null
+  },
+  "Q2213159": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q1047918"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2005172",
+    "Q1083319",
+    "Q6394259"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q1879366"
+   ],
+   "present_in_work": [],
+   "label": "Surge",
+   "inception": null
+  },
+  "Q48739459": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Synapse",
+   "inception": null
+  },
+  "Q1094358": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Tarantula",
+   "inception": null
+  },
+  "Q96409676": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q15720567"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "The Union",
+   "inception": null
+  },
+  "Q8028382": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Witness",
+   "inception": null
+  },
+  "Q7781352": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q116482967",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1618814"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q17110091",
+    "Q125471180"
+   ],
+   "label": "Thena",
+   "inception": null
+  },
+  "Q7784269": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Thin Man",
+   "inception": null
+  },
+  "Q3990774": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q1159091",
+    "Q2570"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q89050960"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Thor Girl",
+   "inception": null
+  },
+  "Q7799111": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Thunderbolt",
+   "inception": null
+  },
+  "Q7799130": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Thunderclap",
+   "inception": null
+  },
+  "Q7806604": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Timeslip",
+   "inception": null
+  },
+  "Q3995012": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Toro",
+   "inception": null
+  },
+  "Q7830489": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Toxyn",
+   "inception": null
+  },
+  "Q7853799": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Turbo",
+   "inception": null
+  },
+  "Q961242": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q181900",
+    "Q311607"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q15632617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Two-Gun Kid",
+   "inception": null
+  },
+  "Q7860927": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Typeface",
+   "inception": null
+  },
+  "Q2540291": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646",
+    "Q48525",
+    "Q836745",
+    "Q911971",
+    "Q2531225",
+    "Q721192",
+    "Q834597",
+    "Q609250",
+    "Q3190215"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q1975749"
+   ],
+   "superpower": [
+    "Q4386945",
+    "Q47089006",
+    "Q47090903",
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q25221879"
+   ],
+   "label": "U.S. Agent",
+   "inception": null
+  },
+  "Q3548162": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1115055",
+    "Q6778182"
+   ],
+   "label": "Ulysses Bloodstone",
+   "inception": null
+  },
+  "Q7885781": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Union Jack",
+   "inception": null
+  },
+  "Q898165": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Union Jack",
+   "inception": null
+  },
+  "Q3552470": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Ursa Major",
+   "inception": null
+  },
+  "Q3545872": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Vance Astrovik",
+   "inception": null
+  },
+  "Q1621261": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q2082275",
+    "Q578371",
+    "Q2594763",
+    "Q2545790",
+    "Q2527918"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q352292"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q2911641",
+    "Q15711870",
+    "Q65967030"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q182212",
+    "Q2337769",
+    "Q288296",
+    "Q2415823",
+    "Q383700",
+    "Q27971937"
+   ],
+   "label": "Venom",
+   "inception": null
+  },
+  "Q641682": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q281762",
+    "Q5260103"
+   ],
+   "first_appearance": [
+    "Q112109725"
+   ],
+   "creator": [
+    "Q631369",
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q1399747"
+   ],
+   "label": "Vindicator",
+   "inception": null
+  },
+  "Q2568977": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q19623"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q737778",
+    "Q7839189"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q29424976",
+    "Q1879366",
+    "Q51879220",
+    "Q1341441",
+    "Q1152040",
+    "Q47088639"
+   ],
+   "present_in_work": [
+    "Q1413123"
+   ],
+   "label": "Vulcan",
+   "inception": null
+  },
+  "Q7943936": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Vyking",
+   "inception": null
+  },
+  "Q616337": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q322646"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q352292",
+    "Q475618",
+    "Q2907736"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q383700"
+   ],
+   "label": "War Machine",
+   "inception": null
+  },
+  "Q2268707": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q525314",
+    "Q981976",
+    "Q3313499"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461",
+    "Q30174967"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q6778190"
+   ],
+   "label": "Werewolf by Night",
+   "inception": null
+  },
+  "Q7995470": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [
+    "Q721268",
+    "Q725420",
+    "Q1377900"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q28020127",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "White Tiger",
+   "inception": null
+  },
+  "Q3528345": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [],
+   "instance_of": [
+    "Q21484471"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "White Tiger",
+   "inception": null
+  },
+  "Q1402209": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Whizzer",
+   "inception": null
+  },
+  "Q2597584": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q281762",
+    "Q2211423",
+    "Q836745",
+    "Q3032336",
+    "Q2053320"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q475618"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617"
+   ],
+   "superpower": [
+    "Q47090903",
+    "Q47102058",
+    "Q1152040"
+   ],
+   "present_in_work": [
+    "Q128791227"
+   ],
+   "label": "Wild Child",
+   "inception": null
+  },
+  "Q1772036": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q138333079"
+   ],
+   "label": "Will o' the Wisp",
+   "inception": null
+  },
+  "Q3547398": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q6972755"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q14831768",
+    "Q1114461",
+    "Q1975749"
+   ],
+   "superpower": [
+    "Q4386945"
+   ],
+   "present_in_work": [],
+   "label": "Grand Director",
+   "inception": null
+  },
+  "Q7880273": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q514974",
+    "Q2053320",
+    "Q2813562"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q2543",
+    "Q350235"
+   ],
+   "universe": [
+    "Q116671834"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q1114461"
+   ],
+   "superpower": [
+    "Q1152040",
+    "Q47102058",
+    "Q51908485",
+    "Q4386945",
+    "Q83788671",
+    "Q47090903"
+   ],
+   "present_in_work": [
+    "Q1646396"
+   ],
+   "label": "Ultimate Wolverine",
+   "inception": null
+  },
+  "Q186422": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452",
+    "Q322646",
+    "Q281762",
+    "Q2690825",
+    "Q152098",
+    "Q5260103",
+    "Q4354248",
+    "Q2053320",
+    "Q574835",
+    "Q25436",
+    "Q938034"
+   ],
+   "first_appearance": [],
+   "creator": [
+    "Q51057",
+    "Q1484216"
+   ],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q3658341",
+    "Q1114461",
+    "Q15711870",
+    "Q15773347",
+    "Q1569167",
+    "Q80447738"
+   ],
+   "superpower": [
+    "Q1152040",
+    "Q47102058",
+    "Q47090903",
+    "Q4386945",
+    "Q51908485",
+    "Q790024",
+    "Q23012785",
+    "Q47089006"
+   ],
+   "present_in_work": [
+    "Q24053263",
+    "Q106182",
+    "Q217552",
+    "Q219776",
+    "Q221168",
+    "Q133992",
+    "Q4985891",
+    "Q17042878",
+    "Q223596",
+    "Q197491",
+    "Q16386325",
+    "Q1990905",
+    "Q8030537",
+    "Q3569743",
+    "Q4021199",
+    "Q2446057",
+    "Q1365411",
+    "Q2253667",
+    "Q1340065",
+    "Q569934",
+    "Q369286",
+    "Q1509756",
+    "Q2461966",
+    "Q1436867",
+    "Q1211225",
+    "Q401601",
+    "Q5935752",
+    "Q1515854",
+    "Q2564665",
+    "Q3108064",
+    "Q339571",
+    "Q2234957",
+    "Q2748343",
+    "Q692715",
+    "Q2709391",
+    "Q2608244",
+    "Q2415823",
+    "Q2443162",
+    "Q383700",
+    "Q2311359",
+    "Q2337304",
+    "Q2627580",
+    "Q3662198",
+    "Q18643731",
+    "Q9283458",
+    "Q2073725",
+    "Q788134",
+    "Q2583842",
+    "Q2635988",
+    "Q134208",
+    "Q534208",
+    "Q1399747"
+   ],
+   "label": "Wolverine",
+   "inception": null
+  },
+  "Q2297125": {
+   "gender": [
+    "Q6581097"
+   ],
+   "member_of": [
+    "Q128452"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1094617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q7012694"
+   ],
+   "label": "Xorn",
+   "inception": null
+  },
+  "Q4009216": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [
+    "Q3052324",
+    "Q2548427"
+   ],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q15632617",
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [
+    "Q3896442"
+   ],
+   "label": "Yelena Belova",
+   "inception": null
+  },
+  "Q23018324": {
+   "gender": [
+    "Q6581072"
+   ],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q95074"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Yo-Yo Rodriguez",
+   "inception": null
+  },
+  "Q4024681": {
+   "gender": [],
+   "member_of": [],
+   "first_appearance": [],
+   "creator": [],
+   "universe": [
+    "Q2246088"
+   ],
+   "instance_of": [
+    "Q1114461"
+   ],
+   "superpower": [],
+   "present_in_work": [],
+   "label": "Zombie",
+   "inception": null
+  }
+ },
+ "labels": {
+  "Q102180106": "Deadpool & Wolverine",
+  "Q10394716": "Young Allies",
+  "Q1047918": "New Mutants",
+  "Q106182": null,
+  "Q1066486": "Charles Nicholas",
+  "Q107214964": "Guardians of the Galaxy",
+  "Q1074284": "Exiles",
+  "Q107451060": "telepath",
+  "Q108190777": "Five Weapons Society",
+  "Q1083319": "Christina Weir",
+  "Q108640888": "Hit-Monkey",
+  "Q1093923": "Spider-Man: Friend or Foe",
+  "Q1094617": "mutant",
+  "Q11001793": "X-Corps",
+  "Q1100780": "Jim Cheung",
+  "Q11032077": "teleportation",
+  "Q110625676": "extraterrestrial–human hybrid in a work of fiction",
+  "Q110826383": "Inhuman",
+  "Q111292024": "The Five",
+  "Q111312491": "X-Men #1",
+  "Q111317151": "X-Men #4",
+  "Q111353452": "X-Men #28",
+  "Q111445962": "X-Men #101",
+  "Q1114461": "comics character",
+  "Q111449409": "X-Men #104",
+  "Q1114638": "Paul Jenkins",
+  "Q111472042": "X-Men #107",
+  "Q1115055": "Strange Tales",
+  "Q111536677": "X-Men #109",
+  "Q111550483": "X-Factor",
+  "Q111550522": "X-Factor #1",
+  "Q111599938": "X-Men #120",
+  "Q111609575": "Spider-Man, Storm, and Cage Battle Smokescreen",
+  "Q111609719": "The New Avengers: Luke Cage",
+  "Q111609745": "Avengers Origins: Luke Cage",
+  "Q111609754": "Luke Cage Noir",
+  "Q111610075": "Luke Cage",
+  "Q111648963": "Earth-8009",
+  "Q111648985": "Hulk: Raging Thunder",
+  "Q111658456": "X-Men #129",
+  "Q111705746": "Earth-712",
+  "Q111727518": "Earth-1191",
+  "Q111732427": null,
+  "Q111738112": "Earth-82324",
+  "Q111738162": "Michael Lopez",
+  "Q111746321": "Earth-6311",
+  "Q111749160": "Mojoverse",
+  "Q111794074": "The Amazing Spider-Man #1",
+  "Q111832939": "Knights of X",
+  "Q1118413": "Warriors Three",
+  "Q111936975": "Carlo Barberi",
+  "Q112032159": "The Amazing Spider-Man Annual",
+  "Q112109725": "X-Men #139",
+  "Q112110300": "X-Men #141",
+  "Q113244935": "Spider-Man: Brand New Day",
+  "Q11422": "toy",
+  "Q114289230": "Strange Tales #169",
+  "Q1152040": "healing factor",
+  "Q115411239": "Thor",
+  "Q115422697": "Doctor Strange",
+  "Q115424329": "Fantastic Four",
+  "Q115424368": "Fantastic Four #1",
+  "Q115441246": null,
+  "Q115453642": "Incredible Hulk",
+  "Q115453680": "Incredible Hulk #1",
+  "Q115455309": "Tales to Astonish",
+  "Q115455495": "Tales to Astonish #27",
+  "Q115456440": "Sgt. Fury and his Howling Commandos #1",
+  "Q115466677": "Avengers",
+  "Q1159091": "Dan Jurgens",
+  "Q116482967": "Martin A. Burnstein",
+  "Q116671834": null,
+  "Q117196243": "Uncanny X-Men #179",
+  "Q117288829": "Miracleman",
+  "Q117288839": "Marvelman",
+  "Q117333377": "New Mutants",
+  "Q118419196": "Amazing Fantasy #15",
+  "Q1211225": "The Avengers: Earth's Mightiest Heroes",
+  "Q122942546": "West Coast Avengers",
+  "Q123956515": "Spider-Noir",
+  "Q124365451": "Seductive Pheromones",
+  "Q125253864": "Web of Spider-Man",
+  "Q125471180": "Eternals",
+  "Q1266750": "Gene Colan",
+  "Q127689807": "golem in a work of fiction",
+  "Q128452": "X-Men",
+  "Q1286406": "Kevin Grevioux",
+  "Q128791227": "Alpha Flight",
+  "Q128795952": "Thunderstrike",
+  "Q129261411": "Spider-Woman",
+  "Q130322994": "Deadpool Kills Deadpool",
+  "Q13091172": null,
+  "Q1322947": "Ron Lim",
+  "Q1333734": "Marv Wolfman",
+  "Q133992": "X2: Wolverine's Revenge",
+  "Q1340065": "X-Men",
+  "Q1341343": "Neal Adams",
+  "Q1341441": "force field",
+  "Q134208": "X-Men Legends II: Rise of Apocalypse",
+  "Q1351554": "Peter David",
+  "Q13519922": "Future Foundation",
+  "Q135678246": "abstract entity",
+  "Q1365108": "Gil Kane",
+  "Q1365411": "Spider-Man and His Amazing Friends",
+  "Q137369127": "Gwenpool: Beyond the Fourth Wall",
+  "Q1376982": "Jim Starlin",
+  "Q1377900": "Pasqual Ferry",
+  "Q138333079": "The Amazing Spider-Man",
+  "Q138339278": "The Superior Spider-Man",
+  "Q138341192": "Doctor Strange",
+  "Q1395905": "John Buscema",
+  "Q139960375": "Peter Parker, The Spectacular Spider-Man",
+  "Q1399747": "Uncanny X-Men",
+  "Q141190956": "Earth-200080",
+  "Q1413123": "X-Men: Deadly Genesis",
+  "Q142322060": "Psylocke",
+  "Q1429217": "Larry Hama",
+  "Q1436867": "Black Panther",
+  "Q14831768": "mutate",
+  "Q1484216": "John Romita Sr.",
+  "Q1501999": "Generation X",
+  "Q1509756": "The Super Hero Squad Show",
+  "Q1515854": "Marvel Super Heroes 4D",
+  "Q152098": "The Fantastic Four",
+  "Q15623926": "Wikimedia set index article",
+  "Q15632617": "fictional human",
+  "Q1569167": "video game character",
+  "Q15711870": "animated character",
+  "Q15720567": "superhero team",
+  "Q15720625": "fictional dog",
+  "Q15773317": "television character",
+  "Q15773347": "film character",
+  "Q159638": "Blade II",
+  "Q15984059": "Marvel Disk Wars: The Avengers",
+  "Q1606284": "Dr. Strange",
+  "Q1618814": "Eternal",
+  "Q16251459": "cosmic entity",
+  "Q16386323": "The Incredible Hercules",
+  "Q16386325": "The Incredible Hulk",
+  "Q1646179": "Deviant",
+  "Q1646396": "Ultimate X-Men",
+  "Q16547117": "Supreme Power",
+  "Q16658189": "fictional king",
+  "Q1677338": "Jackson Guice",
+  "Q1700107": "John Francis Moore",
+  "Q17042878": null,
+  "Q170612": "telepathy",
+  "Q17110091": "Red Raven Comics",
+  "Q1739601": "Kerry Gammill",
+  "Q175011": "The Tomb of Dracula",
+  "Q17630593": "Spider-Verse",
+  "Q1764367": "Dark X-Men",
+  "Q181900": "Stan Lee",
+  "Q182154": "time travel",
+  "Q182212": "Spider-Man 3",
+  "Q1831952": "Kree",
+  "Q18327525": "fictional clone",
+  "Q183352": "Chris Bachalo",
+  "Q1837116": "Bill Everett",
+  "Q184560": "Secret Intelligence Service",
+  "Q1858350": "Inhumans",
+  "Q18605540": "Jessica Jones",
+  "Q18643731": "Marvel Contest of Champions",
+  "Q186446": "telekinesis",
+  "Q1879366": "electrokinesis",
+  "Q188681": "resurrection",
+  "Q1892035": "levitation",
+  "Q1892114": "Nightstalkers",
+  "Q190145": "Spider-Man 2",
+  "Q1908787": "thermokinesis",
+  "Q1915633": "Web of Spider-Man",
+  "Q1922133": "Generation X",
+  "Q19347291": "Deadpool",
+  "Q19560153": "Reilly Brown",
+  "Q19623": "Shi'ar",
+  "Q19632": "Starjammers",
+  "Q1965367": "Uncanny Avengers",
+  "Q197491": null,
+  "Q1975749": "supersoldier",
+  "Q1990905": "Wolverine and the X-Men",
+  "Q1994601": "Fabian Nicieza",
+  "Q2005172": "Nunzio DeFilippis",
+  "Q2006869": "X-Men",
+  "Q2012746": "Carl Burgos",
+  "Q2050824": "Marvel Comics 2",
+  "Q2053320": "Weapon X",
+  "Q2053669": "George Tuska",
+  "Q2056434": "Pat Broderick",
+  "Q2061990": "Rob Liefeld",
+  "Q2062095": "Paul Ryan",
+  "Q20646602": "Luke Cage",
+  "Q20649425": "Guardians of the Galaxy",
+  "Q2069787": "pyrokinesis",
+  "Q2073725": "Ultimate Marvel vs. Capcom 3",
+  "Q2082275": "Sinister Six",
+  "Q20899644": "Ultimates",
+  "Q21009831": "fictional monkey",
+  "Q2109149": "Hellfire Club",
+  "Q21190845": "fictional duo",
+  "Q21451555": "reality warping",
+  "Q21484471": "Wikimedia article covering multiple topics",
+  "Q217008": "Blade: Trinity",
+  "Q217552": null,
+  "Q219776": null,
+  "Q22074477": "cyborg in a work of fiction",
+  "Q22074483": "fictional android",
+  "Q2211423": "X-Factor",
+  "Q221168": null,
+  "Q2234957": "X-Men: Madness in Murderworld",
+  "Q223596": null,
+  "Q2245206": "Power Pack",
+  "Q2246088": "Earth-616",
+  "Q2253667": "X-Men: Pryde of the X-Men",
+  "Q2264980": "The New Avengers",
+  "Q2270826": "Journey into Mystery",
+  "Q2295246": "Hellions",
+  "Q229808": "The Amazing Spider-Man",
+  "Q23012720": "probability manipulation",
+  "Q23012785": "superhuman speed",
+  "Q2307558": "The Marvel Super Heroes",
+  "Q2311359": "X-Men: Reign of Apocalypse",
+  "Q2320247": "Doctor Strange: The Sorcerer Supreme",
+  "Q2323986": "Bill Mantlo",
+  "Q2337304": "Marvel: Ultimate Alliance",
+  "Q2337769": "Spider-Man 3",
+  "Q24053263": null,
+  "Q2415823": "Marvel vs. Capcom: Clash of Super Heroes",
+  "Q2443162": "X-Men: Mutant Academy",
+  "Q2446057": "X-Men Origins: Wolverine",
+  "Q2454583": "Squadron Supreme",
+  "Q2457162": "Frightful Four",
+  "Q2461966": "Marvel Anime",
+  "Q24807439": "Mercs for Money",
+  "Q25221879": "Captain America",
+  "Q2527918": "Thunderbolts",
+  "Q2531225": "Invaders",
+  "Q25340029": "Spider-Man",
+  "Q2543": "Mark Millar",
+  "Q25431158": "Deadpool 2",
+  "Q25436": "Canadian Army",
+  "Q2545790": "Guardians of the Galaxy",
+  "Q2548090": "Don Heck",
+  "Q2548427": "Advanced Idea Mechanics",
+  "Q2550236": "The Hand",
+  "Q2559819": "Marvel Super Heroes",
+  "Q256268": "Frank Robbins",
+  "Q2564665": "Hulk Vs",
+  "Q2569995": "Steve Gerber",
+  "Q2570": null,
+  "Q2583842": "Ultimate Spider-Man",
+  "Q2594763": "Secret Avengers",
+  "Q2597757": null,
+  "Q2601147": "Stark Industries",
+  "Q2603976": "Excalibur",
+  "Q2608244": "X-Men vs. Street Fighter",
+  "Q2627580": "Marvel: Ultimate Alliance 2",
+  "Q2633998": "Spider-Man: Edge of Time",
+  "Q2635988": "Spider-Man: Web of Shadows",
+  "Q2649737": "cryokinesis",
+  "Q2655005": null,
+  "Q2686882": "David Hine",
+  "Q2690825": "Horsemen of Apocalypse",
+  "Q2709391": "X-Men: Mutant Apocalypse",
+  "Q2712364": "Celestial",
+  "Q2731643": "New Warriors",
+  "Q2734743": "Acolytes",
+  "Q2748343": "Spider-Man and the X-Men in Arcade's Revenge",
+  "Q2756616": "Marko Djurdjević",
+  "Q27947727": "Glenn Herdling",
+  "Q27971937": "Marvel vs. Capcom: Infinite",
+  "Q27985819": null,
+  "Q28020127": "fictional humanoid",
+  "Q2813562": "1st Canadian Parachute Battalion",
+  "Q281762": "Alpha Flight",
+  "Q28207200": "Marvel's Spider-Man",
+  "Q2822366": "Avengers Academy",
+  "Q2826786": "Agents of Atlas",
+  "Q2837716": "Allan Heinberg",
+  "Q288296": "Spider-Man",
+  "Q2907736": "Bob Layton",
+  "Q2911641": "Symbiote",
+  "Q29424976": "magnetism manipulation",
+  "Q29432877": "weather manipulation",
+  "Q29588607": null,
+  "Q2966834": "chronokinesis",
+  "Q30061294": "supernatural being in a work of fiction",
+  "Q30061417": "vampire in a work of fiction",
+  "Q30061600": "undead in a work of fiction",
+  "Q3013218": "Dan Slott",
+  "Q30147469": "fictional hybrid",
+  "Q30168244": "fictional human hybrid",
+  "Q30170627": "fictional dragon",
+  "Q30174967": "werewolf in a work of fiction",
+  "Q3032336": "Gamma Flight",
+  "Q3035892": "Don Rico",
+  "Q3052324": "Hydra",
+  "Q30544658": "No Good Deed",
+  "Q3057681": "Alpha Squadron",
+  "Q3066590": "Fantastic Force",
+  "Q3072235": "Midnight Sons",
+  "Q3072707": "Fiona Avery",
+  "Q3088476": "Mutant Liberation Front",
+  "Q3108064": "X-Men",
+  "Q3110579": "Reginald Hudlin",
+  "Q311607": "Jack Kirby",
+  "Q31188935": null,
+  "Q3190215": "The Jury",
+  "Q3194762": "Keith Pollard",
+  "Q322646": "Avengers",
+  "Q3236029": "Great Lakes Avengers",
+  "Q3237780": "Liberty Legion",
+  "Q3292795": "Marie Severin",
+  "Q3299451": "Matt Fraction",
+  "Q3313196": "Mike Allred",
+  "Q3313499": "Mike Ploog",
+  "Q3339210": "Nextwave",
+  "Q338750": "Daily Bugle",
+  "Q339571": "X-Men 2: Clone Wars",
+  "Q3429263": "Blade",
+  "Q3431609": "Rick Veitch",
+  "Q3453604": "Ruth Atkinson",
+  "Q347947": "Iron Man: Armored Adventures",
+  "Q3485603": "Six Pack",
+  "Q350153": "Otto Binder",
+  "Q350235": "Adam Kubert",
+  "Q352292": "David Michelinie",
+  "Q352460": "Todd McFarlane",
+  "Q354298": "J. M. DeMatteis",
+  "Q3548023": "Ultimate Iron Man",
+  "Q355652": "Steve Ditko",
+  "Q355775": "Ron Frenz",
+  "Q3566255": "Warbound",
+  "Q3566948": "Weapon P.R.I.M.E.",
+  "Q3569743": "Wolverine: Adamantium Rage",
+  "Q3575679": "Zodiac",
+  "Q359610": "Ed Hannigan",
+  "Q3618106": "Annihilation",
+  "Q362217": "Mark Gruenwald",
+  "Q3658341": "literary character",
+  "Q3660360": "Carmine Di Giandomenico",
+  "Q3662198": "Lego Marvel Super Heroes",
+  "Q369286": "X-Men: Evolution",
+  "Q3706268": "Annihilators",
+  "Q371597": "The Mighty Avengers",
+  "Q37230": "Central Intelligence Agency",
+  "Q3740170": "Factor Three",
+  "Q383700": "Marvel vs. Capcom 2: New Age of Heroes",
+  "Q3849448": "Mark Brooks",
+  "Q3850389": "Marvel Super Hero Squad: The Infinity Gauntlet",
+  "Q3850391": "Marvel Premiere",
+  "Q3850394": "Marvel Two-in-One",
+  "Q386208": "mascot character",
+  "Q388589": "Humberto Ramos",
+  "Q3896442": "Marvel's Avengers Assemble",
+  "Q39069593": "Ghost Rider",
+  "Q3937903": "Revengers",
+  "Q401601": "Ultimate Spider-Man",
+  "Q4021199": "X-Men: Wolverine's Rage",
+  "Q4023064": "Young X-Men",
+  "Q4049343": "Sgt. Fury and his Howling Commandos",
+  "Q41754": "Ghost Rider",
+  "Q41854": "Ghost Rider: Spirit of Vengeance",
+  "Q4254026": null,
+  "Q43401852": "Marvel Strike Force",
+  "Q4354248": "Team X",
+  "Q4386945": "superhuman strength",
+  "Q4412856": "Asgardian",
+  "Q44148": "male organism",
+  "Q4598403": "2001: A Space Odyssey (comics)",
+  "Q4646930": "A-Next",
+  "Q469794": "Louise Simonson",
+  "Q469906": "Gail Simone",
+  "Q47088639": "power mimicry or absorption",
+  "Q47089006": "superhuman durability",
+  "Q47089021": "heat vision",
+  "Q47090903": "superhuman agility / reflexes",
+  "Q47102058": "superhuman senses",
+  "Q47148394": "intangibility",
+  "Q47148949": "technopathy",
+  "Q475618": "John Byrne",
+  "Q4762223": "Angel Medina",
+  "Q4807121": "Askani",
+  "Q482421": "United States Army Special Forces",
+  "Q48525": "Federal Government of the United States",
+  "Q4897256": "Beta Flight",
+  "Q4913357": "Billy Tan",
+  "Q4985891": null,
+  "Q5036576": "Captain Britain Corps",
+  "Q505371": "agender",
+  "Q51057": "Len Wein",
+  "Q5125501": "Clan Chosen",
+  "Q5144153": "Loners",
+  "Q514974": "Brotherhood of Mutants",
+  "Q51879220": "flight",
+  "Q51908485": "superhuman longevity",
+  "Q51995834": "energy blasts",
+  "Q51996832": "optic blasts",
+  "Q520667": "precognition",
+  "Q52146995": "molecular manipulation",
+  "Q5245706": "Deadpool",
+  "Q525314": "Gerry Conway",
+  "Q5260103": "Department H",
+  "Q526461": "Andy Kubert",
+  "Q534208": "Giant-Size X-Men #1",
+  "Q537911": "Agents of S.H.I.E.L.D.",
+  "Q5434199": "Fantastic Four Incorporated",
+  "Q54805989": "energy manipulation",
+  "Q54826084": "inorganic",
+  "Q5491138": "Legion of the Unliving",
+  "Q55405369": null,
+  "Q55636519": "The Unbelievable Gwenpool",
+  "Q5574746": "Hulkbusters",
+  "Q5575969": "Gods Squad",
+  "Q569239": "Herb Trimpe",
+  "Q569934": "Spider-Man",
+  "Q57317071": "Earth-10005",
+  "Q574835": "Devil's Brigade",
+  "Q57541159": "Revised X-Men film series timeline",
+  "Q578371": "Dark Avengers",
+  "Q5797488": "vampire in Marvel Universe",
+  "Q583870": "Blade: The Series",
+  "Q5873008": "spell",
+  "Q58797186": "half-demon in a work of fiction",
+  "Q5920281": "Howard Mackie",
+  "Q5935752": "Hulk and the Agents of S.M.A.S.H.",
+  "Q5941569": "invulnerability",
+  "Q5971758": "Ben Dunn",
+  "Q599109": "Mark Bagley",
+  "Q6005390": "immortality in fiction",
+  "Q600790": "Heroes for Hire",
+  "Q605093": "Champions",
+  "Q60766453": "Spider-Man/Deadpool",
+  "Q609250": "Defenders",
+  "Q6121682": "Jae Lee",
+  "Q6162935": "Jason Latour",
+  "Q6211103": "Joe Maneely",
+  "Q631369": "Chris Claremont",
+  "Q632771": "Illuminati",
+  "Q633841": "Archie Goodwin",
+  "Q637245": "Skrull",
+  "Q6394259": "Keron Grant",
+  "Q6484316": "Landau, Luckman, and Lake",
+  "Q65048168": "persona in a work of fiction",
+  "Q6518146": "Legion of Monsters",
+  "Q6581072": "female",
+  "Q6581097": "male",
+  "Q65967030": "several fictional characters who share the same name and are often treated as a singular character",
+  "Q66023615": "Si-Fan",
+  "Q66442954": "anthropomorphic rabbit or hare",
+  "Q67094518": "hero name",
+  "Q6715890": "MI-13",
+  "Q675791": "Walt Simonson",
+  "Q6778174": null,
+  "Q6778182": "Marvel Presents",
+  "Q6778190": "Marvel Spotlight",
+  "Q6816341": "Menace",
+  "Q6830551": "Michael Gaydos",
+  "Q6838043": "Mick Anglo",
+  "Q6846919": "Mike Friedrich",
+  "Q685944": "Marc Silvestri",
+  "Q6863554": "mind control",
+  "Q68934496": null,
+  "Q691510": "Lady Liberators",
+  "Q692715": "X-Men: Children of the Atom",
+  "Q6972755": "National Force",
+  "Q7012694": "New X-Men",
+  "Q70209134": "Helstrom",
+  "Q703897": "Tom DeFalco",
+  "Q7064033": "Nova Corps",
+  "Q7089016": "Olympian",
+  "Q720012": "Brian Michael Bendis",
+  "Q720317": "Dan Abnett",
+  "Q721192": "West Coast Avengers",
+  "Q721268": "Roger Stern",
+  "Q723788": "Sal Buscema",
+  "Q725420": "John Ostrander",
+  "Q727703": "Keith Giffen",
+  "Q729212": "Spider-Man: Shattered Dimensions",
+  "Q7342065": "Robert Bernstein",
+  "Q734854": "All-Winners Squad",
+  "Q737778": "Ed Brubaker",
+  "Q7387302": "S.T.R.I.K.E.",
+  "Q7427773": "Savage Six",
+  "Q746900": "Annihilation: Conquest",
+  "Q7536463": "Skottie Young",
+  "Q7575652": "speedster",
+  "Q7581908": "Squadron Sinister",
+  "Q76448600": null,
+  "Q7765843": "The Spider Society",
+  "Q7768616": "The Thanos Imperative",
+  "Q782363": "Tales of Suspense",
+  "Q7839189": "Trevor Hairsine",
+  "Q7880218": "Ultimate Marvel Team-Up",
+  "Q788134": "Marvel vs. Capcom 3: Fate of Two Worlds",
+  "Q790024": "extrasensory perception",
+  "Q7968656": "War of Kings",
+  "Q7983490": "Werner Roth",
+  "Q8030537": "Wolverine",
+  "Q8041445": "X-Factor Investigations",
+  "Q8041529": "X-Terminators",
+  "Q8041531": "X-Treme Sanctions Executive",
+  "Q8041586": "x-ray vision",
+  "Q80447738": "anime character",
+  "Q8068222": "Zeb Wells",
+  "Q80919": "KGB",
+  "Q810047": "Basil Wolverton",
+  "Q818844": "astral projection",
+  "Q8329271": "Fabrice Sapolsky",
+  "Q834240": "Imperial Guard",
+  "Q834597": "Force Works",
+  "Q836745": "Omega Flight",
+  "Q83788671": "superhuman endurance",
+  "Q88992950": "anthropomorphic raccoon",
+  "Q89049176": "dhampir in a work of fiction",
+  "Q89050913": "fictional extraterrestrial",
+  "Q89050960": "fictional humanoid extraterrestrial",
+  "Q897750": "New X-Men",
+  "Q897867": "Young Avengers",
+  "Q902536": "Dave Cockrum",
+  "Q911971": "S.H.I.E.L.D.",
+  "Q9212": "United States Army",
+  "Q927511": "Morlocks",
+  "Q9283458": "Marvel Heroes",
+  "Q928358": "Marvel Knights",
+  "Q931597": "Marvel Universe",
+  "Q936172": "Ultimate Galactus Trilogy",
+  "Q938034": "X-Force",
+  "Q93938": "Gary Friedrich",
+  "Q95074": "character",
+  "Q95117": "Savage Tales",
+  "Q95594414": "radiation generation",
+  "Q96239200": "gamma mutate",
+  "Q964815": "Steve Englehart",
+  "Q971041": "Kurt Busiek",
+  "Q981976": "Roy Thomas"
+ },
+ "dates": {
+  "Q102180106": "2024-09-06",
+  "Q106182": "2000-07-13",
+  "Q107214964": "2021-10-26",
+  "Q1093923": "2007-10-02",
+  "Q111312491": "1963-07-02",
+  "Q111317151": "1964-01-03",
+  "Q111353452": "1966-11-03",
+  "Q111445962": "1976-07-20",
+  "Q111449409": "1977-01-18",
+  "Q111472042": "1977-07-19",
+  "Q111536677": "1977-11-15",
+  "Q111550522": "1986-02-01",
+  "Q111599938": "1979-01-16",
+  "Q111609575": "2005-01-01",
+  "Q111609719": "2010-01-01",
+  "Q111609745": "2012-01-01",
+  "Q111609754": "2009-01-01",
+  "Q111610075": "2017-01-01",
+  "Q111648985": "2008-06-11",
+  "Q111658456": "1979-10-16",
+  "Q111794074": "1962-12-10",
+  "Q112109725": "1980-08-19",
+  "Q112110300": "1980-10-21",
+  "Q113244935": "2026-07-31",
+  "Q114289230": "1973-06-26",
+  "Q115424368": "1961-08-08",
+  "Q115441246": "1939-08-31",
+  "Q115453680": "1962-03-01",
+  "Q115455495": "1961-09-28",
+  "Q115456440": "1963-03-05",
+  "Q117196243": "1983-12-06",
+  "Q118419196": "1962-06-05",
+  "Q13091172": "2014-11-07",
+  "Q133992": "2003-04-14",
+  "Q134208": "2005-09-20",
+  "Q1501999": "1996-01-01",
+  "Q1515854": "2010-01-01",
+  "Q159638": "2002-03-12",
+  "Q1606284": "1978-01-01",
+  "Q17042878": "2016-05-18",
+  "Q182212": "2007-05-04",
+  "Q18643731": "2014-12-10",
+  "Q190145": "2004-06-30",
+  "Q19347291": "2016-02-11",
+  "Q197491": "2013-07-26",
+  "Q2006869": "6767-01-01",
+  "Q2073725": "2011-11-15",
+  "Q217008": "2004-01-01",
+  "Q217552": "2009-05-01",
+  "Q219776": "2003-05-02",
+  "Q221168": "2006-05-24",
+  "Q2234957": "1989-01-01",
+  "Q223596": "2011-05-25",
+  "Q229808": "2012-06-28",
+  "Q2311359": "2001-09-25",
+  "Q2320247": "2007-01-01",
+  "Q2337304": "2006-10-24",
+  "Q2337769": "2007-05-02",
+  "Q24053263": "2017-03-02",
+  "Q2415823": "1998-01-12",
+  "Q2443162": "2000-07-01",
+  "Q2446057": "2009-05-01",
+  "Q25340029": "2018-09-07",
+  "Q25431158": "2018-05-18",
+  "Q2559819": "1995-10-24",
+  "Q2564665": "2009-01-01",
+  "Q2583842": "2005-09-19",
+  "Q2608244": "1996-09-09",
+  "Q2627580": "2009-09-15",
+  "Q2633998": "2011-10-04",
+  "Q2635988": "2008-10-21",
+  "Q2709391": "1995-01-03",
+  "Q2748343": "1993-08-19",
+  "Q27971937": "2017-09-01",
+  "Q27985819": "2019-07-02",
+  "Q288296": "2000-08-30",
+  "Q29588607": "2018-12-21",
+  "Q30544658": "2017-03-03",
+  "Q3108064": "1993-03-01",
+  "Q31188935": "2019-02-13",
+  "Q339571": "1995-01-01",
+  "Q3429263": "1998-08-19",
+  "Q3569743": "1994-01-01",
+  "Q3662198": "2013-10-22",
+  "Q383700": "2000-03-30",
+  "Q3850389": "2010-11-16",
+  "Q4021199": "2001-05-15",
+  "Q41754": "2007-01-15",
+  "Q41854": "2012-02-23",
+  "Q4254026": "2014-05-02",
+  "Q43401852": "2018-03-28",
+  "Q4985891": "2014-05-23",
+  "Q534208": "1975-04-01",
+  "Q55405369": "2022-03-30",
+  "Q68934496": "2021-07-16",
+  "Q692715": "1995-11-22",
+  "Q729212": "2010-09-07",
+  "Q76448600": "2022-04-01",
+  "Q788134": "2011-02-15",
+  "Q8030537": "1991-10-01",
+  "Q9283458": "2013-06-04"
+ }
+}

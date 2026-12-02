@@ -3,7 +3,7 @@
  * GN.load(url)            fetch JSON (shows a friendly fallback box if it fails)
  * GN.bind(data, root)     fill every [data-v="a.b.c"] element from the JSON.
  *                         Optional attributes:
- *                           data-fmt="int|pct|pct1|f1|f2|f3|x|year|raw"
+ *                           data-fmt="int|pct|pct1|f1|f2|f3|x|year|p|sign2|raw"
  *                           data-mul="100" multiply before formatting
  * GN.fmt(value, fmt)      the same formatter, for chart code
  * GN.get(obj, "a.b.c")    safe nested lookup
@@ -32,6 +32,7 @@
       case "year": return String(Math.round(v));
       case "sign2": return (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2);
       case "raw": return String(v);
+      case "p": return v < 0.001 ? "< 0.001" : "≈ " + (+v).toFixed(v < 0.01 ? 3 : 2);
       default:
         if (typeof v === "number") {
           return Number.isInteger(v) ? v.toLocaleString("en-US") : v.toFixed(2);

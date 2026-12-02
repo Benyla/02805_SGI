@@ -254,7 +254,14 @@ def main():
             if len(examples[k]) < 5:
                 examples[k].append({"nodes": sorted({x for e in t for x in e}),
                                     "edges": [[e[0], e[1], signed[e]] for e in t]})
+        ppp = collections.Counter()
+        for t in tri:
+            if all(signed[e] > 0 for e in t):
+                ppp.update({x for e in t for x in e})
+        n_ppp = sum(1 for t in tri if all(signed[e] > 0 for e in t))
         return sign, votes, {
+            "ppp_n": n_ppp,
+            "ppp_top": [{"id": k, "name": N[k]["name"], "n": c} for k, c in ppp.most_common(8)],
             "pos": n_pos, "neg": n_neg, "unsigned": U.number_of_edges() - n_pos - n_neg,
             "neg_share": n_neg / max(1, n_pos + n_neg),
             "sentences_with_cue": sum(1 for r in rows if r[inst]["vote"]),
