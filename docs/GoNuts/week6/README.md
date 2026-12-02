@@ -27,8 +27,20 @@ Run: `python docs/GoNuts/week6/build.py` (about 90 s, needs the repo `.venv` wit
 - **Gender.** The pronoun rule (at least 70% of at least 10 gendered pronouns) settles 274 pages and agrees with Wikidata on 189 of 190. The one disagreement is Blue Diamond, where Wikidata is wrong. Wikidata fills 10 more (Shuri, Mayday Parker, …). Result: 61 women, 223 men, 19 undecided (teams and mantles held by several people).
 - **Term contrast.** The most typical words of women's pages are *female, best, list, psychic, women, telepathy* plus *relationship, husband, love*. The men's side has *symbiote, armor, vengeance, suit, shield, military, vampire, gods*.
 - **Markedness.** 52% of women's pages say "female", against 8% of men's pages saying "male". 39% of women's pages rank her on a "best female characters / heroines" list.
-- **Relationship index.** Women 0.39, men 0.24 (gap 0.14). The gap is significant in a free permutation, within community and within page-length third (all p < 0.001, 5,000 permutations). Women's pages lean more towards relationships in 6 of the 7 mixed communities; the exception is the Hulk's.
-- **Word2Vec.** Relationship words average +0.14 on the she–he axis and combat words −0.02. The gap is 0.16–0.18 over 5 seeds, and 0.15 without the 30 longest pages.
+- **Relationship index** (gender-neutral lists: no pronouns and no wife/husband/mother/sister). Women 0.26, men 0.14, a gap of 0.12. The gap is significant free, within community and within page-length third (p < 0.001, the floor of 5,000 permutations). Women's pages lean more towards relationships in 6 of the 7 mixed communities; the exception is the Hulk's.
+- **Sensitivity.** With the gendered kin words back in, the gap is 0.14. Romance words only: 0.09. Ambiguous words dropped: 0.11. Dropping any single word: 0.10–0.12.
+- **Word2Vec.** Relationship words +0.14 and combat words −0.02 on the she–he axis (45 and 64 words with vectors). The gap is 0.16–0.18 over 5 seeds, 0.15 without the 30 longest pages, and 0.10–0.13 with a pronoun-only axis.
+
+## Validation done
+
+- **Scope/soundness review (Sonnet agent).** It found that the index included gendered kin words, which inflated the gap by about 20%. The headline index is now gender-neutral, with the variants reported. Other changes from the review:
+  - Contractions ("she's", "he's") were removed from the term contrast.
+  - The term contrast is described as weak support, and the headline now leads with the "female"/rankings finding.
+  - The number of axis words actually used is disclosed, and a pronoun-only axis was added.
+  - The "named after a man" statistic was dropped from the sidebar because it had no male baseline.
+  - The Wikidata-filled hard cases are now disclosed as single-source.
+  - The limitations were extended (n = 61 women, p floor, our own word lists).
+- **Number audit (Haiku agent).** All 55 bound numbers resolve. Three wording mismatches were fixed: Emma Frost's duel is "telepathic", "armour, weapons and armies" became "armour, suits, shields, the military", and the name is "Elton T. Morrow". The audit also flagged the duel split (about 6 women's and 5 men's duels), which is now stated.
 
 ## Checks done
 
@@ -45,4 +57,3 @@ Run: `python docs/GoNuts/week6/build.py` (about 90 s, needs the repo `.venv` wit
 - The pages aren't split by section (biography vs reception), so we can't say whether the gap comes from the comics, the critics or the editors. This is the obvious next step.
 - *Marvel Duel* (a game title) should be removed before training. Capitalised titles are lowercased in the Word2Vec corpus.
 - The word lists are ours. A sensitivity check that drops one word at a time from each list is not done.
-- Validation-agent review: pending.

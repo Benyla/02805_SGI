@@ -12,7 +12,7 @@
   const $ = (id) => document.getElementById(id);
 
   /* ------------------------------------------------ small text fills */
-  $("derivList").textContent = D.derivative.join(", ");
+  $("filled").textContent = D.filled_names.map(short).join(", ");
   const dis = D.disagree[0];
   if (dis) { $("disagree").textContent = short(dis.name); $("disM").textContent = dis.m; $("disF").textContent = dis.f === 1 ? "one" : dis.f; }
   $("topM").innerHTML = D.top_m.slice(0, 12).map((x) => `<i>${esc(x.w)}</i>`).join(", ");

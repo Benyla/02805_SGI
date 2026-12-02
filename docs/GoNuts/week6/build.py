@@ -149,7 +149,7 @@ def main():
     for vs in variants.values():
         for v in vs:
             names.update(t.lower() for t in tokens(v))
-    stop = set(ENGLISH_STOP_WORDS) | FEM | MASC
+    stop = set(ENGLISH_STOP_WORDS) | FEM | MASC | {"she's", "he's", "she'd", "he'd", "she'll", "he'll"}
 
     def content_tokens(text):
         return [w for w in (t.lower() for t in tokens(text)) if w not in stop and w not in names and len(w) > 2]
@@ -199,13 +199,46 @@ def main():
         x["ex"] = examples(x["w"], sorted(M, key=lambda k: -doc[k].count(x["w"])))
 
     # ---------------------------------------------------- 3. relationship index per page
-    def index(k):
+    REL_NEUTRAL = RELATION - GENDERED      # no wife/husband/mother/sister...: they'd track the character's own gender
+    ROMANCE_ONLY = {"married", "marry", "marries", "marriage", "romance", "romantic", "romantically", "kiss",
+                    "kissed", "kisses", "love", "loves", "loved", "engaged", "dating", "dated", "affair",
+                    "wedding", "spouse", "crush", "relationship", "relationships", "divorce", "divorced",
+                    "seduce", "seduced", "seduces", "flirt", "flirts", "flirting", "honeymoon"}
+    AMBIG = {"son", "birth", "child", "children", "family", "engaged", "proposed", "shield", "mission", "missions",
+             "strength", "superpowers", "superhuman"}
+
+    def index(k, rel=None, cmb=None):
+        rel, cmb = rel or REL_NEUTRAL, cmb or COMBAT
         t = [w.lower() for w in tokens(P[k])]
-        r = sum(1 for w in t if w in RELATION)
-        c = sum(1 for w in t if w in COMBAT)
+        r = sum(1 for w in t if w in rel)
+        c = sum(1 for w in t if w in cmb)
         return r, c, len(t)
     idx = {k: index(k) for k in ids}
     rel_share = {k: (r / (r + c) if r + c >= 10 else None) for k, (r, c, n) in idx.items()}
+    # the same comparison with other word lists (sensitivity)
+    def gap_for(rel, cmb):
+        sh = {}
+        for k in W + M:
+            r, c, _ = index(k, rel, cmb)
+            sh[k] = r / (r + c) if r + c >= 10 else None
+        w_ = [sh[k] for k in W if sh[k] is not None]
+        m_ = [sh[k] for k in M if sh[k] is not None]
+        return {"W": float(np.mean(w_)), "M": float(np.mean(m_)), "gap": float(np.mean(w_) - np.mean(m_)),
+                "nW": len(w_), "nM": len(m_)}
+    variants = {
+        "neutral": gap_for(REL_NEUTRAL, COMBAT),
+        "with_gendered_kin": gap_for(RELATION, COMBAT),
+        "romance_only": gap_for(ROMANCE_ONLY, COMBAT),
+        "no_ambiguous": gap_for(REL_NEUTRAL - AMBIG, COMBAT - AMBIG),
+    }
+    # drop-one-word sensitivity on the neutral lists: the smallest gap you can get
+    drop = []
+    for w in sorted(REL_NEUTRAL | COMBAT):
+        g = gap_for(REL_NEUTRAL - {w}, COMBAT - {w})["gap"]
+        drop.append((g, w))
+    drop.sort()
+    variants["drop_one_min"] = {"gap": drop[0][0], "word": drop[0][1]}
+    variants["drop_one_max"] = {"gap": drop[-1][0], "word": drop[-1][1]}
     gW = [k for k in W if rel_share[k] is not None]
     gM = [k for k in M if rel_share[k] is not None]
     obs = np.mean([rel_share[k] for k in gW]) - np.mean([rel_share[k] for k in gM])
@@ -267,7 +300,11 @@ def main():
             return float(v @ g / np.linalg.norm(v))
         rel = [proj(w) for w in axis_rel if w in kv]
         cmb = [proj(w) for w in axis_cmb if w in kv]
-        seeds_out.append({"seed": seed, "rel_mean": float(np.mean(rel)), "cmb_mean": float(np.mean(cmb)),
+        gp = np.mean([kv[a] - kv[b] for a, b in [("she", "he"), ("her", "his"), ("herself", "himself")]], axis=0)
+        gp /= np.linalg.norm(gp)
+        pp = lambda w: float(kv[w] @ gp / np.linalg.norm(kv[w]))
+        gap_pron = float(np.mean([pp(w) for w in axis_rel if w in kv]) - np.mean([pp(w) for w in axis_cmb if w in kv]))
+        seeds_out.append({"seed": seed, "gap_pronoun_axis": gap_pron, "rel_mean": float(np.mean(rel)), "cmb_mean": float(np.mean(cmb)),
                           "gap": float(np.mean(rel) - np.mean(cmb)), "n_rel": len(rel), "n_cmb": len(cmb),
                           "pairs_used": len(diffs)})
         for w in set(axis_rel + axis_cmb) | {"powers", "telepathy", "beauty", "intelligence", "leader",
@@ -345,6 +382,10 @@ def main():
             "len_W": float(np.median([idx[k][2] for k in W])), "len_M": float(np.median([idx[k][2] for k in M])),
             "w2v_gap_mean": float(np.mean(gaps)), "w2v_gap_min": float(min(gaps)), "w2v_gap_max": float(max(gaps)),
             "w2v_gap_short": gap_short, "n_duel": len(duel),
+            "n_rel_neutral": len(REL_NEUTRAL), "w2v_n_rel": seeds_out[0]["n_rel"], "w2v_n_cmb": seeds_out[0]["n_cmb"],
+            "w2v_gap_pron_min": min(x["gap_pronoun_axis"] for x in seeds_out),
+            "w2v_gap_pron_max": max(x["gap_pronoun_axis"] for x in seeds_out),
+            "decided": len(W) + len(M),
             "n_duel_game": sum(1 for d in duel if "Marvel Duel" in d["s"]),
             "w2v_rel_mean": float(np.mean([s["rel_mean"] for s in seeds_out])),
             "w2v_cmb_mean": float(np.mean([s["cmb_mean"] for s in seeds_out])),
@@ -352,7 +393,7 @@ def main():
         "marked": marked, "rank_examples": rank_ex, "duel": duel,
         "high_m": [{"name": N[k]["name"], "share": rel_share[k], "r": idx[k][0], "c": idx[k][1]} for k in high_m],
         "low_w": [{"name": N[k]["name"], "share": rel_share[k], "r": idx[k][0], "c": idx[k][1]} for k in low_w],
-        "tests": tests, "comm_gaps": comm_gaps, "disagree": disagree, "undecided_names": undecided[:40], "filled_names": filled,
+        "variants": variants, "tests": tests, "comm_gaps": comm_gaps, "disagree": disagree, "undecided_names": undecided[:40], "filled_names": filled,
         "mix_top30": {"f": mix(top_f), "m": mix(top_m)},
         "top_f": top_f, "top_m": top_m, "words": [x for x in words if x["nW"] + x["nM"] >= 40],
         "w2v_seeds": seeds_out, "w2v_words": pos, "derivative": deriv, "chars": chars,
@@ -371,6 +412,8 @@ def main():
     print("w2v words", [(p["w"], round(p["x"], 3)) for p in pos[:8]], "...", [(p["w"], round(p["x"], 3)) for p in pos[-8:]])
     print("derivative", deriv)
     print("marked", marked)
+    print("variants", variants)
+    print("pron axis", [round(x["gap_pronoun_axis"], 3) for x in seeds_out])
     print(rank_ex)
 
 
