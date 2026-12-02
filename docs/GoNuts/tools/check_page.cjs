@@ -34,11 +34,12 @@ const server = http.createServer((req, res) => {
 });
 
 (async () => {
-  await new Promise((r) => server.listen(8766, r));
+  const PORT = +(process.env.PORT || 8766);
+  await new Promise((r) => server.listen(PORT, r));
   const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ["--no-sandbox"] });
   let bad = 0;
   for (const rel of pages) {
-    const url = `http://localhost:8766/GoNuts/${rel}`;
+    const url = `http://localhost:${PORT}/GoNuts/${rel}`;
     for (const vp of [{ name: "desktop", width: 1280, height: 900 }, { name: "phone", width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 1 }]) {
       const page = await browser.newPage();
       const problems = [];
