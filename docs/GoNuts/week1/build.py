@@ -136,26 +136,6 @@ def main():
         exp_ = sum(min(1.0, kout[b] * kin[a] / m_edges) for a, b in es)
         recip[p]["expected"] = exp_ / len(es) if es else None
         recip[p]["ratio"] = (recip[p]["returned"] / exp_) if es and exp_ else None
-    # degree-preserving rewiring null for reciprocity by location (keeps each edge's location label)
-    import random
-    rng = random.Random(3)
-    null_share = {p: [] for p in PRIORITY}
-    import networkx as nx
-    for it in range(50):
-        G = nx.DiGraph(E)
-        nx.directed_edge_swap(G, nswap=3 * len(E), max_tries=10 ** 6, seed=it)
-        # carry location labels: rewired edge inherits the label of the edge it came from is not
-        # defined; instead ask how often an edge with the same SOURCE-TARGET degree profile is returned:
-        R = set(G.edges())
-        for p in PRIORITY:
-            es = [e for e, w in where.items() if w["primary"] == p]
-            if es:
-                # sample as many random rewired edges whose source has the same out-degree class
-                pool = list(R)
-                null_share[p].append(sum((b, a) in R for a, b in rng.sample(pool, min(len(es), len(pool)))) / len(es))
-    for p in PRIORITY:
-        if null_share[p]:
-            recip[p]["null_rewired"] = sum(null_share[p]) / len(null_share[p])
     # namesakes: lead links often join two holders of one name (Ghost Rider <-> Ghost Rider (Johnny Blaze))
     def toks(k):
         return {t for t in re.findall(r"[A-Za-z]{4,}", N[k]["name"]) if t.lower() not in ("marvel", "comics", "character", "characters")}
@@ -192,14 +172,6 @@ def main():
                     key=lambda k: -(rank_all[k] - rank_prose[k]))[:6]
     fallers = sorted([k for k in top_all[:40] if rank_prose.get(k) and rank_prose[k] - rank_all[k] > 0],
                      key=lambda k: -(rank_prose[k] - rank_all[k]))[:6]
-    # which navboxes create the most links
-    nav_src = collections.Counter()
-    for (a, b), w in where.items():
-        if False:
-            for tp in tpl_use.get(a.replace("_", " "), []):
-                if tp in navboxes and b in tpl_targets[tp]:
-                    nav_src[tp] += 1
-                    break
     # degree distributions (in) for prose-only vs all
     def dist(c):
         h = collections.Counter(c[k] for k in N)
@@ -233,6 +205,12 @@ def main():
         ce = {b for a, b in E if a == k}
         drift["course_edges"] += len(ce)
         drift["course_edges_found"] += len(ce & old)
+        # the converse: links WRITTEN in that revision's text (not navboxes) that the course data lacks
+        written_old = {b for b, ls in locate(rec["text"], title).items() if b != k and ls & {"lead", "body", "infobox", "see also"}}
+        drift.setdefault("written_links", 0)
+        drift.setdefault("written_not_in_course", 0)
+        drift["written_links"] += len(written_old)
+        drift["written_not_in_course"] += len(written_old - ce)
     # pages that are now redirects (merged into another article since the snapshot)
     merged = {}
     for k in N:
@@ -298,12 +276,14 @@ def main():
             "snap_found_today": snap_found, "snap_found_share": snap_found / len(E), "new_today": len(new_today), "new_prose": len(new_prose), "new_nav": len(new_nav),
             "nav_multiplier": (len(E) + len(new_nav)) / len(E),
             "redirects": len(redirects),
+            "written_today": sum(1 for w in where.values() if w["primary"] != "gone"),
+            "template_only_today": sum(1 for w in where.values() if w["primary"] == "gone" and "navbox" in w["all"]),
+            "vanished": sum(1 for w in where.values() if w["primary"] == "gone" and "navbox" not in w["all"]),
         },
         "counts": {p: counts.get(p, 0) for p in PRIORITY},
         "recip": recip, "hubs": hubs,
         "risers": [{"name": N[k]["name"], "rank_all": rank_all.get(k), "rank_prose": rank_prose[k], "prose": indeg_prose[k], "in": indeg_all[k]} for k in risers],
         "fallers": [{"name": N[k]["name"], "rank_all": rank_all[k], "rank_prose": rank_prose[k], "prose": indeg_prose[k], "in": indeg_all[k]} for k in fallers],
-        "nav_sources": [[t.replace("Template:", ""), c] for t, c in nav_src.most_common(10)],
         "dist_all": dist(indeg_all), "dist_prose": dist(indeg_prose),
         "drift": drift, "html_check": html_check, "lead_top": lead_top,
         "merged": sorted(merged.values(), key=lambda m: -m["in"]),
