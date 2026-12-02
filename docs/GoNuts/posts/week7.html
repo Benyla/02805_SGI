@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 7 · The Shadow Network</title>
+<meta name="description" content="Erase every link and keep only the words: how much of the Marvel network can you rebuild with NER, a Wikipedia alias table and sentence embeddings, and did the text predict the links Wikipedia added after the snapshot?">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gonuts.css">
+<style>
+  /* Week 7 is a blueprint: the drafting-table blue with a grid, white and cyan
+     line work, monospaced annotations. Real links are drawn solid white, the
+     shadow network built from text in amber. */
+  :root{
+    --bp:#0d3a6b; --bp-2:#0a2f58; --grid:rgba(255,255,255,.07); --line:#e9f2ff; --soft:#a9c4e4; --faint:#6f93bd;
+    --real:#e9f2ff; --shadow:#ffb547; --miss:#ff6b6b; --cyan:#5ee3ff; --panel:rgba(5,25,50,.45);
+    --mono:"Space Mono", ui-monospace, monospace; --sans:"Space Grotesk", system-ui, sans-serif;
+    --gn-bar-bg: rgba(6,24,46,.94); --gn-bar-accent: var(--shadow); --gn-tip-bg:#061a33;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:60px; }
+  body{ margin:0; color:var(--line); font:17px/1.62 var(--sans); background-color:var(--bp);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+                      linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px; }
+  a{ color:var(--cyan); } a:hover{ color:var(--shadow); }
+  :focus-visible{ outline:2px solid var(--shadow); outline-offset:2px; }
+  .wrap{ max-width:1100px; margin:0 auto; padding:0 16px; }
+  h1,h2,h3{ margin:0; line-height:1.08; font-weight:700; }
+  h2{ font:700 clamp(26px, 4vw, 38px)/1.1 var(--sans); }
+  p{ margin:.65rem 0; }
+  .muted{ color:var(--faint); }
+  code{ font:14px var(--mono); background:var(--bp-2); padding:1px 5px; border:1px solid rgba(255,255,255,.15); }
+  .num{ font-family:var(--mono); color:var(--shadow); font-weight:700; }
+
+  .titleblock{ margin:30px 0 10px; border:2px solid var(--line); display:grid; grid-template-columns:1fr 280px; }
+  @media (max-width:820px){ .titleblock{ grid-template-columns:1fr; } }
+  .titleblock .main{ padding:26px 26px 22px; border-right:2px solid var(--line); }
+  @media (max-width:820px){ .titleblock .main{ border-right:none; border-bottom:2px solid var(--line); } }
+  .titleblock .over{ font:700 13px var(--mono); letter-spacing:.18em; color:var(--cyan); text-transform:uppercase; }
+  .titleblock h1{ font:700 clamp(46px, 9vw, 96px)/0.95 var(--sans); margin:10px 0 12px; letter-spacing:-.02em; }
+  .titleblock h1 span{ color:transparent; -webkit-text-stroke:2px var(--shadow); }
+  .titleblock .q{ font-size:20px; color:var(--soft); max-width:640px; }
+  .spec{ font:13px/1.5 var(--mono); }
+  .spec div{ display:flex; justify-content:space-between; gap:10px; padding:8px 12px; border-bottom:1px solid rgba(255,255,255,.25); }
+  .spec div:last-child{ border-bottom:none; }
+  .spec b{ color:var(--shadow); font-size:16px; }
+
+  section.sheet{ border:1px solid rgba(255,255,255,.35); background:var(--panel); margin:28px 0; padding:22px 24px 16px; position:relative; }
+  @media (max-width:640px){ section.sheet{ padding:16px 14px 12px; } }
+  .sheet .tag{ position:absolute; top:-12px; left:16px; background:var(--bp); padding:0 8px; font:700 12px var(--mono); letter-spacing:.16em; color:var(--cyan); text-transform:uppercase; }
+  .sheet h2{ margin:6px 0 8px; }
+  .note{ margin-top:14px; border:1px dashed var(--shadow); padding:10px 14px; font-size:15px; color:#ffe2b8; }
+  .note b.t{ font:700 12px var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--shadow); margin-right:6px; }
+  figure{ margin:12px 0 6px; }
+  figure svg{ display:block; width:100%; height:auto; overflow:visible; }
+  figcaption{ font:13px/1.5 var(--mono); color:var(--soft); }
+  .axis text{ font:12px var(--mono); fill:var(--soft); }
+  .axis path, .axis line{ stroke:rgba(255,255,255,.35); }
+  .controls{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; font:13px var(--mono); margin:8px 0; }
+  .controls button{ font:700 12px var(--mono); letter-spacing:.06em; text-transform:uppercase; border:1px solid var(--line); background:transparent; color:var(--line); padding:5px 10px; cursor:pointer; }
+  .controls button[aria-pressed=true]{ background:var(--line); color:var(--bp); }
+  table.t{ width:100%; border-collapse:collapse; font:13px var(--mono); }
+  table.t th, table.t td{ border-bottom:1px solid rgba(255,255,255,.2); padding:6px; text-align:left; vertical-align:top; }
+  table.t td.n, table.t th.n{ text-align:right; }
+  table.t th{ color:var(--cyan); }
+  .readers{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; margin:12px 0; }
+  @media (max-width:820px){ .readers{ grid-template-columns:1fr; } }
+  .reader{ border:1px solid rgba(255,255,255,.35); padding:12px 14px; }
+  .reader h3{ font:700 13px var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--cyan); margin-bottom:6px; }
+  .reader p{ font-size:15px; margin:.3rem 0; }
+  .net{ border:1px solid rgba(255,255,255,.25); background:rgba(0,10,25,.35); }
+  .verdict{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; margin-top:12px; }
+  @media (max-width:820px){ .verdict{ grid-template-columns:1fr; } }
+  .verdict div{ border:2px solid var(--line); padding:12px 14px; }
+  .verdict .big{ font:700 34px var(--mono); color:var(--shadow); }
+  .notes{ columns:2 320px; column-gap:30px; font-size:15px; color:var(--soft); }
+  .notes h3{ font:700 12px var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--cyan); margin:6px 0 2px; break-after:avoid; }
+  .notes p{ break-inside:avoid; margin-top:0; }
+  footer.end{ text-align:center; font:12px var(--mono); color:var(--faint); padding:16px; }
+</style>
+</head>
+<body>
+<nav class="gn-bar" aria-label="Go Nuts">
+  <a class="gn-home" href="../index.html">Go Nuts</a>
+  <div class="gn-toc"><a href="#readers">Readers</a><a href="#rebuild">Rebuild</a><a href="#shadow">In the shadow</a><a href="#future">The future</a><a href="#verdict">Verdict</a></div>
+  <span class="gn-week">Week 7 · Language III · finale</span>
+</nav>
+
+<main class="wrap">
+  <header class="titleblock">
+    <div class="main">
+      <div class="over">Go Nuts · sheet 7 of 7 · finale</div>
+      <h1>The <span>Shadow</span> Network</h1>
+      <p class="q">Erase every link from Marvel's Wikipedia and keep only the words. How much of the network can you draw back? And does the text know about links that hadn't been made yet?</p>
+    </div>
+    <div class="spec" aria-label="specification">
+      <div><span>characters</span><b data-v="stats.nodes">…</b></div>
+      <div><span>real linked pairs</span><b data-v="stats.real_pairs" data-fmt="int">…</b></div>
+      <div><span>candidate pairs</span><b data-v="stats.pairs" data-fmt="int">…</b></div>
+      <div><span>names, from Wikipedia</span><b data-v="stats.aliases" data-fmt="int">…</b></div>
+      <div><span>passages embedded</span><b data-v="stats.passages" data-fmt="int">…</b></div>
+      <div><span>links added since Aug</span><b data-v="stats.new_links">…</b></div>
+    </div>
+  </header>
+
+  <p>Six weeks of this course treated the hyperlink network as the truth about who is connected to whom. Week 1 showed what it really is: the links editors wrote into each article's text, with navigation templates left out. If the network lives in the prose, the prose alone should be able to rebuild it. This is the last week of the language block, so we hand the 303 pages to three of its readers and ask each to draw the network back. Then we test them against something none of them has seen: <span class="num" data-v="stats.new_links"></span> links Wikipedia's editors added <em>after</em> the August snapshot the text comes from.</p>
+
+  <!-- ================================================= 1 -->
+  <section class="sheet" id="readers">
+    <span class="tag">Sheet 1 · three readers</span>
+    <h2>Who is named on whose page?</h2>
+    <div class="readers">
+      <div class="reader"><h3>Dictionary</h3><p>A table of <span class="num" data-v="stats.aliases" data-fmt="int"></span> names built from Wikipedia itself: page titles, the redirects that point at each page ("Peter Parker" → Spider-Man), and the infobox aliases and real names. Any name claimed by two characters is dropped, and so are mantle names whose main holder isn't among the 303, like "Hawkeye" and "Iron Man".</p></div>
+      <div class="reader"><h3>NER</h3><p>spaCy's <code>en_core_web_sm</code> finds <span class="num" data-v="stats.ner_entities" data-fmt="int"></span> named entities. Those whose text matches the same name table are resolved to characters. This is entity <em>extraction</em> followed by entity <em>resolution</em>, the two steps week 7 separates.</p></div>
+      <div class="reader"><h3>Embeddings</h3><p><code>all-MiniLM-L6-v2</code> on <span class="num" data-v="stats.passages" data-fmt="int"></span> passages of about 180 words, averaged per page (the course's passage rule). Two characters are close if their pages talk about the same things, whether or not they name each other.</p></div>
+    </div>
+    <p>NER struggles with superheroes. When it finds a span that is one of our characters, it calls it a person only <span class="num" data-v="stats.char_as_person" data-fmt="pct"></span> of the time, and an <b>organisation</b> <span class="num" data-v="stats.char_as_org" data-fmt="pct"></span> of the time: <span id="orgEx"></span>. In the other direction, only <span class="num" data-v="stats.person_resolved_share" data-fmt="pct"></span> of its PERSON spans resolve to one of the 303. The most common unresolved "people" are first names (<span id="unres"></span>). These are real references to characters that only coreference resolution could attach, plus the comics' writers and artists.</p>
+    <div class="note"><b class="t">What we checked:</b> names inside titles aren't relationships. "Web of Spider-Man #125" mentions a comic, not the character. A name followed by an issue number, a subtitle colon or "Annual" is not counted. That removed <span class="num" data-v="stats.title_mentions_dropped" data-fmt="int"></span> matches and left <span class="num" data-v="stats.dict_mentions" data-fmt="int"></span>. Without the mantle exclusions, the top "missing links" were all mantle confusions: Mockingbird's husband "Hawkeye" is Clint Barton, whose page isn't in the category, so he isn't the "Hawkeye (comics)" page that is.</div>
+  </section>
+
+  <!-- ================================================= 2 -->
+  <section class="sheet" id="rebuild">
+    <span class="tag">Sheet 2 · the rebuild</span>
+    <h2>Names rebuild the network. Meaning doesn't.</h2>
+    <p>Every signal gives a score to each of the <span data-v="stats.pairs" data-fmt="int"></span> possible pairs. <b>AUC</b> measures how well that ranks the real links above everything else (0.5 is a coin flip). <b>Precision@1,434</b> takes the top-scored pairs, as many as there are real linked pairs, and asks what share of them are real.</p>
+    <figure id="figRecovery" aria-label="AUC and precision of each text signal at recovering the hyperlink network"></figure>
+    <p>Names on the page are almost the network: the dictionary's AUC is <span class="num" data-v="recovery.dictionary mentions.auc" data-fmt="f2"></span>, and drawn as a network it recovers <span class="num" data-v="nets.dictionary mentions.recall" data-fmt="pct"></span> of the real links at <span class="num" data-v="nets.dictionary mentions.precision" data-fmt="pct"></span> precision. NER recovers fewer (<span data-v="nets.NER mentions.recall" data-fmt="pct"></span>) but more cleanly (<span data-v="nets.NER mentions.precision" data-fmt="pct"></span>), because it misses heroes it calls organisations. Embeddings rank pairs reasonably (AUC <span data-v="recovery.embedding similarity.auc" data-fmt="f2"></span>), but their top pairs are mostly <em>not</em> linked: only <span data-v="recovery.embedding similarity.precision_at_m" data-fmt="pct"></span>. Similar pages are often about similar characters who never meet, like Spider-Man's alternate versions or a set of sorcerers. Co-mentions on <em>third</em> pages are the weakest signal (AUC <span data-v="recovery.co-mentions elsewhere.auc" data-fmt="f2"></span>). Being named together in a Spider-Man sentence rarely means your own pages link.</p>
+    <div class="controls" role="group" aria-label="overlay">
+      <span>Draw:</span>
+      <button data-ov="both" aria-pressed="true">both</button>
+      <button data-ov="real" aria-pressed="false">real links</button>
+      <button data-ov="shadow" aria-pressed="false">shadow (names)</button>
+    </div>
+    <div class="net"><figure id="figNet" style="margin:0" aria-label="The hyperlink network and the network rebuilt from names, overlaid"></figure></div>
+    <figcaption>White: pairs linked in Wikipedia and named in the text. Red: linked but never named (<span data-v="stats.link_only"></span>). Amber: named but never linked. Node size is degree. Drag to rearrange, hover for names.</figcaption>
+    <div class="note"><b class="t">What we checked:</b> nearest neighbours in the embedding space match the course's own examples. Storm's are <span id="nnStorm"></span>, and Doctor Strange's are <span id="nnStrange"></span>. Our embeddings behave like the course's, and the low precision is about the question, not a broken model.</div>
+  </section>
+
+  <!-- ================================================= 3 -->
+  <section class="sheet" id="shadow">
+    <span class="tag">Sheet 3 · in the shadow</span>
+    <h2>Named, but never linked</h2>
+    <p>The amber pairs are the shadow network proper: characters whose pages name each other while neither links. Here are the pairs with the most mentions. Reading them gives three kinds. Some are <b>relationships Wikipedia hasn't linked</b>: Phil Urich's and Hornet's pages name Spider-Man again and again and never link him. Some were <b>linked later</b>: Hellion's page links Wolverine today. And some are <b>echoes and titles</b> our filter misses: Spider-Woman's page names Spider-Man in film credits and editorial history, and "Captain Britain and MI13 #1–15" counts as a mention of Brian Braddock. A third reader would need to tell the story apart from the bibliography.</p>
+    <table class="t" id="shadowTable"></table>
+  </section>
+
+  <!-- ================================================= 4 -->
+  <section class="sheet" id="future">
+    <span class="tag">Sheet 4 · the future</span>
+    <h2>Did the shadow see it coming?</h2>
+    <p>Between the frozen snapshot (26 August 2026) and today, editors added <span class="num" data-v="stats.new_links"></span> new links between our characters that weren't there before. Our readers only ever saw the August text. For each new link, we ask where its pair ranked among all the pairs that were <em>not</em> linked in August. Random guessing would put it at the 50th percentile.</p>
+    <figure id="figFuture" aria-label="Percentile rank of the links added after the snapshot, under each text signal"></figure>
+    <figcaption>Each dot is one of the links added after August, placed at its percentile among the 44,000-odd pairs not linked in August. The amber bar marks the median. Hover a dot for the pair.</figcaption>
+    <p>Names saw it coming. Under the dictionary the new links sit at a median percentile of <span class="num" data-v="future.dictionary mentions.median_percentile" data-fmt="pct"></span>, and <span data-v="future.dictionary mentions.share_top10pct" data-fmt="pct"></span> of them were already in the top 10% in August. The text already named the character and the link simply wasn't there yet: Hellion's page mentioned Wolverine <span id="hellionN"></span> times before anyone linked him. Embeddings help a little (median <span data-v="future.embedding similarity.median_percentile" data-fmt="pct"></span>), and co-mentions on other pages are no better than a coin (<span data-v="future.co-mentions elsewhere.median_percentile" data-fmt="pct"></span>).</p>
+    <div class="note"><b class="t">What we checked:</b> <span data-v="stats.new_links"></span> links is a small test, so treat the percentages as a direction, not a precise rate. Some new links were never named in August (Rockslide → Spider-Man ranks in the bottom fifth). These are cases where the new link came with new text, and no reader of the old text could have seen them.</div>
+  </section>
+
+  <!-- ================================================= verdict -->
+  <section class="sheet" id="verdict">
+    <span class="tag">Title block · verdict</span>
+    <h2>The network is written in names</h2>
+    <div class="verdict">
+      <div><div class="big" data-v="nets.dictionary mentions.recall" data-fmt="pct">…</div><p>of Marvel's links can be redrawn from who names whom, with no hyperlinks at all.</p></div>
+      <div><div class="big" data-v="recovery.embedding similarity.precision_at_m" data-fmt="pct">…</div><p>of the most similar page pairs are linked. Similar isn't the same as connected.</p></div>
+      <div><div class="big" data-v="future.dictionary mentions.median_percentile" data-fmt="pct">…</div><p>median rank of the links added after the snapshot, under names alone. The text was ahead of the links.</p></div>
+    </div>
+    <h3 style="font:700 22px var(--sans);margin-top:20px">What surprised us</h3>
+    <p>We expected the clever reader to win. Contextual embeddings know that the Abomination and the Hulk are both gamma monsters. But the network isn't about what characters are like. It's about who appears in whose story, and the plainest reader, a list of names, captures that best. The course's arc ends where it began: week 1's network was always text, and a page's links are mostly its names, waiting to be linked.</p>
+    <div class="notes">
+      <h3>Limitation</h3>
+      <p>Our name table comes from Wikipedia (titles, redirects, infoboxes), so the dictionary reader isn't independent of the thing it rebuilds. It's a test of whether the <em>text</em> carries the links, not of whether an outsider could find the names. No coreference: "Peter" and "she" are never resolved.</p>
+      <h3>Data</h3>
+      <p>The course's August 2026 pages and network. Redirects, infoboxes and today's links come from the Wikipedia API (December 2026). Models: spaCy <code>en_core_web_sm</code> and <code>sentence-transformers/all-MiniLM-L6-v2</code>.</p>
+      <h3>Reproduce</h3>
+      <p><code>python docs/GoNuts/week7/extract.py</code> runs NER and the embeddings and caches them (about 5 minutes). Then <code>python docs/GoNuts/week7/build.py</code> takes about 30 s and writes <code>week7/shadow.json</code>. Week 1's build writes the list of new links.</p>
+      <h3>AI use</h3>
+      <p>Drafted with an AI assistant. Every table row comes from the JSON. Smaller AI models reviewed the scope, the numbers and the page.</p>
+    </div>
+  </section>
+</main>
+<nav class="gn-pager" aria-label="Weeks">
+  <a href="week6.html">‹ Week 6 · Written Differently</a>
+  <a class="gn-next" href="../index.html">All Go Nuts posts ›</a>
+</nav>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/gonuts.js"></script>
+<script src="../assets/week7.js"></script>
+</body>
+</html>

@@ -213,6 +213,7 @@ def main():
     written = {"lead", "body", "infobox", "see also"}
     new_prose = [e for e in new_today if page_loc[e[0]][e[1]] & written]
     new_nav = [e for e in new_today if page_loc[e[0]][e[1]] == {"navbox"}]
+    (HERE / "new_links.json").write_text(json.dumps(new_prose))   # used by week 7's prediction test
     # drift on the 42 pages where we also have the snapshot revision's wikitext
     drift = {"pages": 0, "snap_links": 0, "cur_links": 0, "added": 0, "removed": 0}
     for title, rec in snap_sample.items():
