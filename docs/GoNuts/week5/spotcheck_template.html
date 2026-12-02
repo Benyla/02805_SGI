@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frenemies · Spot-check</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<style>
+  /* A small, self-contained labelling tool in week 5's comic style. Works offline:
+     no fonts or scripts are loaded from the network. */
+  :root{ --paper:#fbf3dc; --ink:#141414; --soft:#5b544a; --foe:#d7261e; --foe-soft:#f7c9c4; --friend:#1d63c9; --friend-soft:#c9dcf7; --pow:#ffd23f; --panel:#fffdf6; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--paper); color:var(--ink); font:18px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+    background-image: radial-gradient(rgba(215,38,30,.10) 1.2px, transparent 1.4px); background-size:9px 9px; }
+  .wrap{ max-width:820px; margin:0 auto; padding:24px 16px 40px; }
+  h1{ font:900 clamp(30px, 6vw, 44px)/1.05 Impact, "Arial Black", system-ui, sans-serif; letter-spacing:.02em; margin:0 0 6px; color:var(--foe); -webkit-text-stroke:1px var(--ink); }
+  .intro{ color:var(--soft); font-size:16px; }
+  .panel{ background:var(--panel); border:3px solid var(--ink); box-shadow:6px 6px 0 var(--ink); padding:20px; margin-top:18px; }
+  .bar{ height:12px; border:2px solid var(--ink); background:#fff; margin:6px 0 2px; }
+  .bar i{ display:block; height:100%; background:var(--pow); width:0; transition:width .2s; }
+  .count{ font:700 14px system-ui; color:var(--soft); }
+  .bubble{ background:#fff; border:3px solid var(--ink); border-radius:18px; padding:16px 18px; font-size:19px; line-height:1.55; margin:14px 0 12px; }
+  mark{ background:var(--pow); padding:0 2px; }
+  .who{ font-weight:700; margin-bottom:12px; }
+  .choices{ display:flex; gap:10px; flex-wrap:wrap; }
+  button{ font:800 18px system-ui; border:3px solid var(--ink); background:#fff; padding:8px 16px; cursor:pointer; box-shadow:3px 3px 0 var(--ink); color:var(--ink); }
+  button:hover{ background:var(--pow); }
+  button:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink); }
+  button.f{ background:var(--friend-soft); } button.x{ background:var(--foe-soft); }
+  button.sel{ outline:4px solid var(--ink); outline-offset:2px; }
+  button:disabled{ opacity:.4; cursor:default; }
+  .nav{ display:flex; justify-content:space-between; margin-top:14px; gap:10px; flex-wrap:wrap; }
+  .hint{ font-size:14px; color:var(--soft); }
+  .guide{ font-size:15px; color:var(--soft); margin-top:10px; }
+  .guide b{ color:var(--ink); }
+  table{ width:100%; border-collapse:collapse; font-size:15px; margin-top:10px; }
+  td, th{ border-bottom:1px solid #ddd; padding:6px 4px; text-align:left; vertical-align:top; }
+  .big{ font:900 44px Impact, "Arial Black", sans-serif; }
+  .v{ font-weight:800; padding:0 6px; border:2px solid var(--ink); font-size:13px; }
+  .v1{ background:var(--friend); color:#fff; } .v-1{ background:var(--foe); color:#fff; } .v0{ background:#eee; }
+  :focus-visible{ outline:3px solid var(--friend); outline-offset:2px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Frenemies · spot-check</h1>
+  <p class="intro">You're checking labels the AI made for week 5. Each sentence comes from a Marvel Wikipedia page and names two characters. Decide what the <b>sentence</b> says the first character is to the second. The AI's answer stays hidden until you're done, so you label blind. Your answers are saved in this browser as you go.</p>
+  <p class="guide"><b>Friend</b>: allies, teammates, partners, family, romance, helping or rescuing. <b>Foe</b>: fighting, enemies, rivals, attacking, kidnapping. <b>Neither</b>: no relation between the two (a video game, a film credit, publication history, a different character's fight), or genuinely mixed ("an adversary who became an ally").</p>
+
+  <section class="panel" id="labeller">
+    <div class="count" id="count"></div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="bubble" id="sentence"></div>
+    <div class="who" id="who"></div>
+    <div class="choices">
+      <button class="f" data-v="1">Friend <span class="hint">(F)</span></button>
+      <button class="x" data-v="-1">Foe <span class="hint">(E)</span></button>
+      <button data-v="0">Neither <span class="hint">(N)</span></button>
+    </div>
+    <div class="nav">
+      <button id="back">‹ Back</button>
+      <button id="restart" title="clear all answers">Start over</button>
+    </div>
+  </section>
+
+  <section class="panel" id="done" hidden>
+    <h2 style="margin:0 0 6px">Done: here's how you and the AI compare</h2>
+    <p><span class="big" id="agree"></span> agreement on <span id="n"></span> sentences · Cohen's κ = <b id="kappa"></b></p>
+    <p class="hint">κ corrects for agreeing by chance: about 0.4–0.6 is moderate, and above 0.6 is substantial.</p>
+    <p><button id="download">Download handlabels_human.tsv</button></p>
+    <p class="hint">Save the file as <code>docs/GoNuts/week5/handlabels_human.tsv</code> and run <code>python docs/GoNuts/week5/build.py</code>. The week 5 post will then show your agreement with the AI and score the word lists against your labels.</p>
+    <h3>Where you disagreed</h3>
+    <table id="diff"></table>
+    <div class="nav"><button id="review">‹ Review my answers</button></div>
+  </section>
+</main>
+<script>
+  const DATA = /*__DATA__*/[];
+  const KEY = "gonuts-w5-spotcheck-v1";
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const base = (n) => n.replace(/\s*\(.*\)$/, "");
+  const lab = (v) => `<span class="v v${v}">${v > 0 ? "FRIEND" : v < 0 ? "FOE" : "NEITHER"}</span>`;
+  let answers = {};
+  try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) { /* private mode: keep in memory */ } };
+  const firstOpen = () => { const j = DATA.findIndex((_, k) => answers[k] === undefined); return j < 0 ? DATA.length : j; };
+  let i = firstOpen();
+
+  function mark(s, names) {
+    let h = esc(s);
+    names.map(base).filter((n) => n.length > 2).sort((a, b) => b.length - a.length).forEach((n) => {
+      h = h.split(esc(n)).join(`\u0000${esc(n)}\u0001`);
+    });
+    return h.replace(/\u0000/g, "<mark>").replace(/\u0001/g, "</mark>");
+  }
+  function show() {
+    const answered = Object.keys(answers).length;
+    if (answered >= DATA.length && i >= DATA.length) return finish();
+    i = Math.max(0, Math.min(i, DATA.length - 1));
+    const d = DATA[i];
+    document.getElementById("labeller").hidden = false;
+    document.getElementById("done").hidden = true;
+    document.getElementById("count").textContent = `Sentence ${i + 1} of ${DATA.length} · ${answered} answered`;
+    document.getElementById("prog").style.width = `${(answered / DATA.length) * 100}%`;
+    document.getElementById("sentence").innerHTML = mark(d.s, [d.an, d.bn]);
+    const same = base(d.an) === base(d.bn);
+    document.getElementById("who").innerHTML = `What is <b>${esc(d.an)}</b> to <b>${esc(d.bn)}</b> in this sentence?` + (same ? ` <span class="hint">(two versions of one name)</span>` : "");
+    document.querySelectorAll(".choices button").forEach((b) => b.classList.toggle("sel", answers[i] !== undefined && +b.dataset.v === answers[i]));
+    document.getElementById("back").disabled = i === 0;
+  }
+  function answer(v) {
+    answers[i] = v;
+    save();
+    i += 1;
+    if (Object.keys(answers).length >= DATA.length && i >= DATA.length) finish();
+    else {
+      if (i >= DATA.length) i = firstOpen();
+      show();
+    }
+  }
+  function kappa(pairs) {
+    const cats = [-1, 0, 1], n = pairs.length;
+    const po = pairs.filter(([h, a]) => h === a).length / n;
+    const pe = cats.reduce((s, c) => s + (pairs.filter(([h]) => h === c).length / n) * (pairs.filter(([, a]) => a === c).length / n), 0);
+    return pe === 1 ? 1 : (po - pe) / (1 - pe);
+  }
+  function finish() {
+    i = DATA.length;
+    document.getElementById("labeller").hidden = true;
+    document.getElementById("done").hidden = false;
+    const pairs = DATA.map((d, j) => [answers[j], d.ai]);
+    const agree = pairs.filter(([h, a]) => h === a).length;
+    document.getElementById("agree").textContent = `${Math.round((agree / DATA.length) * 100)}%`;
+    document.getElementById("n").textContent = DATA.length;
+    document.getElementById("kappa").textContent = kappa(pairs).toFixed(2);
+    const rows = DATA.map((d, j) => ({ d, h: answers[j] })).filter((r) => r.h !== r.d.ai);
+    document.getElementById("diff").innerHTML = rows.length
+      ? `<tr><th>you</th><th>AI</th><th>sentence</th></tr>` + rows.map((r) => `<tr><td>${lab(r.h)}</td><td>${lab(r.d.ai)}</td><td><b>${esc(base(r.d.an))} → ${esc(base(r.d.bn))}</b>: ${mark(r.d.s, [r.d.an, r.d.bn])}</td></tr>`).join("")
+      : `<tr><td>None. You agreed on every sentence.</td></tr>`;
+  }
+  document.querySelectorAll(".choices button").forEach((b) => b.addEventListener("click", () => answer(+b.dataset.v)));
+  document.getElementById("back").addEventListener("click", () => { i -= 1; show(); });
+  document.getElementById("review").addEventListener("click", () => { i = 0; show(); });
+  document.getElementById("restart").addEventListener("click", () => {
+    if (!confirm("Clear all your answers and start over?")) return;
+    answers = {}; save(); i = 0; show();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (document.getElementById("labeller").hidden || e.metaKey || e.ctrlKey) return;
+    const k = e.key.toLowerCase();
+    if (k === "f") answer(1); else if (k === "e") answer(-1); else if (k === "n") answer(0);
+    else if (k === "arrowleft" && i > 0) { i -= 1; show(); }
+  });
+  document.getElementById("download").addEventListener("click", () => {
+    const lines = ["source\ttarget\tgold\tsentence"].concat(DATA.map((d, j) => [d.a, d.b, answers[j], d.s].join("\t")));
+    const blob = new Blob([lines.join("\n") + "\n"], { type: "text/tab-separated-values" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "handlabels_human.tsv";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  if (i >= DATA.length) finish(); else show();
+</script>
+</body>
+</html>

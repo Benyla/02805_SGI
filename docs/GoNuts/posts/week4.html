@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 4 · Time, Place or Thought?</title>
+<meta name="description" content="Do the communities in the philosophers' Wikipedia network follow centuries, languages or schools of thought? Three partitions, three juries, and the philosophers who travel in time.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gonuts.css">
+<style>
+  /* Week 4 is an illuminated manuscript: vellum, iron-gall ink, rubricated
+     headings in vermilion, lapis and gold for the figures, and marginal glosses
+     for "what we checked". */
+  :root{
+    --vellum:#f4ead3; --vellum-2:#eadcbc; --ink:#2b1d10; --ink-soft:#5a4630; --ink-faint:#8a7458;
+    --rubric:#a3241b; --lapis:#1f4f8f; --gold:#b48a2c; --verdigris:#3f7f6a; --rule:#c9b48a;
+    --head:"Cinzel", "Trajan Pro", Georgia, serif; --body:"EB Garamond", Garamond, Georgia, serif;
+    --gn-bar-bg: rgba(43,29,16,.94); --gn-bar-accent:#e9c46a;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:60px; }
+  body{ margin:0; color:var(--ink); font:20px/1.6 var(--body);
+    background:var(--vellum);
+    background-image: radial-gradient(ellipse at 20% 0%, rgba(255,255,255,.5), transparent 55%),
+                      radial-gradient(ellipse at 100% 100%, rgba(140,100,40,.12), transparent 50%); }
+  a{ color:var(--lapis); } a:hover{ color:var(--rubric); }
+  :focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+  .page{ max-width:1100px; margin:0 auto; padding:0 16px; }
+  h1,h2,h3{ font-family:var(--head); font-weight:700; line-height:1.15; margin:0; color:var(--rubric); letter-spacing:.02em; }
+  p{ margin:.65rem 0; }
+  .muted{ color:var(--ink-faint); }
+  code{ font:15px ui-monospace, monospace; background:var(--vellum-2); padding:1px 4px; border-radius:3px; }
+
+  .folio{ border:2px solid var(--rule); outline:1px solid var(--rule); outline-offset:5px; margin:34px 0; padding:26px 26px 18px; background:rgba(255,252,243,.55); position:relative; }
+  @media (max-width:640px){ .folio{ padding:18px 14px 14px; outline-offset:3px; } }
+  .folio .num{ position:absolute; top:-15px; left:50%; transform:translateX(-50%); background:var(--vellum); padding:0 12px; font:700 15px var(--head); color:var(--gold); letter-spacing:.2em; }
+
+  header.title{ text-align:center; padding:40px 0 12px; }
+  header.title .over{ font:500 14px var(--head); letter-spacing:.35em; color:var(--gold); text-transform:uppercase; }
+  header.title h1{ font-size:clamp(38px, 7.5vw, 78px); margin:10px 0 6px; }
+  header.title .q{ font:italic 24px/1.4 var(--body); color:var(--ink-soft); max-width:760px; margin:0 auto; }
+  .flourish{ text-align:center; color:var(--gold); font-size:26px; letter-spacing:.6em; margin:14px 0; }
+  .incipit::first-letter{ float:left; font:700 84px/0.8 var(--head); color:#fff; background:var(--rubric); padding:12px 12px 8px; margin:6px 12px 0 0;
+    border:3px double var(--gold); }
+  .juries{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; margin:16px 0 6px; }
+  @media (max-width:760px){ .juries{ grid-template-columns:1fr; } }
+  .jury{ border:1px solid var(--rule); padding:12px 14px; background:rgba(255,255,255,.35); }
+  .jury h3{ font-size:19px; }
+  .jury.time h3{ color:var(--gold); } .jury.place h3{ color:var(--lapis); } .jury.thought h3{ color:var(--verdigris); }
+  .jury p{ font-size:17px; margin:.3rem 0 0; }
+
+  .gloss{ border-left:3px solid var(--rubric); padding:6px 0 6px 14px; margin:16px 0 4px; font-size:17px; color:var(--ink-soft); }
+  .gloss b.t{ font:700 15px var(--head); color:var(--rubric); letter-spacing:.06em; margin-right:6px; }
+  figure{ margin:14px 0 6px; }
+  figure svg{ display:block; width:100%; height:auto; overflow:visible; }
+  figcaption{ font-size:16px; color:var(--ink-soft); font-style:italic; margin-top:4px; }
+  .axis text{ font:13px var(--body); fill:var(--ink-soft); }
+  .axis path, .axis line{ stroke:var(--ink-faint); }
+  .controls{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:17px; margin:8px 0; }
+  .controls button{ font:600 15px var(--body); border:1px solid var(--ink-soft); background:rgba(255,255,255,.6); padding:4px 12px; cursor:pointer; color:var(--ink); border-radius:2px; }
+  .controls button[aria-pressed=true]{ background:var(--ink); color:var(--vellum); }
+  .legend{ display:flex; flex-wrap:wrap; gap:6px 14px; font-size:15px; margin:6px 0; }
+  .legend span::before{ content:""; display:inline-block; width:11px; height:11px; border-radius:50%; background:var(--c); margin-right:5px; vertical-align:-1px; }
+  .panel{ border:1px solid var(--rule); background:rgba(255,255,255,.45); padding:12px 14px; min-height:130px; font-size:17px; }
+  .panel h3{ font-size:20px; margin-bottom:4px; }
+  .travellers{ display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; margin-top:12px; }
+  .tcard{ border:1px solid var(--rule); background:rgba(255,255,255,.45); padding:10px 12px; font-size:16px; }
+  .tcard h4{ margin:0 0 2px; font:700 18px var(--body); color:var(--ink); }
+  .tcard .gap{ font:700 14px var(--head); color:var(--rubric); letter-spacing:.04em; }
+  .verdict{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; }
+  @media (max-width:760px){ .verdict{ grid-template-columns:1fr; } }
+  .seal{ text-align:center; border:1px solid var(--rule); padding:14px; background:rgba(255,255,255,.4); }
+  .seal .ring{ width:76px; height:76px; border-radius:50%; margin:0 auto 8px; display:grid; place-items:center; color:#fff; font:700 15px var(--head); letter-spacing:.06em; box-shadow:inset 0 0 0 4px rgba(255,255,255,.35); }
+  .seal h3{ font-size:18px; color:var(--ink); }
+  .seal p{ font-size:16px; }
+  .notes{ columns:2 330px; column-gap:30px; font-size:17px; }
+  .notes h3{ font-size:16px; letter-spacing:.1em; margin-top:4px; break-after:avoid; }
+  .notes p{ break-inside:avoid; margin-top:.2rem; }
+  footer.end{ text-align:center; font-size:14px; color:var(--ink-faint); padding:18px 16px; }
+</style>
+</head>
+<body>
+<nav class="gn-bar" aria-label="Go Nuts">
+  <a class="gn-home" href="../index.html">Go Nuts</a>
+  <div class="gn-toc"><a href="#map">I Map</a><a href="#juries">II Juries</a><a href="#century">III One century</a><a href="#travel">IV Travellers</a><a href="#verdict">Verdict</a></div>
+  <span class="gn-week">Week 4 · Communities</span>
+</nav>
+
+<main class="page">
+  <header class="title">
+    <div class="over">Liber quartus · communities and seeing networks</div>
+    <h1>Time, Place or Thought?</h1>
+    <p class="q">When a network of philosophers splits into communities, what is it splitting on: the century they lived in, the language they wrote in, or the school they belonged to?</p>
+    <div class="flourish">❦ ❦ ❦</div>
+  </header>
+
+  <p class="incipit">Week 4's network holds the <span data-v="stats.nodes" data-fmt="int"></span> philosophers on Wikipedia's lists of philosophers born before the 20th century. Two are linked when one's Wikipedia article links to the other's, and the links are weighted by how often. The giant component has <span data-v="stats.gc_nodes" data-fmt="int"></span> philosophers and <span data-v="stats.gc_edges" data-fmt="int"></span> links. Community detection finds groups in it, but a group is only interesting once you know what it's a group <em>of</em>. Here there are three obvious candidates, and they get in each other's way. Philosophers of one century share a language, and schools are bound to times and places. So we gave each candidate its own jury and asked all three to judge the same partitions.</p>
+  <div class="juries">
+    <div class="jury time"><h3>Time</h3><p>The century list each philosopher is on, for all <span data-v="stats.gc_nodes" data-fmt="int"></span>. Birth years come from Wikidata for <span data-v="stats.with_born" data-fmt="int"></span> of them.</p></div>
+    <div class="jury place"><h3>Place</h3><p>The language they wrote in (Wikidata), for <span data-v="stats.with_lang" data-fmt="int"></span> philosophers in <span data-v="stats.n_langs"></span> languages. Latin only counts when it's the only language listed.</p></div>
+    <div class="jury thought"><h3>Thought</h3><p>Their philosophical movement (Wikidata), for <span data-v="stats.with_mov" data-fmt="int"></span> philosophers in <span data-v="stats.n_movs"></span> movements. This is the sparsest jury.</p></div>
+  </div>
+
+  <!-- ===================================================== I -->
+  <section class="folio" id="map">
+    <span class="num">I</span>
+    <h2>The map of traditions</h2>
+    <p>Here are the Louvain communities (best of <span data-v="params.seeds"></span> seeds, modularity <span data-v="methods.louvain.q" data-fmt="f2"></span>), one row each, with every philosopher placed at their birth year and coloured by language. The time axis is stretched where philosophers are dense, so the 19th century gets more room than the 5th. Each row is named after its best-connected member. The label in italics is our reading of it, a human interpretation the algorithm never makes.</p>
+    <div class="controls" role="group" aria-label="colour by">
+      <span>Colour by:</span>
+      <button data-col="lang" aria-pressed="true">language</button>
+      <button data-col="mov" aria-pressed="false">movement</button>
+      <button data-col="trav" aria-pressed="false">time travellers</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <figure id="figMap" aria-label="Philosophers by birth year in their network community, coloured by language"></figure>
+    <figcaption>Each dot is one philosopher; hover for a name, or click a row to read it below. Rows with fewer than <span data-v="params.min_comm"></span> members are left out.</figcaption>
+    <div class="panel" id="commPanel" aria-live="polite"><span class="muted">Click a row to see who is in it.</span></div>
+    <p>Two kinds of row stand out. The Western rows are <em>slices of time</em>. Plato's is the ancient world, Aristotle's the medieval Latin and Arabic one, Leibniz's the early-modern English and French one, Kant's the 19th-century Germans, Russell's the turn of the 20th century, with analytic philosophy and pragmatism. The non-Western rows are <em>threads through time</em>. Confucius's row runs from the Spring and Autumn period (Laozi, Confucius) to Mao Zedong, and the Indian row from the Upanishads to Tagore. Either way the row is held together by a shared language and a shared set of texts, which is to say a tradition.</p>
+  </section>
+
+  <!-- ===================================================== II -->
+  <section class="folio" id="juries">
+    <span class="num">II</span>
+    <h2>The three juries' verdicts</h2>
+    <p>For each partition we ask each jury how well its labels match, using <b>adjusted mutual information</b> (AMI). An AMI of 0 is what random labels would score, and 1 is a perfect match. AMI corrects for chance, which matters because there are seven centuries but <span data-v="stats.n_langs"></span> languages. Juries with different coverage aren't comparable directly, so the figure scores all three on the same <span data-v="stats.common"></span> philosophers that have all three labels.</p>
+    <div class="controls" role="group" aria-label="subset">
+      <span>Score on:</span>
+      <button data-sub="common" aria-pressed="true">the same <span data-v="stats.common"></span> philosophers</button>
+      <button data-sub="all" aria-pressed="false">everyone each jury can label</button>
+    </div>
+    <figure id="figJury" aria-label="Adjusted mutual information between three partitions and the time, place and thought labels"></figure>
+    <figcaption>Bars: AMI of the best-modularity Louvain run (of <span data-v="params.seeds"></span> seeds) and of a default-seed Infomap run. Whiskers: lowest and highest over the Louvain seeds or <span data-v="params.infomap_seeds"></span> Infomap seeds. Louvain on rewired networks scores about zero with every jury.</figcaption>
+    <p>Thought loses everywhere: Louvain AMI <span data-v="scores.louvain.thought.ami_common" data-fmt="f2"></span>, against <span data-v="scores.louvain.place.ami_common" data-fmt="f2"></span> for place and <span data-v="scores.louvain.time.ami_common" data-fmt="f2"></span> for time. None of this is an accident of the method. Louvain run on degree-preserving rewired copies of the network scores at most <span data-v="null_rewired.place.max" data-fmt="f2"></span> with any jury. Place edges out time in every method. Under Infomap the seed ranges don't overlap. Under Louvain they do, so there we call it a tie. That's not an accident, because the two juries largely agree with each other (AMI <span data-v="jury_vs_jury.place|time" data-fmt="f2"></span> between language and century). In Western philosophy, language moved with time: Greek, then Latin and Arabic, then the vernaculars. Time and place overlap heavily here, and together they describe a tradition.</p>
+    <div class="gloss"><b class="t">What we checked</b> Louvain moves from seed to seed. Over <span data-v="params.seeds"></span> seeds the average agreement between runs is NMI <span data-v="methods.louvain.stability" data-fmt="f2"></span>, so the whiskers are real uncertainty, not decoration. Infomap finds many more, smaller groups (<span data-v="methods.infomap.n_comm"></span> against <span data-v="methods.louvain.n_comm"></span>), and its jury ranking comes out the same. Weighting the links by how often articles cite each other raises modularity (<span data-v="methods.louvain_w.q" data-fmt="f2"></span>) but not the story. Movement labels exist mostly for modern Western philosophers. Scoring on the common subset keeps that from flattering the other two juries, but it can't fix thought's thin coverage. Granularity matters too: there are <span data-v="stats.n_movs"></span> movements against 7 centuries. So we also cut every jury to its 7 most common labels. Place still leads (<span data-v="fair.place.ami" data-fmt="f2"></span>), then time (<span data-v="fair.time.ami" data-fmt="f2"></span>, or <span data-v="fair.time_bins.ami" data-fmt="f2"></span> with 7 equal birth-year bins), then thought (<span data-v="fair.thought.ami" data-fmt="f2"></span>, on only <span data-v="fair.thought.n"></span> philosophers). The ranking survives, but thought's gap shrinks. Part of its first-round loss was just having too many small classes.</div>
+  </section>
+
+  <!-- ===================================================== III -->
+  <section class="folio" id="century">
+    <span class="num">III</span>
+    <h2>Hold time still</h2>
+    <p>If time and place are tangled together, separate them. Take only the <span data-v="stats.n19" data-fmt="int"></span> philosophers of the 19th century, so time is fixed, and ask again what splits them into communities.</p>
+    <figure id="fig19" aria-label="Inside the 19th century: AMI of the Louvain partition with language, movement and subfield"></figure>
+    <p>Language wins clearly: AMI <span data-v="inside19.place.ami" data-fmt="f2"></span> on <span data-v="inside19.place.n"></span> philosophers, against <span data-v="inside19.thought.ami" data-fmt="f2"></span> for movement and <span data-v="inside19.subfield.ami" data-fmt="f2"></span> for subfield (logicians, ethicists…). Within one century, the network sorts Germans from Britons from French before it sorts idealists from empiricists. The comparison isn't like-for-like, though: the three labels cover different numbers of philosophers and classes, and the communities come from the whole network, only scored here on the 19th century.</p>
+  </section>
+
+  <!-- ===================================================== IV -->
+  <section class="folio" id="travel">
+    <span class="num">IV</span>
+    <h2>The time travellers</h2>
+    <p>Some philosophers sit in a community that mostly lives in another age. We call someone a time traveller if they were born at least <span data-v="params.iqr_margin"></span> years outside the middle half of their community's birth years, have at least three links, and have at least two of them inside the community. The best-connected member of each row is excluded, since the row is named after them. There are <span data-v="stats.travellers"></span> such travellers. The interesting part is who pulls them there: the neighbours they have inside their adopted community, ranked by link weight.</p>
+    <div class="controls" role="group" aria-label="travellers filter" id="travFilter"></div>
+    <div class="travellers" id="travList"></div>
+    <div class="gloss"><b class="t">What we checked</b> We read who pulls each group, and the groups aren't noise.
+      <br>• <b>Plato's row</b> holds the Platonic revival: Gemistos Plethon and Bessarion, who carried Plato from Byzantium to Italy, and Marsilio Ficino and Franciscus Patricius, pulled by Plato, Proclus and each other. Montaigne sits there too, pulled by Seneca, Plutarch and Diogenes Laertius, the ancients his <i>Essays</i> quote.
+      <br>• <b>Aristotle's row</b> (the medieval one) pulls in the Church Fathers before it (Augustine, Boethius, Pseudo-Dionysius) and the neo-Thomists after it. Jacques Maritain and Étienne Gilson are pulled by Thomas Aquinas, and the Islamic modernists al-Afghani and Abduh by each other and by Al-Farabi, Al-Ghazali and Avicenna.
+      <br>• <b>Thomas More</b> lands in Kant's 19th-century row, pulled by Kautsky, Lenin and Engels. That's <i>Utopia</i> read by the socialists.
+      <br>The row's hub isn't a traveller by our rule, but it's worth saying: the medieval row is organised around Aristotle, who was born <span id="aristotleGap"></span> years before its median member. <span id="aristotle"></span> Louvain forces every philosopher into one community. Whether Aristotle belongs to two traditions at once is a question for an overlapping method, which we haven't run.</div>
+  </section>
+
+  <!-- ===================================================== verdict -->
+  <section class="folio" id="verdict">
+    <span class="num">✠</span>
+    <h2>The verdict</h2>
+    <div class="verdict" style="margin-top:12px">
+      <div class="seal"><div class="ring" style="background:var(--lapis)">PLACE</div><h3>First, narrowly</h3><p>Language is ahead in every method, clearly under Infomap and within seed noise under Louvain. Inside one century it wins outright.</p></div>
+      <div class="seal"><div class="ring" style="background:var(--gold)">TIME</div><h3>Ties for first</h3><p>Centuries are almost as good, because in the West the language changed with the century.</p></div>
+      <div class="seal"><div class="ring" style="background:var(--verdigris)">THOUGHT</div><h3>Last</h3><p>Last in every method and subset. Part of the gap is granularity, but even cut to seven classes it trails.</p></div>
+    </div>
+    <h3 style="margin-top:22px">What surprised us</h3>
+    <p>We expected the network to draw a map of ideas: empiricists here, rationalists there. Instead it draws a map of <em>traditions</em>, meaning a language plus the texts read in it. Some of those traditions are slices of time and some are threads that run for two thousand years. The philosophers who don't fit are the ones who moved between traditions, like the Florentine Platonists among the Greeks, or Thomas More among the socialists.</p>
+    <div class="notes">
+      <h3>Limitation</h3>
+      <p>Wikidata's labels are incomplete and uneven. Movement covers <span data-v="stats.with_mov_share" data-fmt="pct"></span> of the philosophers and mostly modern Western ones, so "thought loses" partly measures how Wikidata catalogues schools. A philosopher's language is our simplification of a list, with Latin dropped when anything else is listed. Hard partitions also hide overlap. A link-community or k-clique analysis would let Aristotle belong to both Plato's row and the medieval one.</p>
+      <h3>Data</h3>
+      <p>The course's week-4 philosophers network (frozen September 2026), weights summed over both directions. Birth year (P569), languages (P1412) and movement (P135) come from Wikidata.</p>
+      <h3>Reproduce</h3>
+      <p><code>python docs/GoNuts/week4/fetch_wikidata.py</code> fetches the labels, which is slow under Wikidata's rate limits. Then <code>python docs/GoNuts/week4/build.py</code> takes about 10 s and writes <code>week4/philosophers.json</code>, which every number and figure here reads.</p>
+      <h3>AI use</h3>
+      <p>Code and text were drafted with an AI assistant. Every claim about a specific philosopher was checked against the JSON and the links. Smaller AI models reviewed the scope and audited the numbers.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="gn-pager" aria-label="Weeks">
+  <a href="week3.html">‹ Week 3 · Team Hoppers</a>
+  <a class="gn-next" href="week5.html">Week 5 · Frenemies ›</a>
+</nav>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/gonuts.js"></script>
+<script src="../assets/week4.js"></script>
+</body>
+</html>

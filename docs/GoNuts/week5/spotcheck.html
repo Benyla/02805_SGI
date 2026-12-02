@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frenemies · Spot-check</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<style>
+  /* A small, self-contained labelling tool in week 5's comic style. Works offline:
+     no fonts or scripts are loaded from the network. */
+  :root{ --paper:#fbf3dc; --ink:#141414; --soft:#5b544a; --foe:#d7261e; --foe-soft:#f7c9c4; --friend:#1d63c9; --friend-soft:#c9dcf7; --pow:#ffd23f; --panel:#fffdf6; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--paper); color:var(--ink); font:18px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+    background-image: radial-gradient(rgba(215,38,30,.10) 1.2px, transparent 1.4px); background-size:9px 9px; }
+  .wrap{ max-width:820px; margin:0 auto; padding:24px 16px 40px; }
+  h1{ font:900 clamp(30px, 6vw, 44px)/1.05 Impact, "Arial Black", system-ui, sans-serif; letter-spacing:.02em; margin:0 0 6px; color:var(--foe); -webkit-text-stroke:1px var(--ink); }
+  .intro{ color:var(--soft); font-size:16px; }
+  .panel{ background:var(--panel); border:3px solid var(--ink); box-shadow:6px 6px 0 var(--ink); padding:20px; margin-top:18px; }
+  .bar{ height:12px; border:2px solid var(--ink); background:#fff; margin:6px 0 2px; }
+  .bar i{ display:block; height:100%; background:var(--pow); width:0; transition:width .2s; }
+  .count{ font:700 14px system-ui; color:var(--soft); }
+  .bubble{ background:#fff; border:3px solid var(--ink); border-radius:18px; padding:16px 18px; font-size:19px; line-height:1.55; margin:14px 0 12px; }
+  mark{ background:var(--pow); padding:0 2px; }
+  .who{ font-weight:700; margin-bottom:12px; }
+  .choices{ display:flex; gap:10px; flex-wrap:wrap; }
+  button{ font:800 18px system-ui; border:3px solid var(--ink); background:#fff; padding:8px 16px; cursor:pointer; box-shadow:3px 3px 0 var(--ink); color:var(--ink); }
+  button:hover{ background:var(--pow); }
+  button:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink); }
+  button.f{ background:var(--friend-soft); } button.x{ background:var(--foe-soft); }
+  button.sel{ outline:4px solid var(--ink); outline-offset:2px; }
+  button:disabled{ opacity:.4; cursor:default; }
+  .nav{ display:flex; justify-content:space-between; margin-top:14px; gap:10px; flex-wrap:wrap; }
+  .hint{ font-size:14px; color:var(--soft); }
+  .guide{ font-size:15px; color:var(--soft); margin-top:10px; }
+  .guide b{ color:var(--ink); }
+  table{ width:100%; border-collapse:collapse; font-size:15px; margin-top:10px; }
+  td, th{ border-bottom:1px solid #ddd; padding:6px 4px; text-align:left; vertical-align:top; }
+  .big{ font:900 44px Impact, "Arial Black", sans-serif; }
+  .v{ font-weight:800; padding:0 6px; border:2px solid var(--ink); font-size:13px; }
+  .v1{ background:var(--friend); color:#fff; } .v-1{ background:var(--foe); color:#fff; } .v0{ background:#eee; }
+  :focus-visible{ outline:3px solid var(--friend); outline-offset:2px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Frenemies · spot-check</h1>
+  <p class="intro">You're checking labels the AI made for week 5. Each sentence comes from a Marvel Wikipedia page and names two characters. Decide what the <b>sentence</b> says the first character is to the second. The AI's answer stays hidden until you're done, so you label blind. Your answers are saved in this browser as you go.</p>
+  <p class="guide"><b>Friend</b>: allies, teammates, partners, family, romance, helping or rescuing. <b>Foe</b>: fighting, enemies, rivals, attacking, kidnapping. <b>Neither</b>: no relation between the two (a video game, a film credit, publication history, a different character's fight), or genuinely mixed ("an adversary who became an ally").</p>
+
+  <section class="panel" id="labeller">
+    <div class="count" id="count"></div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="bubble" id="sentence"></div>
+    <div class="who" id="who"></div>
+    <div class="choices">
+      <button class="f" data-v="1">Friend <span class="hint">(F)</span></button>
+      <button class="x" data-v="-1">Foe <span class="hint">(E)</span></button>
+      <button data-v="0">Neither <span class="hint">(N)</span></button>
+    </div>
+    <div class="nav">
+      <button id="back">‹ Back</button>
+      <button id="restart" title="clear all answers">Start over</button>
+    </div>
+  </section>
+
+  <section class="panel" id="done" hidden>
+    <h2 style="margin:0 0 6px">Done: here's how you and the AI compare</h2>
+    <p><span class="big" id="agree"></span> agreement on <span id="n"></span> sentences · Cohen's κ = <b id="kappa"></b></p>
+    <p class="hint">κ corrects for agreeing by chance: about 0.4–0.6 is moderate, and above 0.6 is substantial.</p>
+    <p><button id="download">Download handlabels_human.tsv</button></p>
+    <p class="hint">Save the file as <code>docs/GoNuts/week5/handlabels_human.tsv</code> and run <code>python docs/GoNuts/week5/build.py</code>. The week 5 post will then show your agreement with the AI and score the word lists against your labels.</p>
+    <h3>Where you disagreed</h3>
+    <table id="diff"></table>
+    <div class="nav"><button id="review">‹ Review my answers</button></div>
+  </section>
+</main>
+<script>
+  const DATA = [{"a": "Noh-Varr", "b": "Captain_Marvel_(Marvel_Comics)", "an": "Noh-Varr", "bn": "Captain Marvel (Marvel Comics)", "ai": 0, "s": "They visit him at the Cube in the form of a mental projection, and speak to him in turn, explaining the legacy of Captain Marvel and telling Noh-Varr that he can choose to live as a hero or spend the rest of his life in the Cube."}, {"a": "Brian_Braddock", "b": "Spitfire_(character)", "an": "Brian Braddock", "bn": "Spitfire (character)", "ai": 0, "s": "It's surprisingly awesome to watch the John Lennon Skrull fly around the battlegrounds, or see Spitfire rip a Skrull's throat out with her teeth."}, {"a": "Werewolf_by_Night", "b": "Spider-Man", "an": "Werewolf by Night", "bn": "Spider-Man", "ai": 0, "s": "Jack is later restored to normal by Morbius, who developed a cure for the zombie virus using Spider-Man's blood and samples of the zombie virus from different realities."}, {"a": "Eddie_Brock", "b": "Venom_(character)", "an": "Eddie Brock", "bn": "Venom (character)", "ai": -1, "s": "Eddie and Agent Venom face off once more at Crime Master's HQ, and Flash is able to subdue Toxin and separate Eddie from the symbiote using a flamethrower."}, {"a": "Spider-Man_(Marvel_Mangaverse)", "b": "Venom_(character)", "an": "Spider-Man (Marvel Mangaverse)", "bn": "Venom (character)", "ai": -1, "s": "After dawning a new suit and training Peter defeats Venom and he leads him to a secret cave where Peter discovers his mother has been hiding still alive and ruling the clan from the shadows."}, {"a": "Captain_Marvel_(Marvel_Comics)", "b": "Noh-Varr", "an": "Captain Marvel (Marvel Comics)", "bn": "Noh-Varr", "ai": 0, "s": "Noh-Varr currently goes by the codename Marvel Boy, the name he uses when he joins the Young Avengers and works alongside the Inhuman Royal Family."}, {"a": "Spider-Girl", "b": "Iron_Man_2020", "an": "Spider-Girl", "bn": "Iron Man 2020", "ai": 0, "s": "An alternate universe variant of May Parker / Spider-Girl originating from Iron Man 2020's timeline appears in the novel Time's Arrow 3: The Future by Tom DeFalco and Rosemary Edghill."}, {"a": "Spider-Woman_(Jessica_Drew)", "b": "Doctor_Strange", "an": "Spider-Woman (Jessica Drew)", "bn": "Doctor Strange", "ai": 1, "s": "They contact the Avengers and Doctor Strange, who travel to the astral plane to defeat Le Fay, who wanted  to claim Drew's body."}, {"a": "Korvus", "b": "Vulcan_(Marvel_Comics)", "an": "Korvus", "bn": "Vulcan (Marvel Comics)", "ai": 0, "s": "As part of the Starjammers, Korvus appears prominently in the War of Kings storyline, which also features Vulcan, the Inhumans, Nova, and the Guardians of the Galaxy."}, {"a": "Ricochet_(comics)", "b": "Spider-Man", "an": "Ricochet (comics)", "bn": "Spider-Man", "ai": 0, "s": "The Peter Parker incarnation of Ricochet appears as an alternate skin for Spider-Man in Spider-Man: Edge of Time via DLC."}, {"a": "Cable_(character)", "b": "Phoenix_Force", "an": "Cable (character)", "bn": "Phoenix (Guardians of the Galaxy)", "ai": 0, "s": "The 1994 miniseries The Adventures of Cyclops and Phoenix provided further information on the character's back story."}, {"a": "Deadpool", "b": "Dragon_Lord_(character)", "an": "Deadpool", "bn": "Dragon Lord (character)", "ai": 1, "s": "Concurrent with Ziglar's ongoing, Deadpool's co-creator Rob Liefeld produced Deadpool Team-Up (2024), a limited series pairing Deadpool with obscure and legacy Marvel characters, including Crystar and Dragon Lord, as well as Wolverine, Spider-Gwen, and Liefeld creations Major X and Lady Anime."}, {"a": "Hulkling", "b": "Scarlet_Witch", "an": "Hulkling", "bn": "Scarlet Witch", "ai": 0, "s": "The Super-Skrull reveals that years ago during the Kree-Skrull War, he kidnapped Mar-Vell, Quicksilver, and the Scarlet Witch, presenting them to the Skrull emperor Dorrek VII."}, {"a": "U.S._Agent", "b": "War_Machine", "an": "U.S. Agent", "bn": "War Machine", "ai": 0, "s": "Once War Machine gets a clear shot on the head, MODOK reveals his intent to take over Ultimo's body."}, {"a": "Frankenstein's_Monster_(Marvel_Comics)", "b": "Spider-Man", "an": "Frankenstein's Monster (Marvel Comics)", "bn": "Spider-Man", "ai": 0, "s": "I couldn't see Frankenstein battling with Spider-Man on 42nd Street."}, {"a": "Caretaker_(comics)", "b": "Ghost_Rider_(Danny_Ketch)", "an": "Caretaker (comics)", "bn": "Ghost Rider (Danny Ketch)", "ai": -1, "s": "To accomplish his goal, Zadkiel coerces Danny Ketch into battling Caretaker."}, {"a": "Janice_Lincoln", "b": "Spider-Man", "an": "Janice Lincoln", "bn": "Spider-Man", "ai": -1, "s": "She is a recurring antagonist of the superhero Spider-Man."}, {"a": "Anya_Corazon", "b": "Spider-Girl", "an": "Anya Corazon", "bn": "Spider-Girl", "ai": 1, "s": "In the MC2 continuity, an adult version of Anya Corazon as Araña, still accompanied by Miguel (sometimes being referred to as Michael), tests Spider-Girl, then covers for her, posing as a fake seer to throw the Hobgoblin off track when he tries to find her weaknesses."}, {"a": "Vulcan_(Marvel_Comics)", "b": "Darkhawk", "an": "Vulcan (Marvel Comics)", "bn": "Darkhawk", "ai": -1, "s": "Soon afterward, Lilandra is assassinated by Darkhawk in an attempt to usurp Vulcan."}, {"a": "She-Hulk_(Lyra)", "b": "She-Hulk", "an": "She-Hulk (Lyra)", "bn": "She-Hulk", "ai": 0, "s": "According to Diamond Comic Distributors, All-New Savage She-Hulk #1 was the 102nd best selling comic book in April 2009."}, {"a": "Venom_(character)", "b": "Spider-Man", "an": "Venom (character)", "bn": "Spider-Man", "ai": 0, "s": "The character was portrayed by Tobey Maguire and Topher Grace in Spider-Man 3 (2007), with Tom Hardy primarily portraying the character in the Sony's Spider-Man Universe films Venom (2018), Venom: Let There Be Carnage (2021), and Venom: The Last Dance (2024), as well as an uncredited post-credit scene appearance in the Marvel Cinematic Universe film Spider-Man: No Way Home (2021)."}, {"a": "Human_Torch_(android)", "b": "Human_Torch", "an": "Human Torch (android)", "bn": "Human Torch", "ai": 0, "s": "An ape version of the Human Torch called the Simian Torch appears in \"Marvel Apes\"."}, {"a": "Abomination_(character)", "b": "Hulk", "an": "Abomination (character)", "bn": "Hulk", "ai": -1, "s": "After a brief skirmish, the Hulk persuades the Abomination to free his wife."}, {"a": "Will_o'_the_Wisp_(comics)", "b": "Spider-Man", "an": "Will o' the Wisp (comics)", "bn": "Spider-Man", "ai": 0, "s": "The character first appeared in The Amazing Spider-Man #167 (Apr 1977)."}, {"a": "Ares_(Marvel_Comics)", "b": "Hercules_(Marvel_Comics)", "an": "Ares (Marvel Comics)", "bn": "Hercules (Marvel Comics)", "ai": -1, "s": "Further adding to his hatred is that in modern times, war is shunned and disliked, whereas Hercules is still beloved by the masses despite his own history of death and destruction."}, {"a": "Venom_(character)", "b": "Eddie_Brock", "an": "Venom (character)", "bn": "Eddie Brock", "ai": 0, "s": "The Eddie Brock incarnation of Venom appears as a playable character in Disney Infinity 2.0, voiced by Matt Lanter."}, {"a": "Spider-UK", "b": "Spider-Man", "an": "Spider-UK", "bn": "Spider-Man", "ai": 0, "s": "The Billy Braddock incarnation of Spider-UK's suit appears as an alternate suit for the titular character of Marvel's Spider-Man."}, {"a": "Mayday_Parker", "b": "Spider-Girl", "an": "Mayday Parker", "bn": "Spider-Girl", "ai": 0, "s": "On November 8, 2008, Marvel EIC Joe Quesada confirmed that Spider-Girl would become a feature in the monthly anthology magazine Amazing Spider-Man Family."}, {"a": "Storm_(Marvel_Comics)", "b": "Cyclops_(Marvel_Comics)", "an": "Storm (Marvel Comics)", "bn": "Cyclops (Marvel Comics)", "ai": -1, "s": "After joining with the X-Men again, Storm is confronted by Cyclops over her position as an X-Man and a Queen."}, {"a": "Betsy_Braddock", "b": "Wolverine_(character)", "an": "Betsy Braddock", "bn": "Wolverine (character)", "ai": 0, "s": "She could also use her telepathy to mask her presence from other people, humans and superhumans alike, e.g. from Wolverine's super-enhanced senses or from Jean Grey's telepathy."}];
+  const KEY = "gonuts-w5-spotcheck-v1";
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const base = (n) => n.replace(/\s*\(.*\)$/, "");
+  const lab = (v) => `<span class="v v${v}">${v > 0 ? "FRIEND" : v < 0 ? "FOE" : "NEITHER"}</span>`;
+  let answers = {};
+  try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) { /* private mode: keep in memory */ } };
+  const firstOpen = () => { const j = DATA.findIndex((_, k) => answers[k] === undefined); return j < 0 ? DATA.length : j; };
+  let i = firstOpen();
+
+  function mark(s, names) {
+    let h = esc(s);
+    names.map(base).filter((n) => n.length > 2).sort((a, b) => b.length - a.length).forEach((n) => {
+      h = h.split(esc(n)).join(`\u0000${esc(n)}\u0001`);
+    });
+    return h.replace(/\u0000/g, "<mark>").replace(/\u0001/g, "</mark>");
+  }
+  function show() {
+    const answered = Object.keys(answers).length;
+    if (answered >= DATA.length && i >= DATA.length) return finish();
+    i = Math.max(0, Math.min(i, DATA.length - 1));
+    const d = DATA[i];
+    document.getElementById("labeller").hidden = false;
+    document.getElementById("done").hidden = true;
+    document.getElementById("count").textContent = `Sentence ${i + 1} of ${DATA.length} · ${answered} answered`;
+    document.getElementById("prog").style.width = `${(answered / DATA.length) * 100}%`;
+    document.getElementById("sentence").innerHTML = mark(d.s, [d.an, d.bn]);
+    const same = base(d.an) === base(d.bn);
+    document.getElementById("who").innerHTML = `What is <b>${esc(d.an)}</b> to <b>${esc(d.bn)}</b> in this sentence?` + (same ? ` <span class="hint">(two versions of one name)</span>` : "");
+    document.querySelectorAll(".choices button").forEach((b) => b.classList.toggle("sel", answers[i] !== undefined && +b.dataset.v === answers[i]));
+    document.getElementById("back").disabled = i === 0;
+  }
+  function answer(v) {
+    answers[i] = v;
+    save();
+    i += 1;
+    if (Object.keys(answers).length >= DATA.length && i >= DATA.length) finish();
+    else {
+      if (i >= DATA.length) i = firstOpen();
+      show();
+    }
+  }
+  function kappa(pairs) {
+    const cats = [-1, 0, 1], n = pairs.length;
+    const po = pairs.filter(([h, a]) => h === a).length / n;
+    const pe = cats.reduce((s, c) => s + (pairs.filter(([h]) => h === c).length / n) * (pairs.filter(([, a]) => a === c).length / n), 0);
+    return pe === 1 ? 1 : (po - pe) / (1 - pe);
+  }
+  function finish() {
+    i = DATA.length;
+    document.getElementById("labeller").hidden = true;
+    document.getElementById("done").hidden = false;
+    const pairs = DATA.map((d, j) => [answers[j], d.ai]);
+    const agree = pairs.filter(([h, a]) => h === a).length;
+    document.getElementById("agree").textContent = `${Math.round((agree / DATA.length) * 100)}%`;
+    document.getElementById("n").textContent = DATA.length;
+    document.getElementById("kappa").textContent = kappa(pairs).toFixed(2);
+    const rows = DATA.map((d, j) => ({ d, h: answers[j] })).filter((r) => r.h !== r.d.ai);
+    document.getElementById("diff").innerHTML = rows.length
+      ? `<tr><th>you</th><th>AI</th><th>sentence</th></tr>` + rows.map((r) => `<tr><td>${lab(r.h)}</td><td>${lab(r.d.ai)}</td><td><b>${esc(base(r.d.an))} → ${esc(base(r.d.bn))}</b>: ${mark(r.d.s, [r.d.an, r.d.bn])}</td></tr>`).join("")
+      : `<tr><td>None. You agreed on every sentence.</td></tr>`;
+  }
+  document.querySelectorAll(".choices button").forEach((b) => b.addEventListener("click", () => answer(+b.dataset.v)));
+  document.getElementById("back").addEventListener("click", () => { i -= 1; show(); });
+  document.getElementById("review").addEventListener("click", () => { i = 0; show(); });
+  document.getElementById("restart").addEventListener("click", () => {
+    if (!confirm("Clear all your answers and start over?")) return;
+    answers = {}; save(); i = 0; show();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (document.getElementById("labeller").hidden || e.metaKey || e.ctrlKey) return;
+    const k = e.key.toLowerCase();
+    if (k === "f") answer(1); else if (k === "e") answer(-1); else if (k === "n") answer(0);
+    else if (k === "arrowleft" && i > 0) { i -= 1; show(); }
+  });
+  document.getElementById("download").addEventListener("click", () => {
+    const lines = ["source\ttarget\tgold\tsentence"].concat(DATA.map((d, j) => [d.a, d.b, answers[j], d.s].join("\t")));
+    const blob = new Blob([lines.join("\n") + "\n"], { type: "text/tab-separated-values" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "handlabels_human.tsv";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  if (i >= DATA.length) finish(); else show();
+</script>
+</body>
+</html>

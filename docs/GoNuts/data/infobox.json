@@ -1,0 +1,9915 @@
+{
+ "Abomination_(character)": {
+  "has_infobox": true,
+  "debut": "Tales to Astonish #90<br/> (April 1967)",
+  "debut_year": 1967,
+  "teams": [
+   {
+    "target": "KGB",
+    "label": "KGB"
+   },
+   {
+    "target": "Advanced Idea Mechanics",
+    "label": "A.I.M."
+   },
+   {
+    "target": null,
+    "label": "Legion Accursed"
+   },
+   {
+    "target": "Masters of Evil",
+    "label": "Masters of Evil"
+   },
+   {
+    "target": "Lethal Legion",
+    "label": "Lethal Legion"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Leader (character)",
+    "label": "Leader"
+   }
+  ],
+  "aliases": [
+   "Agent R-7",
+   "The Ravager of Worlds",
+   "Subject B"
+  ],
+  "real_name": "Emil Blonsky",
+  "creators": [
+   "Stan Lee",
+   "Gil Kane"
+  ],
+  "hero": false,
+  "villain": true
+ },
+ "Adam_Warlock": {
+  "has_infobox": true,
+  "debut": "'As Him:'<br />Fantastic Four #66–67 (September–October 1967)<br />'As Adam Warlock:'<br />Marvel Premiere #1 (April 1972)",
+  "debut_year": 1967,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Infinity Watch",
+    "label": "Infinity Watch"
+   },
+   {
+    "target": "Universal Church of Truth",
+    "label": "Universal Church of Truth"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Gamora",
+    "label": "Gamora"
+   },
+   {
+    "target": "Pip the Troll",
+    "label": "Pip the Troll"
+   }
+  ],
+  "aliases": [
+   "Adam Magus",
+   "Master of All Souls",
+   "Avatar of Life"
+  ],
+  "real_name": "Adam Warlock <small>(current)</small><br />Him <small>(original)</small>",
+  "creators": [
+   "Him:",
+   "Stan Lee",
+   "Jack Kirby",
+   "Adam Warlock:",
+   "Roy Thomas",
+   "Gil Kane"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Agent_X_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "'As Nijo:'<br>Deadpool #65 (May 2002)<br>'As Alex Hayden/Agent X'<br>Agent X #1 (September 2002)",
+  "debut_year": 2002,
+  "teams": [
+   {
+    "target": null,
+    "label": "X Agency"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Alex Hayden"
+  ],
+  "real_name": "Nijo Minamiyori",
+  "creators": [
+   "Gail Simone",
+   "Alvin Lee"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Ajak": {
+  "has_infobox": true,
+  "debut": "The Eternals #2 (August 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Eternals (comics)",
+    "label": "Eternals"
+   },
+   {
+    "target": "God Squad (comics)",
+    "label": "God Squad"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Legendary Inca Hero",
+   "Tecumotzin Lord of Flight"
+  ],
+  "real_name": "",
+  "creators": [
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Alex_Wilder": {
+  "has_infobox": true,
+  "debut": "Runaways (vol. 1) #1 (July 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Runaways (comics)",
+    "label": "Runaways"
+   },
+   {
+    "target": "Pride (comics)",
+    "label": "The Pride"
+   },
+   {
+    "target": "Young Masters",
+    "label": "Young Masters"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "A-Wild",
+   "Youngblood"
+  ],
+  "real_name": "Alex Wilder",
+  "creators": [
+   "Brian K. Vaughan",
+   "Adrian Alphona"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Anne_Weying": {
+  "has_infobox": true,
+  "debut": "'As Anne Weying:'<br>The Amazing Spider-Man #375 (March 1993)<br>'As She-Venom:'<br>Venom: Sinner Takes All #2 (September 1995; cameo appearance)<br>Venom: Sinn",
+  "debut_year": 1993,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Anne Brock",
+   "She-Venom",
+   "Bride of Venom"
+  ],
+  "real_name": "",
+  "creators": [
+   "As Anne Weying:",
+   "David Michelinie",
+   "Mark Bagley",
+   "As She-Venom:",
+   "Larry Hama",
+   "Greg Luzniak"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Anole_(character)": {
+  "has_infobox": true,
+  "debut": "New Mutants vol. 2 #2 (August 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Alpha Squadron (comics)",
+    "label": "Alpha Squadron training squad"
+   },
+   {
+    "target": null,
+    "label": "Lost Club"
+   },
+   {
+    "target": "New X-Men (2004 series)",
+    "label": "New X-Men"
+   },
+   {
+    "target": "X-Mansion",
+    "label": "Xavier Institute"
+   },
+   {
+    "target": "List of X-Men members",
+    "label": "X-Men in training"
+   },
+   {
+    "target": "Young X-Men",
+    "label": "Young X-Men"
+   },
+   {
+    "target": "List of Xavier Institute students and staff",
+    "label": "Jean Grey School Students"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Victor \"Vic\" Borkowski",
+  "creators": [
+   "Nunzio DeFilippis",
+   "Christina Weir",
+   "Carlo Barberi"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Anya_Corazon": {
+  "has_infobox": true,
+  "debut": "'As Anya Corazon:'<br>Amazing Fantasy #1 (August 2004)<br>'As Araña:'<br>Amazing Fantasy #2 (September 2004)<br>'As Spider-Girl:'<br>Young Allies #5 (October 20",
+  "debut_year": 2004,
+  "teams": [
+   {
+    "target": "Young Allies (Marvel Comics)",
+    "label": "Young Allies (Heroic Age)"
+   },
+   {
+    "target": "Civil War (comics)",
+    "label": "SHRA Training Program"
+   },
+   {
+    "target": null,
+    "label": "WebCorps"
+   },
+   {
+    "target": null,
+    "label": "Spider Society"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": "Spider-Verse",
+    "label": "Web Warriors"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Carol Danvers",
+    "label": "Ms. Marvel"
+   },
+   {
+    "target": "Spider-Man",
+    "label": "Spider-Man"
+   },
+   {
+    "target": "Spider-Woman (Jessica Drew)",
+    "label": "Spider-Woman"
+   }
+  ],
+  "aliases": [
+   "Spider-Girl, Araña, Arañita, the Hunter"
+  ],
+  "real_name": "",
+  "creators": [
+   "Joe Quesada",
+   "Fiona Avery",
+   "Mark Brooks"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Arabian_Knight_(character)": {
+  "has_infobox": true,
+  "debut": "The Incredible Hulk vol. 2 #257 (March 1981)",
+  "debut_year": 1981,
+  "teams": [
+   {
+    "target": "Desert Sword",
+    "label": "Desert Sword"
+   },
+   {
+    "target": "Pantheon (Marvel Comics)",
+    "label": "Pantheon"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Abdul Qamar",
+  "creators": [
+   "Bill Mantlo",
+   "Al Milgrom"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Ares_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Thor #129 (June 1966)",
+  "debut_year": 1966,
+  "teams": [
+   {
+    "target": "Dark Avengers",
+    "label": "Dark Avengers"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Olympians (Marvel Comics)",
+    "label": "Gods of Olympus"
+   },
+   {
+    "target": null,
+    "label": "Warhawks"
+   },
+   {
+    "target": null,
+    "label": "Champions of Europe"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Mars",
+   "Mister Talon",
+   "John Aaron",
+   "God of War",
+   "The Warhawk"
+  ],
+  "real_name": "Ares",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Backhand_(character)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Balder_the_Brave": {
+  "has_infobox": true,
+  "debut": "Journey into Mystery #85 (October 1962)",
+  "debut_year": 1962,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Balder Odinson",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Battlestar_(character)": {
+  "has_infobox": true,
+  "debut": "'As unnamed man:'<br />Captain America #323 (November 1986)<br />'As Lemar Hoskins:'<br />Captain America #333 (September 1987)<br />'As Bucky:'<br />Captain Am",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": null,
+    "label": "Bold Urban Commandos"
+   },
+   {
+    "target": "Commission on Superhuman Activities",
+    "label": "CSA"
+   },
+   {
+    "target": "Wild Pack",
+    "label": "Wild Pack"
+   },
+   {
+    "target": "U.S. Army",
+    "label": "U.S. Army"
+   }
+  ],
+  "partners": [
+   {
+    "target": "U.S. Agent",
+    "label": "U.S. Agent"
+   }
+  ],
+  "aliases": [
+   "Bucky"
+  ],
+  "real_name": "Lemar Hoskins",
+  "creators": [
+   "Mark Gruenwald",
+   "Paul Neary"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Baymax": {
+  "has_infobox": true,
+  "debut": "Sunfire & Big Hero 6 #1 (September 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "Big Hero 6 (comics)",
+    "label": "Big Hero 6"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Hiro Takachiho",
+    "label": "Hiro Takachiho"
+   }
+  ],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Steven T. Seagle",
+   "Duncan Rouleau"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Beta_Ray_Bill": {
+  "has_infobox": true,
+  "debut": "The Mighty Thor #337 (November 1983)",
+  "debut_year": 1983,
+  "teams": [
+   {
+    "target": "Omega Flight",
+    "label": "Omega Flight"
+   },
+   {
+    "target": null,
+    "label": "Star Masters"
+   },
+   {
+    "target": "Asgard (comics)",
+    "label": "Asgard"
+   },
+   {
+    "target": "Alternative versions of Thor (Marvel Comics)",
+    "label": "Thor Corps"
+   },
+   {
+    "target": "Annihilators (Marvel Comics)",
+    "label": "Annihilators"
+   },
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Simon Walters, Beta Ray Thor"
+  ],
+  "real_name": "",
+  "creators": [
+   "Walt Simonson"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Betsy_Braddock": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Bill_Foster_(character)": {
+  "has_infobox": true,
+  "debut": "'As Bill Foster:'<br>The Avengers #32 (September 1966)<br>'As Black Goliath:'<br>Luke Cage, Power Man #24 (April 1975)<br>'As Giant-Man:'<br>Marvel Two-in-One #",
+  "debut_year": 1966,
+  "teams": [
+   {
+    "target": "Centers for Disease Control",
+    "label": "Centers for Disease Control"
+   },
+   {
+    "target": "Project Pegasus (comics)",
+    "label": "Project Pegasus"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "The Defenders"
+   },
+   {
+    "target": "Champions (1975 team)",
+    "label": "The Champions"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Goliath",
+   "Black Goliath",
+   "Giant-Man",
+   "Rockwell Dodsworth"
+  ],
+  "real_name": "Dr. William Barrett \"Bill\" Foster",
+  "creators": [
+   "Bill Foster:",
+   "Stan Lee",
+   "Don Heck",
+   "Black Goliath:",
+   "Jenny Blake Isabella",
+   "George Tuska"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Bird-Brain_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The New Mutants #56 (Oct. 1987)",
+  "debut_year": 1987,
+  "teams": [
+   {
+    "target": "New Mutants",
+    "label": "New Mutants"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Bird Boy"
+  ],
+  "real_name": "Bird-Brain",
+  "creators": [
+   "Louise Simonson"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Black_Bolt": {
+  "has_infobox": true,
+  "debut": "Fantastic Four #45<br />(December 1965)",
+  "debut_year": 1965,
+  "teams": [
+   {
+    "target": "Inhumans",
+    "label": "Inhuman Royal Family"
+   },
+   {
+    "target": "Illuminati (comics)",
+    "label": "Illuminati"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Blackagar Boltagon",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Black_Cat_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The Amazing Spider-Man #194 (July 1979)",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "A-Force",
+    "label": "A-Force"
+   },
+   {
+    "target": null,
+    "label": "Black Cat's Gang"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Spider-Man",
+    "label": "Spider-Man"
+   }
+  ],
+  "aliases": [
+   "Felicity Harmon",
+   "Felicia Harmon",
+   "Party Hardy",
+   "Black Cat",
+   "Queenpin",
+   "Spider-Noir"
+  ],
+  "real_name": "Felicia Sara Hardy",
+  "creators": [
+   "Marv Wolfman",
+   "Dave Cockrum"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Black_Fox_(Robert_Paine)": {
+  "has_infobox": true,
+  "debut": "Marvel: The Lost Generation #12 (March 2000)",
+  "debut_year": 2000,
+  "teams": [
+   {
+    "target": "First Line (comics)",
+    "label": "First Line"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Robert William Paine",
+  "creators": [
+   "Roger Stern"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Black_Jack_Tarr": {
+  "has_infobox": true,
+  "debut": "Master of Kung Fu #17 (Apr 1974)",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": null,
+    "label": "Freelance Restorations"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Shang-Chi",
+    "label": "Shang-Chi"
+   },
+   {
+    "target": "Leiko Wu",
+    "label": "Leiko Wu"
+   },
+   {
+    "target": "Clive Reston",
+    "label": "Clive Reston"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Jack Tarr",
+  "creators": [
+   "Steve Englehart",
+   "Jim Starlin"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Black_Knight_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Black Knight  #1",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": true,
+  "villain": true
+ },
+ "Black_Marvel": {
+  "has_infobox": true,
+  "debut": "Mystic Comics #5 (March 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "Slingers (Marvel Comics)",
+    "label": "Slingers"
+   },
+   {
+    "target": null,
+    "label": "Six American Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Dan Lyons",
+  "creators": [
+   "Al Gabriele"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Black_Panther_(character)": {
+  "has_infobox": true,
+  "debut": "Fantastic Four #52<br />(July 1966)",
+  "debut_year": 1966,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Fantastic Force",
+    "label": "Fantastic Force"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Ultimates (2015)",
+    "label": "Ultimates"
+   },
+   {
+    "target": "The Crew (comics)",
+    "label": "The Crew"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Storm (Marvel Comics)",
+    "label": "Storm"
+   },
+   {
+    "target": "Shuri (character)",
+    "label": "Shuri"
+   }
+  ],
+  "aliases": [
+   "Black Leopard",
+   "Black Panther",
+   "Mr. Okonkwo",
+   "Panther King"
+  ],
+  "real_name": "T'Challa",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Black_Rider_(character)": {
+  "has_infobox": true,
+  "debut": "All-Western Winners #2 (Winter 1948)",
+  "debut_year": 1948,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "The Cactus Kid, Black Mask, Heron Robledo"
+  ],
+  "real_name": "Matthew \"Doc\" Masters",
+  "creators": [
+   "Syd Shores"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Black_Widow_(Natasha_Romanova)": {
+  "has_infobox": true,
+  "debut": "Tales of Suspense #52<br>(April 1964)",
+  "debut_year": 1964,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Champions (1975 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "KGB",
+    "label": "KGB"
+   },
+   {
+    "target": "Marvel Knights",
+    "label": "Marvel Knights"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   }
+  ],
+  "partners": [
+   {
+    "target": "Daredevil (Marvel Comics character)",
+    "label": "Daredevil"
+   },
+   {
+    "target": "Hawkeye (Clint Barton)",
+    "label": "Hawkeye"
+   },
+   {
+    "target": "Bucky Barnes",
+    "label": "Winter Soldier"
+   }
+  ],
+  "aliases": [
+   "Natasha Romanoff"
+  ],
+  "real_name": "Natalia Alianovna Romanova",
+  "creators": [
+   "Stan Lee",
+   "Don Rico",
+   "Don Heck"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Blackthorn_(character)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Blackwulf": {
+  "has_infobox": true,
+  "debut": "Thunderstrike #6 (March 1994)",
+  "debut_year": 1994,
+  "teams": [],
+  "partners": [
+   {
+    "target": "Hank Pym",
+    "label": "Giant-Man"
+   }
+  ],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Glenn Herdling",
+   "Angel Medina"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Blade_(character)": {
+  "has_infobox": true,
+  "debut": "The Tomb of Dracula #10 (July 1973)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "MI-13 (comics)",
+    "label": "MI: 13"
+   },
+   {
+    "target": "Nightstalkers (comics)",
+    "label": "Nightstalkers"
+   },
+   {
+    "target": "Vanguard (Marvel Comics)",
+    "label": "Vanguard"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": null,
+    "label": "Structure"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Daywalker",
+   "SwitchBlade",
+   "Spider Hero",
+   "Ronin"
+  ],
+  "real_name": "Eric Cross Brooks",
+  "creators": [
+   "Marv Wolfman",
+   "Gene Colan"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Blazing_Skull": {
+  "has_infobox": true,
+  "debut": "Mystic Comics #5 (March 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Mark Anthony Todd",
+  "creators": [
+   "Bob Davis"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Blue_Bullet": {
+  "has_infobox": true,
+  "debut": "Invaders #11 (December 1976)",
+  "debut_year": 1976,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Blue Bullet"
+  ],
+  "real_name": "Jonathan Goldstein",
+  "creators": [
+   "Roy Thomas"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Blue_Diamond_(character)": {
+  "has_infobox": true,
+  "debut": "Daring Mystery Comics #7 (April 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "Liberty Legion",
+    "label": "Liberty Legion"
+   },
+   {
+    "target": "Crazy Sues (comics)",
+    "label": "Crazy Sues"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "New Invaders"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Elton T. Morrow",
+  "creators": [
+   "Ben Thompson"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Blue_Eagle_(character)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Blue_Marvel": {
+  "has_infobox": true,
+  "debut": "Adam: Legend of the Blue Marvel #1<br/>(November 2008)",
+  "debut_year": 2008,
+  "teams": [
+   {
+    "target": "United States Marine Corps",
+    "label": "United States Marine Corps"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Ultimates (2015)",
+    "label": "Ultimates"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Illuminati (comics)",
+    "label": "Illuminati"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Blue Bomber of Battle",
+   "The Man of Marvels"
+  ],
+  "real_name": "Adam Bernard Brashear",
+  "creators": [
+   "Kevin Grevioux",
+   "Mat Broome"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Bob,_Agent_of_Hydra": {
+  "has_infobox": true,
+  "debut": "Cable & Deadpool #38<br>(May 2007)",
+  "debut_year": 2007,
+  "teams": [
+   {
+    "target": null,
+    "label": "X Agency"
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Deadpool",
+    "label": "Deadpool"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Robert Dobalina",
+  "creators": [
+   "Fabian Nicieza",
+   "Reilly Brown"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Box_(comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Brain_Drain_(character)": {
+  "has_infobox": true,
+  "debut": "The Invaders #2 (October 1975)",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "Omega Flight",
+    "label": "Omega Flight"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Brian Drayne"
+  ],
+  "real_name": "Werner Schmidt",
+  "creators": [
+   "Roy Thomas",
+   "Frank Robbins"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Breeze_Barton": {
+  "has_infobox": true,
+  "debut": "Daring Mystery Comics #3 (April 1940)",
+  "debut_year": 1940,
+  "teams": [
+   {
+    "target": "A.R.M.O.R.",
+    "label": "A.R.M.O.R."
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Kurt Barton",
+  "creators": [
+   "Jack Binder"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Brian_Braddock": {
+  "has_infobox": true,
+  "debut": "'As Captain Britain:'<br />Captain Britain #1 (Oct. 1976)<br />'As Britanic:'<br />Excalibur #75 (Mar. 1994)<br />'As Captain Avalon:'<br />Excalibur (vol. 4) #",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "MI-13 (comics)",
+    "label": "MI-13"
+   },
+   {
+    "target": "Excalibur (comics)",
+    "label": "Excalibur"
+   },
+   {
+    "target": "Captain Britain Corps",
+    "label": "Captain Britain Corps"
+   },
+   {
+    "target": "Knights of Pendragon",
+    "label": "Knights of Pendragon"
+   },
+   {
+    "target": "Hellfire Club (comics)",
+    "label": "Hellfire Club"
+   },
+   {
+    "target": "New Excalibur",
+    "label": "New Excalibur"
+   },
+   {
+    "target": "Illuminati (comics)",
+    "label": "Illuminati"
+   },
+   {
+    "target": null,
+    "label": "Champions of Europe"
+   },
+   {
+    "target": "Empire State University (comics)",
+    "label": "Empire State University"
+   },
+   {
+    "target": "X of Swords",
+    "label": "Swordbearers of Krakoa"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Captain Britain",
+   "Britanic",
+   "Captain Avalon"
+  ],
+  "real_name": "",
+  "creators": [
+   "Chris Claremont",
+   "Herb Trimpe"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Bucky_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "*'Bucky Barnes:'<br />Captain America Comics #1 (March 1941)\n*'Fred Davis:'<br />Marvel Premiere #30 (1976)\n*'Jack Monroe:'<br />Captain America #153 (Sept. 197",
+  "debut_year": 1941,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Bucky Barnes:",
+   "Joe Simon",
+   "Jack Kirby",
+   "Fred Davis:",
+   "Roy Thomas",
+   "Don Heck",
+   "Jack Monroe:",
+   "Steve Englehart",
+   "Sal Buscema",
+   "Rick Jones:",
+   "Stan Lee",
+   "Jack Kirby",
+   "Lemar Hoskins:",
+   "Mark Gruenwald",
+   "Paul Neary",
+   "Rikki Barnes:",
+   "Jeph Loeb",
+   "Rob Liefeld"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Bug_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Micronauts #1 (January 1979)",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Micronauts (comics)",
+    "label": "Micronauts"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Galactic Warrior, Lover Bug"
+  ],
+  "real_name": "",
+  "creators": [
+   "Bill Mantlo",
+   "Michael Golden"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Cable_(character)": {
+  "has_infobox": true,
+  "debut": "'As Nathan Summers:'<br />The Uncanny X-Men #201 (Jan. 1986)<br />'As Cable:'<br />The New Mutants #87 (March 1990)",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   },
+   {
+    "target": "Askani",
+    "label": "Askani"
+   },
+   {
+    "target": "Six Pack (comics)",
+    "label": "Six Pack"
+   },
+   {
+    "target": "Apocalypse: The Twelve",
+    "label": "The Twelve"
+   },
+   {
+    "target": "New Mutants",
+    "label": "New Mutants"
+   },
+   {
+    "target": "Uncanny Avengers",
+    "label": "Avengers Unity Division"
+   },
+   {
+    "target": "S.W.O.R.D.",
+    "label": "S.W.O.R.D."
+   },
+   {
+    "target": "Secret Empire (2017 comic)",
+    "label": "The Underground"
+   },
+   {
+    "target": "X of Swords",
+    "label": "Swordbearers of Krakoa"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Domino (character)",
+    "label": "Domino"
+   },
+   {
+    "target": "Rachel Summers",
+    "label": "Rachel Summers"
+   },
+   {
+    "target": "Deadpool",
+    "label": "Deadpool"
+   },
+   {
+    "target": "Hope Summers (character)",
+    "label": "Hope Summers"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Nathan Christopher Charles Summers",
+  "creators": [
+   "Nathan Summers:",
+   "Chris Claremont",
+   "Rick Leonardi",
+   "Cable:",
+   "Louise Simonson",
+   "Rob Liefeld"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Cammi_(character)": {
+  "has_infobox": true,
+  "debut": "Drax the Destroyer  #1 (November 2005)",
+  "debut_year": 2005,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Camille Benally",
+  "creators": [
+   "Keith Giffen",
+   "Mitch Breitweiser"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Captain_Marvel_(Khn'nr)": {
+  "has_infobox": true,
+  "debut": "Civil War: The Return<br>(March 2007)",
+  "debut_year": 2007,
+  "teams": [
+   {
+    "target": "Church of Hala",
+    "label": "Church of Hala"
+   },
+   {
+    "target": "Skrull",
+    "label": "Skrull Empire"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Mar-Vell"
+  ],
+  "real_name": "Khn'nr",
+  "creators": [
+   "Paul Jenkins",
+   "Tom Raney"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Captain_Marvel_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Marvel Super-Heroes #12",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": true,
+  "villain": false
+ },
+ "Captain_Midlands": {
+  "has_infobox": true,
+  "debut": "Wisdom #1<br>(January 2007)",
+  "debut_year": 2007,
+  "teams": [
+   {
+    "target": "MI-13 (Marvel Comics)",
+    "label": "MI-13"
+   },
+   {
+    "target": "British Army",
+    "label": "British Army"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Sid Ridley",
+  "creators": [
+   "Paul Cornell",
+   "Trevor Hairsine"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Captain_Ultra": {
+  "has_infobox": true,
+  "debut": "Fantastic Four #177 (December 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Revengers",
+    "label": "Revengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Avengers: The Initiative",
+    "label": "Initiative"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Captain Ultra"
+  ],
+  "real_name": "Griffin \"Griff\" Gogol",
+  "creators": [
+   "Roy Thomas",
+   "George Pérez"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Captain_Universe": {
+  "has_infobox": true,
+  "debut": "Micronauts #8<br>(August 1979)",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": "Kree",
+    "label": "Kree"
+   },
+   {
+    "target": "Micronauts (comics)",
+    "label": "Micronauts"
+   },
+   {
+    "target": "Badoon",
+    "label": "Badoon"
+   },
+   {
+    "target": "Guardians of the Galaxy (1969 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Spider-Geddon",
+    "label": "Spider-Army/Web-Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Eternity",
+   "The Avenging Angel",
+   "The Hero That Could Be You",
+   "The Goddess",
+   "God of Light"
+  ],
+  "real_name": "Various hosts",
+  "creators": [
+   "Bill Mantlo",
+   "Michael Golden"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Caretaker_(comics)": {
+  "has_infobox": true,
+  "debut": "Ghost Rider vol. 6 #26 (2008)",
+  "debut_year": 2008,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Caretaker"
+  ],
+  "real_name": "Sister Sara",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Ch'od": {
+  "has_infobox": true,
+  "debut": "X-Men #104 (Apr. 1977)",
+  "debut_year": 1977,
+  "teams": [
+   {
+    "target": "Starjammers",
+    "label": "Starjammers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Ch'od",
+  "creators": [
+   "Dave Cockrum"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Charcoal_(comics)": {
+  "has_infobox": true,
+  "debut": "Thunderbolts #19 (1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Secret Empire (organization)",
+    "label": "Secret Empire"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Charlie Burlingame",
+  "creators": [
+   "Wallace Frost{{citation needed",
+   "date=March 2019",
+   "Kroja Frost",
+   "Adapted for Marvel Comics by:",
+   "Kurt Busiek",
+   "Mark Bagley",
+   "Scott Hanna"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Chase_Stein": {
+  "has_infobox": true,
+  "debut": "Runaways #1 (July 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Runaways (comics)",
+    "label": "Runaways"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Darkhawk"
+  ],
+  "real_name": "Chase Stein",
+  "creators": [
+   "Brian K. Vaughan",
+   "Adrian Alphona"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Citizen_V": {
+  "has_infobox": true,
+  "debut": "Daring Mystery Comics (January 1942)",
+  "debut_year": 1942,
+  "teams": [
+   {
+    "target": "V-Battalion",
+    "label": "V-Battalion"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "John Watkins",
+  "creators": [
+   "Ben Thompson"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Cloak_and_Dagger_(characters)": {
+  "has_infobox": true,
+  "debut": "Peter Parker, the Spectacular Spider-Man #64<br />(March 1982)",
+  "debut_year": 1982,
+  "teams": [
+   {
+    "target": null,
+    "label": "Both"
+   },
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Dark X-Men",
+    "label": "Dark X-Men"
+   },
+   {
+    "target": "Civil War (comics)",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Runaways (comics)",
+    "label": "Runaways"
+   },
+   {
+    "target": null,
+    "label": "The Assembly of Evil"
+   },
+   {
+    "target": null,
+    "label": "Dagger"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "Marvel Knights",
+    "label": "Marvel Knights"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Mayhem (comics)",
+    "label": "Mayhem"
+   }
+  ],
+  "aliases": [
+   "Cloak",
+   "Cloak",
+   "Demon of Darkness",
+   "Dagger",
+   "Dagger",
+   "Lady Light"
+  ],
+  "real_name": "'Cloak'<br />Tyrone \"Ty\" Johnson<br />'Dagger'<br />Tandy Bowen",
+  "creators": [
+   "Bill Mantlo",
+   "Ed Hannigan"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Coldblood": {
+  "has_infobox": true,
+  "debut": "Marvel Comics Presents #26 (Aug. 1989)",
+  "debut_year": 1989,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Roxxon Oil",
+    "label": "Roxxon Oil"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Coldblood-7"
+  ],
+  "real_name": "Eric Savin",
+  "creators": [
+   "Doug Moench",
+   "Paul Gulacy"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Crane_Mother": {
+  "has_infobox": true,
+  "debut": "Immortal Iron Fist #4 (May, 2007)",
+  "debut_year": 2007,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Unknown",
+  "creators": [
+   "Ed Brubaker",
+   "Matt Fraction"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Crippler_(character)": {
+  "has_infobox": true,
+  "debut": "Daredevil Annual #7 (1991)",
+  "debut_year": 1991,
+  "teams": [
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   },
+   {
+    "target": "Wild Pack",
+    "label": "Wild Pack"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Carl Striklan",
+  "creators": [
+   "Gregory Wright"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Cyclops_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The X-Men #1<br>(September 1963)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "Phoenix Force",
+    "label": "Phoenix Five"
+   },
+   {
+    "target": "X-Corporation",
+    "label": "X-Corporation"
+   },
+   {
+    "target": "Hounds (comics)",
+    "label": "Hounds"
+   },
+   {
+    "target": "Starjammers",
+    "label": "Starjammers"
+   },
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Slim",
+   "Slym Dayspring",
+   "Eric the Red",
+   "Mutate #007",
+   "Phoenix",
+   "Captain Krakoa"
+  ],
+  "real_name": "Scott Summers",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Dargo_Ktor": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Darkdevil": {
+  "has_infobox": true,
+  "debut": "Spider-Girl #2<br>(November 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Hornhead",
+   "Daredevil",
+   "Darkdevil"
+  ],
+  "real_name": "Reilly Tyne",
+  "creators": [
+   "Tom DeFalco",
+   "Pat Olliffe"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Darkhawk": {
+  "has_infobox": true,
+  "debut": "Darkhawk #1 (March 1991)",
+  "debut_year": 1991,
+  "teams": [
+   {
+    "target": "Loners (comics)",
+    "label": "Loners"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Project Pegasus (comics)",
+    "label": "Project Pegasus"
+   },
+   {
+    "target": "Secret Defenders",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": null,
+    "label": "The Fraternity of Raptors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Powell, Falconer, Edge-Man"
+  ],
+  "real_name": "Christopher \"Chris\" Powell",
+  "creators": [
+   "Tom DeFalco",
+   "Mike Manley"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Deadpool": {
+  "has_infobox": true,
+  "debut": "The New Mutants #98 (February 1991)",
+  "debut_year": 1991,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "List of Avengers members",
+    "label": "Astonishing Avengers"
+   },
+   {
+    "target": "Deadpool Corps",
+    "label": "Deadpool Corps"
+   },
+   {
+    "target": "Frightful Four",
+    "label": "Frightful Four"
+   },
+   {
+    "target": "Great Lakes Avengers",
+    "label": "Great Lakes Initiative"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Mercs for Money",
+    "label": "Mercs for Money"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "Six Pack (comics)",
+    "label": "Six Pack"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Weapon X",
+    "label": "Weapon X"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Cable (character)",
+    "label": "Cable"
+   },
+   {
+    "target": "Domino (character)",
+    "label": "Domino"
+   },
+   {
+    "target": "Bob, Agent of Hydra",
+    "label": "Bob, Agent of Hydra"
+   },
+   {
+    "target": "Wolverine (character)",
+    "label": "Wolverine"
+   },
+   {
+    "target": "Spider-Man",
+    "label": "Spider-Man"
+   }
+  ],
+  "aliases": [
+   "Merc with a Mouth"
+  ],
+  "real_name": "Wade Winston Wilson",
+  "creators": [
+   "Rob Liefeld",
+   "Fabian Nicieza"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Deathlok": {
+  "has_infobox": true,
+  "debut": "Astonishing Tales #25 (August 1974)",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Central Intelligence Agency",
+    "label": "CIA"
+   },
+   {
+    "target": null,
+    "label": "Wild Pack"
+   },
+   {
+    "target": null,
+    "label": "Secret Defenders"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Deathlok the Demolisher"
+  ],
+  "real_name": "Multiple characters",
+  "creators": [
+   "Rich Buckler"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Debrii": {
+  "has_infobox": true,
+  "debut": "The New Warriors (vol. 3) #4 (November 2005)",
+  "debut_year": 2005,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Civil War (comics)",
+    "label": "Secret Avengers (Civil War)"
+   },
+   {
+    "target": "Avengers: The Initiative",
+    "label": "The Initiative"
+   },
+   {
+    "target": "Counter Force (Marvel Comics)",
+    "label": "Counter Force"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Deborah Fields",
+  "creators": [
+   "Zeb Wells",
+   "Scottie Young"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Delroy_Garrett": {
+  "has_infobox": true,
+  "debut": "The Avengers vol. 3 #8<br>(September 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "List of Avengers members",
+    "label": "Astonishing Avengers"
+   },
+   {
+    "target": "Triune Understanding",
+    "label": "Triune Understanding"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Agents of Atlas",
+    "label": "Agents of Atlas"
+   },
+   {
+    "target": "Skrull Kill Krew",
+    "label": "Skrull Kill Krew"
+   },
+   {
+    "target": "Avengers: The Initiative",
+    "label": "The Initiative"
+   },
+   {
+    "target": "Point Men",
+    "label": "Point Men"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Triathlon",
+   "3-D Man"
+  ],
+  "real_name": "Delroy Garrett, Jr.",
+  "creators": [
+   "Kurt Busiek",
+   "George Pérez"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Detroit_Steel": {
+  "has_infobox": true,
+  "debut": "Iron Man (vol 5) #25 (June 2010)",
+  "debut_year": 2010,
+  "teams": [
+   {
+    "target": "Hammer Industries",
+    "label": "Hammer Industries"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Lt. Doug Johnson III<br />Sasha Hammer<br />Jayce (\"Fear Itself\" storyline)<br />Keaton (\"Fear Itself\" storyline)",
+  "creators": [
+   "Matt Fraction",
+   "Salvador Larocca"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Devil_Dinosaur": {
+  "has_infobox": true,
+  "debut": "Devil Dinosaur #1 (April 1978)",
+  "debut_year": 1978,
+  "teams": [
+   {
+    "target": "Fallen Angels (comics)",
+    "label": "Fallen Angels"
+   },
+   {
+    "target": "Circus of Crime",
+    "label": "Circus of Crime"
+   },
+   {
+    "target": "Pet Avengers",
+    "label": "Pet Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Moon-Boy",
+    "label": "Moon-Boy"
+   },
+   {
+    "target": "Moon Girl (Marvel Comics)",
+    "label": "Moon Girl"
+   }
+  ],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Devil_Hulk": {
+  "has_infobox": true,
+  "debut": "The Incredible Hulk (vol. 3) #13 (April 2000)",
+  "debut_year": 2000,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "The Devil"
+  ],
+  "real_name": "Doctor Robert Bruce Banner",
+  "creators": [
+   "Paul Jenkins",
+   "Ron Garney",
+   "Sal Buscema"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Digitek_(character)": {
+  "has_infobox": true,
+  "debut": "Digitek #1 (December 1992)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": null,
+    "label": "Nakasoni Corporation"
+   },
+   {
+    "target": "MI-13 (comics)",
+    "label": "MI-13"
+   },
+   {
+    "target": null,
+    "label": "Psi-Key"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Singularity"
+  ],
+  "real_name": "Jonathan Bryant",
+  "creators": [
+   "John Tomlinson",
+   "Dermot Power"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Doctor_Druid": {
+  "has_infobox": true,
+  "debut": "'As Dr. Droom:' Amazing Adventures #1 (June 1961)<br />'As Dr. Druid:' Weird Wonder Tales #19 (September 1976)",
+  "debut_year": 1961,
+  "teams": [
+   {
+    "target": "Monster Hunters",
+    "label": "Monster Hunters"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Legion of the Unliving",
+    "label": "Legion of the Unliving"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Druid"
+  ],
+  "real_name": "Anthony Ludgate Druid",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Doctor_Nemesis": {
+  "has_infobox": true,
+  "debut": "Lightning Comics #6 (April 1941; historic)<br> The Invaders vol. 2 #1 (May 1993; Marvel Universe)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": null,
+    "label": "X-Club"
+   },
+   {
+    "target": null,
+    "label": "Battle-Axis"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Doctor Death"
+  ],
+  "real_name": "James Bradley",
+  "creators": [
+   "Ace Magazines"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Doctor_Spectrum": {
+  "has_infobox": true,
+  "debut": "Villain: <br>The Avengers #69 (November 1969)<br>Hero: <br>The Avengers #85 (February 1971)",
+  "debut_year": 1969,
+  "teams": [
+   {
+    "target": "Squadron Sinister",
+    "label": "Squadron Sinister"
+   },
+   {
+    "target": "Squadron Supreme",
+    "label": "Squadron Supreme"
+   },
+   {
+    "target": "Squadron Supreme (Supreme Power)",
+    "label": "Squadron Supreme"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Kinji Obatu<br>Billy Roberts<br>Joseph Ledger",
+  "creators": [
+   "Roy Thomas",
+   "John Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Doctor_Strange": {
+  "has_infobox": true,
+  "debut": "Strange Tales #110<br>(July 1963)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Illuminati (comics)",
+    "label": "Illuminati"
+   },
+   {
+    "target": "Infinity Watch",
+    "label": "Infinity Watch"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "The Order (comics)",
+    "label": "The Order"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Clea Strange",
+    "label": "Clea"
+   },
+   {
+    "target": "Wong (Marvel Comics)",
+    "label": "Wong"
+   },
+   {
+    "target": "Ancient One",
+    "label": "Ancient One"
+   }
+  ],
+  "aliases": [
+   "Master of the Mystic Arts",
+   "Master of Black Magic",
+   "Sorcerer Supreme",
+   "Strange",
+   "Stephen Sanders",
+   "Captain Universe",
+   "Vincent Stevens",
+   "Void"
+  ],
+  "real_name": "Stephen Vincent Strange",
+  "creators": [
+   "Steve Ditko"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Dogpool": {
+  "has_infobox": true,
+  "debut": "Prelude to Deadpool Corps #3 (March 2010)",
+  "debut_year": 2010,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Wade Wilson",
+  "creators": [
+   "Victor Gischler",
+   "Philip Bond"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Doom_2099": {
+  "has_infobox": true,
+  "debut": "Marvel Comics Presents #118 (December 1992)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": null,
+    "label": "Zefiro Gypsies"
+   },
+   {
+    "target": null,
+    "label": "Ministry of Doom"
+   },
+   {
+    "target": null,
+    "label": "S.H.I.E.L.D. 2099"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Doctor Doom",
+   "Erik Czerny",
+   "All-Father Doom"
+  ],
+  "real_name": "Victor Von Doom",
+  "creators": [
+   "John Francis Moore",
+   "Pat Broderick"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Dragon_Lord_(character)": {
+  "has_infobox": true,
+  "debut": "Sub-Mariner #52 (August 1972)",
+  "debut_year": 1972,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Bill Everett",
+   "Mike Friedrich"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Dusk_(comics)": {
+  "has_infobox": true,
+  "debut": "Slingers #0 (September 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "Slingers (Marvel Comics)",
+    "label": "Slingers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Cassie St. Commons",
+  "creators": [
+   "Joseph Harris",
+   "Adam Pollina"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Eddie_Brock": {
+  "has_infobox": true,
+  "debut": "'As Eddie Brock:'<br>Web of Spider-Man #18 (September 1986)<br>'As Venom:'<br>'(cameo appearance)'<br>The Amazing Spider-Man #299 (April 1988)<br>'(full appeara",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "Sinister Six",
+    "label": "Sinister Six"
+   },
+   {
+    "target": "Revengers",
+    "label": "Revengers"
+   },
+   {
+    "target": "Savage Six",
+    "label": "Savage Six"
+   },
+   {
+    "target": "Symbiote (comics)",
+    "label": "Symbiote Task Force"
+   },
+   {
+    "target": "Daily Bugle",
+    "label": "Daily Bugle"
+   },
+   {
+    "target": "FBI",
+    "label": "FBI"
+   },
+   {
+    "target": "Savage Avengers",
+    "label": "Savage Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Spider-Man",
+    "label": "Spider-Man"
+   }
+  ],
+  "aliases": [
+   "Venom"
+  ],
+  "real_name": "Edward Charles Allan Brock",
+  "creators": [
+   "David Michelinie",
+   "Todd McFarlane"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Elsa_Bloodstone": {
+  "has_infobox": true,
+  "debut": "Bloodstone #1<br>(December 2001)<br>'Earth-616 version:'<br>Nextwave: Agents of H.A.T.E. #1 (March 2006)",
+  "debut_year": 2001,
+  "teams": [
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Nextwave",
+    "label": "Nextwave"
+   },
+   {
+    "target": "Fearless Defenders",
+    "label": "Fearless Defenders"
+   },
+   {
+    "target": "List of Avengers members",
+    "label": "Doom's Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Elsa Bloodstone",
+  "creators": [
+   "Warren Ellis",
+   "Stuart Immonen",
+   "Character concept:",
+   "Dan Abnett",
+   "Andy Lanning",
+   "Michael Lopez"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Emma_Frost": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #129 (January 1980)",
+  "debut_year": 1980,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Hellfire Club (comics)",
+    "label": "Hellfire Club"
+   },
+   {
+    "target": "Quiet Council of Krakoa",
+    "label": "Quiet Council of Krakoa"
+   },
+   {
+    "target": "Generation X (comics)",
+    "label": "Generation X"
+   },
+   {
+    "target": "Phoenix Force",
+    "label": "Phoenix Five"
+   },
+   {
+    "target": "Dark X-Men",
+    "label": "Dark X-Men"
+   },
+   {
+    "target": "Marauders (comic book)",
+    "label": "Marauders"
+   },
+   {
+    "target": "Cabal (comics)",
+    "label": "The Cabal"
+   },
+   {
+    "target": "Hellions (Marvel Comics)",
+    "label": "Hellions"
+   },
+   {
+    "target": null,
+    "label": "Frost International"
+   },
+   {
+    "target": null,
+    "label": "Legion Accursed"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Hazel Kendal",
+   "White Queen",
+   "Black Queen",
+   "Black King",
+   "Ice Queen"
+  ],
+  "real_name": "Emma Grace Frost",
+  "creators": [
+   "Chris Claremont",
+   "John Byrne"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Empath_(character)": {
+  "has_infobox": true,
+  "debut": "The New Mutants #16<br/>(June 1984)",
+  "debut_year": 1984,
+  "teams": [
+   {
+    "target": "X-Corporation",
+    "label": "X-Corporation"
+   },
+   {
+    "target": null,
+    "label": "Hellfire Cult"
+   },
+   {
+    "target": "X-Men: The 198",
+    "label": "The 198"
+   },
+   {
+    "target": "Hellions (Marvel Comics)",
+    "label": "Hellions"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Manuel Alfonso Rodrigo de la Rocha",
+  "creators": [
+   "Chris Claremont",
+   "Sal Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Emrys_Killebrew": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Enigma_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Peter Parker: Spider-Man (vol. 2) #48",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Enigma"
+  ],
+  "real_name": "Tara Virango",
+  "creators": [
+   "Paul Jenkins",
+   "Mark Buckingham",
+   "Wayne Faucher"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Ethan_Edwards": {
+  "has_infobox": true,
+  "debut": "Marvel Knights Spider-Man #13 (June 2005)",
+  "debut_year": 2005,
+  "teams": [
+   {
+    "target": "Daily Bugle",
+    "label": "Daily Bugle"
+   },
+   {
+    "target": "Revengers",
+    "label": "Revengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Tiller, Moral Man, Virtue"
+  ],
+  "real_name": "Ethan T. Edwards",
+  "creators": [
+   "Reginald Hudlin",
+   "Billy Tan"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Fabio_Medina": {
+  "has_infobox": true,
+  "debut": "Uncanny X-Men (vol. 3) #1 (April 2013)",
+  "debut_year": 2013,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Goldballs, Egg"
+  ],
+  "real_name": "Fabio Medina",
+  "creators": [
+   "Brian Michael Bendis",
+   "Chris Bachalo"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Fandral": {
+  "has_infobox": true,
+  "debut": "Journey into Mystery #119 (August 1965)",
+  "debut_year": 1965,
+  "teams": [
+   {
+    "target": "Warriors Three",
+    "label": "Warriors Three"
+   },
+   {
+    "target": "Thor Corps",
+    "label": "Thor Corps"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Fandral the Dashing"
+  ],
+  "real_name": "Fandral",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Father_Time_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Captain America Comics #6 (Sept. 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": null,
+    "label": "Crazy S.U.E.S"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Larry Scott"
+  ],
+  "real_name": "Larry Scott",
+  "creators": [
+   "Stan Lee",
+   "Al Avison"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Fin_Fang_Foom": {
+  "has_infobox": true,
+  "debut": "Strange Tales #89 (October 1961)",
+  "debut_year": 1961,
+  "teams": [
+   {
+    "target": null,
+    "label": "Dragon Lords of Kakaranathara"
+   },
+   {
+    "target": null,
+    "label": "Fin Fang Four"
+   },
+   {
+    "target": null,
+    "label": "Beyond Reason Spiritual Fellowship"
+   },
+   {
+    "target": "Lethal Legion",
+    "label": "Lethal Legion"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Firebird_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The Incredible Hulk vol. 2 #265<br>(August 1981)",
+  "debut_year": 1981,
+  "teams": [
+   {
+    "target": "West Coast Avengers",
+    "label": "Avengers West Coast"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Rangers (comics)",
+    "label": "Rangers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "La Espirita",
+   "Firebird"
+  ],
+  "real_name": "Bonita Juarez",
+  "creators": [
+   "Bill Mantlo",
+   "Sal Buscema"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Firelord_(character)": {
+  "has_infobox": true,
+  "debut": "Thor #225 (July 1974)",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "Herald of Galactus",
+    "label": "Heralds of Galactus"
+   },
+   {
+    "target": "Nova Corps",
+    "label": "Nova Corps"
+   },
+   {
+    "target": "United Front (comics)",
+    "label": "United Front"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Nova Centurion"
+  ],
+  "real_name": "Pyreus Kril",
+  "creators": [
+   "Gerry Conway",
+   "John Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Flatman_(character)": {
+  "has_infobox": true,
+  "debut": "The West Coast Avengers<br/>vol. 2 #46 (July 1989)",
+  "debut_year": 1989,
+  "teams": [
+   {
+    "target": "Great Lakes Avengers",
+    "label": "Great Lakes Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The 2-D Defender",
+   "Dr. Val Ventura"
+  ],
+  "real_name": "Matt (surname unrevealed)",
+  "creators": [
+   "John Byrne"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Force_(comics)": {
+  "has_infobox": true,
+  "debut": "Prince Namor, the Savage Sub-Mariner #67 (Nov. 1972)",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": "Iron Legion",
+    "label": "Iron Legion"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Taylor, Carl Walker"
+  ],
+  "real_name": "Clayton Wilson",
+  "creators": [
+   "Steve Gerber"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Frankenstein's_Monster_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Menace #7 (Sept. 1953)",
+  "debut_year": 1953,
+  "teams": [
+   {
+    "target": "Legion of the Unliving",
+    "label": "Legion of the Unliving"
+   },
+   {
+    "target": "First Line (comics)",
+    "label": "First Line"
+   },
+   {
+    "target": null,
+    "label": "Fearsome Four"
+   },
+   {
+    "target": "Howling Commandos",
+    "label": "Howling Commandos"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Frankenstein, Adam"
+  ],
+  "real_name": "",
+  "creators": [
+   "Stan Lee",
+   "Joe Maneely"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Franklin_Richards_(character)": {
+  "has_infobox": true,
+  "debut": "Fantastic Four Annual #6 (November 1968)",
+  "debut_year": 1968,
+  "teams": [
+   {
+    "target": "Future Foundation",
+    "label": "Future Foundation"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "Fantastic Force",
+    "label": "Fantastic Force"
+   },
+   {
+    "target": "Power Pack",
+    "label": "Power Pack"
+   },
+   {
+    "target": "Generation X (comics)",
+    "label": "Generation X"
+   },
+   {
+    "target": null,
+    "label": "Daydreamers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Powerhouse",
+   "Psi-Lord",
+   "Ego-Spawn",
+   "Avatar",
+   "Tattletale",
+   "Franklin Benjamin",
+   "Richard Franklin"
+  ],
+  "real_name": "Franklin Benjamin Richards",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Frog-Man": {
+  "has_infobox": true,
+  "debut": "Marvel Team-Up #121 (June 1982)",
+  "debut_year": 1982,
+  "teams": [
+   {
+    "target": "Avengers Initiative",
+    "label": "Avengers Initiative"
+   },
+   {
+    "target": "Action Pack (comics)",
+    "label": "Action Pack"
+   },
+   {
+    "target": null,
+    "label": "Misfits"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Eugene Paul Patilio",
+  "creators": [
+   "J. M. DeMatteis",
+   "Kerry Gammill"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "G._W._Bridge": {
+  "has_infobox": true,
+  "debut": "X-Force #1 (Aug. 1991)",
+  "debut_year": 1991,
+  "teams": [
+   {
+    "target": "Weapon P.R.I.M.E.",
+    "label": "Weapon P.R.I.M.E."
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": null,
+    "label": "J.A.N.U.S."
+   },
+   {
+    "target": "Six Pack (comics)",
+    "label": "Six Pack"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "George Washington Bridge",
+  "creators": [
+   "Fabian Nicieza",
+   "Rob Liefeld"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Gargoyle_(comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Garrison_Kane": {
+  "has_infobox": true,
+  "debut": "X-Force #2 (Sept. 1991)",
+  "debut_year": 1991,
+  "teams": [
+   {
+    "target": "Weapon X",
+    "label": "Weapon X"
+   },
+   {
+    "target": "Six Pack (comics)",
+    "label": "Six Pack"
+   },
+   {
+    "target": "Weapon P.R.I.M.E.",
+    "label": "Weapon P.R.I.M.E."
+   },
+   {
+    "target": "Weapon X",
+    "label": "Department K"
+   },
+   {
+    "target": "Clan Chosen",
+    "label": "Clan Chosen"
+   },
+   {
+    "target": "Advanced Idea Mechanics",
+    "label": "Advanced Idea Mechanics"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Weapon X"
+  ],
+  "real_name": "Garrison Kane",
+  "creators": [
+   "Fabian Nicieza",
+   "Rob Liefeld"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Gauntlet_(Joseph_Green)": {
+  "has_infobox": true,
+  "debut": "She-Hulk (vol. 2) #3 (January 2006)",
+  "debut_year": 2006,
+  "teams": [
+   {
+    "target": "Counter Force (Marvel Comics)",
+    "label": "Avengers Resistance"
+   },
+   {
+    "target": "Fifty State Initiative",
+    "label": "The Initiative"
+   },
+   {
+    "target": "United States Army",
+    "label": "United States Army"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Force Works",
+    "label": "Force Works"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Joseph Green",
+  "creators": [
+   "Dan Slott",
+   "Stefano Caselli",
+   "Eric Powell"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Genis-Vell": {
+  "has_infobox": true,
+  "debut": "'As Legacy:'<br />Silver Surfer Annual #6<br>(October 1993)<br>'As Captain Marvel:'<br />Captain Marvel vol. 3 #1<br>(December 1995)<br>'As Photon:'<br />New Th",
+  "debut_year": 1993,
+  "teams": [
+   {
+    "target": "Kree",
+    "label": "Kree Space Navy"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Captain Marvel",
+   "Legacy",
+   "Photon"
+  ],
+  "real_name": "Genis-Vell",
+  "creators": [
+   "Ron Marz",
+   "Ron Lim"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Ghost_Rider": {
+  "has_infobox": true,
+  "debut": "Marvel Spotlight #5 (August 1972)",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": null,
+    "label": "Ghost Riders"
+   },
+   {
+    "target": null,
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "New Fantastic Four",
+    "label": "New Fantastic Four"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Marvel Knights",
+    "label": "Marvel Knights"
+   },
+   {
+    "target": "Dark Avengers",
+    "label": "Dark Avengers"
+   },
+   {
+    "target": "Champions (1975 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Hell King",
+   "Spirit of Vengeance",
+   "Zarathos",
+   "Fallen Angel",
+   "Zadkiel"
+  ],
+  "real_name": "{{ubl|Johnny Blaze|Danny Ketch|Alejandra Jones|Robbie Reyes|Kushala|Sal Romero|Carter Slade|Parker Robbins}}",
+  "creators": [
+   "Roy Thomas",
+   "Gary Friedrich",
+   "Mike Ploog"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Ghost_Rider_(Danny_Ketch)": {
+  "has_infobox": true,
+  "debut": "Ghost Rider vol. 3 #1 (May 1990)",
+  "debut_year": 1990,
+  "teams": [
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "List of Fantastic Four members",
+    "label": "New Fantastic Four"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Spirit of Vengeance",
+   "Death Rider"
+  ],
+  "real_name": "Daniel \"Danny\" Ketch",
+  "creators": [
+   "Howard Mackie",
+   "Javier Saltares"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Ghost_Rider_(Johnny_Blaze)": {
+  "has_infobox": true,
+  "debut": "Marvel Spotlight #5 (August 1972)",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": null,
+    "label": "Avengers of the Supernatural"
+   },
+   {
+    "target": "Champions (1975 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Legion of Monsters",
+    "label": "Legion of Monsters"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Frank Ryder",
+   "King of Hell"
+  ],
+  "real_name": "Jonathan \"Johnny\" Blaze",
+  "creators": [
+   "Gary Friedrich",
+   "Roy Thomas",
+   "Mike Ploog"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Gladiator_(Kallark)": {
+  "has_infobox": true,
+  "debut": "The X-Men #107 (Oct. 1977)",
+  "debut_year": 1977,
+  "teams": [
+   {
+    "target": "Imperial Guard (Marvel Comics)",
+    "label": "Imperial Guard"
+   },
+   {
+    "target": "Annihilators (Marvel Comics)",
+    "label": "Annihilators"
+   },
+   {
+    "target": null,
+    "label": "Dark Guardians"
+   },
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Kallark",
+  "creators": [
+   "Chris Claremont",
+   "Dave Cockrum"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Golem_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Strange Tales #174 (June 1974)",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Nick Fury's Howling Commandos",
+    "label": "Howling Commandos"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "not applicable",
+  "creators": [
+   "Len Wein",
+   "John Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Gorgon_(Inhuman)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Gremlin_(comics)": {
+  "has_infobox": true,
+  "debut": "Incredible Hulk #163 (May 1973)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": "Soviet Super-Soldiers",
+    "label": "Soviet Super-Soldiers"
+   },
+   {
+    "target": null,
+    "label": "Assembly"
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Titanium Man",
+   "Titan"
+  ],
+  "real_name": "Kondrati Yurivich Topolov",
+  "creators": [
+   "Steve Englehart",
+   "Herb Trimpe"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Guardian_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #109 (February 1978)",
+  "debut_year": 1978,
+  "teams": [
+   {
+    "target": "Alpha Flight",
+    "label": "Alpha Flight"
+   },
+   {
+    "target": "Beta Flight",
+    "label": "Beta Flight"
+   },
+   {
+    "target": "Department H",
+    "label": "Department H"
+   },
+   {
+    "target": "Royal Canadian Mounted Police",
+    "label": "Royal Canadian Mounted Police"
+   },
+   {
+    "target": null,
+    "label": "J.A.N.U.S."
+   }
+  ],
+  "partners": [
+   {
+    "target": "Heather Hudson",
+    "label": "Vindicator"
+   }
+  ],
+  "aliases": [],
+  "real_name": "James MacDonald Hudson",
+  "creators": [
+   "John Byrne"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Guardsman_(character)": {
+  "has_infobox": true,
+  "debut": "Iron Man #31 (November 1970)",
+  "debut_year": 1970,
+  "teams": [
+   {
+    "target": "Stark Industries",
+    "label": "Stark Industries"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Kevin O'Brien",
+  "creators": [
+   "Allyn Brodsky",
+   "Don Heck"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Gwenpool": {
+  "has_infobox": true,
+  "debut": "{{ubl|'Character design:'|Deadpool's Secret Secret Wars #2 (June 2015; Chris Bachalo variant cover)|'Character:'|Howard the Duck vol. 6 #1 (November 2015)}}",
+  "debut_year": 2015,
+  "teams": [
+   {
+    "target": null,
+    "label": "Mercenary Organization Dedicated Only to Killing"
+   },
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "Young Avengers",
+    "label": "Young Avengers"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Gwendolyn \"Gwen\" Poole",
+  "creators": [
+   "Character:",
+   "Christopher Hastings",
+   "Heather Antos",
+   "Jordan D. White",
+   "Design:",
+   "Chris Bachalo"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hank_Pym": {
+  "has_infobox": true,
+  "debut": "'As Hank Pym:'<br />Tales to Astonish #27<br />(January 1962)<br />'As Ant-Man:'<br />Tales to Astonish #35<br />(September 1962)<br />'As Giant-Man:'<br />Tale",
+  "debut_year": 1962,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Secret Defenders",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Avengers A.I.",
+    "label": "Avengers A.I."
+   },
+   {
+    "target": "Illuminati (comics)",
+    "label": "Illuminati"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Wasp (character)",
+    "label": "Wasp"
+   }
+  ],
+  "aliases": [
+   "Ant-Man",
+   "Giant-Man",
+   "Goliath",
+   "Yellowjacket",
+   "Wasp",
+   "Scientist Supreme",
+   "Ultron"
+  ],
+  "real_name": "Dr. Henry Jonathan \"Hank\" Pym",
+  "creators": [
+   "Stan Lee",
+   "Larry Lieber",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Happy_Sam_Sawyer": {
+  "has_infobox": true,
+  "debut": "Sgt. Fury and the Howling Commandos #1 (May 1963)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "Sgt. Fury and his Howling Commandos",
+    "label": "Howling Commandos"
+   },
+   {
+    "target": "United States Army",
+    "label": "United States Army"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Samuel Sawyer",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hawkeye_(comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Helix_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Spider-Man: Maximum Clonage Alpha #1 (August 1995)",
+  "debut_year": 1995,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Rafael Carago",
+  "creators": [
+   "Tom DeFalco",
+   "Todd DeZago",
+   "Ron Lim"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hellfire_(J._T._Slade)": {
+  "has_infobox": true,
+  "debut": "The Mighty Avengers #13 (July 2008)",
+  "debut_year": 2008,
+  "teams": [
+   {
+    "target": "Secret Warriors (Team White)",
+    "label": "Secret Warriors"
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Brian Michael Bendis",
+   "Alex Maleev"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Hellion_(character)": {
+  "has_infobox": true,
+  "debut": "New Mutants vol. 2 #2 (Aug. 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Hellions (Marvel Comics)",
+    "label": "Hellions (training squad)"
+   },
+   {
+    "target": "List of X-Men members",
+    "label": "X-Men in training"
+   },
+   {
+    "target": "New X-Men (2004 series)",
+    "label": "New X-Men"
+   },
+   {
+    "target": "Jean Grey School for Higher Learning",
+    "label": "Jean Grey School for Higher Learning"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Krakoan"
+  ],
+  "real_name": "Julian Keller",
+  "creators": [
+   "Nunzio DeFilippis",
+   "Christina Weir",
+   "Keron Grant"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hercules_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "(in shadow) U.S.A. Comics #7 (March 1943)<br>(Golden Age) Young Allies #16 (May 1945)<br>(Silver Age) Journey into Mystery Annual #1 (October 1965)",
+  "debut_year": 1943,
+  "teams": [
+   {
+    "target": "Olympians (Marvel Comics)",
+    "label": "Olympians"
+   },
+   {
+    "target": "Argonauts",
+    "label": "Argonauts"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Champions (1975 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "Damage Control (comics)",
+    "label": "Damage Control"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Chaos War",
+    "label": "God Squad"
+   },
+   {
+    "target": null,
+    "label": "Renegades"
+   },
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Amadeus Cho",
+    "label": "Amadeus Cho"
+   }
+  ],
+  "aliases": [
+   "The Prince of Power",
+   "The Lion of Olympus",
+   "Victor Tegler",
+   "Harry Cleese",
+   "Agent 125"
+  ],
+  "real_name": "Hercules Panhellenios (born Alcaeus, later changed to Heracles)",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Hit-Monkey": {
+  "has_infobox": true,
+  "debut": "Hit-Monkey #1<br>(February 2010)",
+  "debut_year": 2010,
+  "teams": [
+   {
+    "target": "Mercs for Money",
+    "label": "Mercs for Money"
+   },
+   {
+    "target": "S.T.A.K.E.",
+    "label": "S.T.A.K.E."
+   },
+   {
+    "target": "Lockjaw and the Pet Avengers",
+    "label": "Pet Avengers"
+   },
+   {
+    "target": "Howling Comandos",
+    "label": "Howling Comandos"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Hit-Monkey"
+  ],
+  "real_name": "Unknown",
+  "creators": [
+   "Daniel Way",
+   "Dalibor Talajić"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Hornet_(comics)": {
+  "has_infobox": true,
+  "debut": "'(As Scotty McDowell)':<br>Spider-Woman #21 (Dec. 1979)<br>'(As Hornet)':<br>Spider-Woman #31 (Oct. 1980)",
+  "debut_year": 1979,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Scotty McDowell",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Hrimhari": {
+  "has_infobox": true,
+  "debut": "The New Mutants Special Edition #1 (December 1985)",
+  "debut_year": 1985,
+  "teams": [
+   {
+    "target": "Asgard (comics)",
+    "label": "Asgard"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   },
+   {
+    "target": "New Mutants",
+    "label": "New Mutants"
+   },
+   {
+    "target": "X-Mansion",
+    "label": "Xavier Institute"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Hrimhari",
+  "creators": [
+   "Chris Claremont",
+   "Art Adams"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Hulk": {
+  "has_infobox": true,
+  "debut": "The Incredible Hulk #1 (May 1962)",
+  "debut_year": 1962,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Horsemen of Apocalypse",
+    "label": "Horsemen of Apocalypse"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "Pantheon (Marvel Comics)",
+    "label": "Pantheon"
+   },
+   {
+    "target": "Warbound",
+    "label": "Warbound"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "She-Hulk",
+    "label": "She-Hulk"
+   }
+  ],
+  "aliases": [
+   "Devil Hulk"
+  ],
+  "real_name": "",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hulk_2099": {
+  "has_infobox": true,
+  "debut": "2099 Unlimited #1 (Sept. 1993)",
+  "debut_year": 1993,
+  "teams": [
+   {
+    "target": null,
+    "label": "Lotusland Productions"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "The Defenders 2099"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "John Eisenhart",
+  "creators": [
+   "Gerard Jones",
+   "Dwayne Turner",
+   "Stan Lee"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Hulkling": {
+  "has_infobox": true,
+  "debut": "Young Avengers #1 (April 2005)",
+  "debut_year": 2005,
+  "teams": [
+   {
+    "target": null,
+    "label": "{{Plainlist"
+   },
+   {
+    "target": "Young Avengers",
+    "label": "Young Avengers"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": null,
+    "label": "Kree–Skrull Alliance"
+   },
+   {
+    "target": "Guardians of the Galaxy",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Wiccan (character)",
+    "label": "Billy Kaplan / Wiccan"
+   }
+  ],
+  "aliases": [
+   "{{Plainlist",
+   "Theodore \"Teddy\" Altman",
+   "Emperor Hulkling",
+   "Dorrek Supreme",
+   "King of Space",
+   "Cosmic King\n{{Endplainlist"
+  ],
+  "real_name": "Teddy Altman<br/>Dorrek VIII (regnal name)",
+  "creators": [
+   "Allan Heinberg",
+   "Jim Cheung"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Human_Fly_(character)": {
+  "has_infobox": true,
+  "debut": "The Amazing Spider-Man Annual #10 (January 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Savage Six",
+    "label": "Savage Six"
+   },
+   {
+    "target": "Sinister Sixteen",
+    "label": "Sinister Sixteen"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Fly"
+  ],
+  "real_name": "Richard Deacon",
+  "creators": [
+   "Len Wein",
+   "Bill Mantlo",
+   "Gil Kane"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Human_Torch": {
+  "has_infobox": true,
+  "debut": "Fantastic Four #1 (November. 1961)",
+  "debut_year": 1961,
+  "teams": [
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Future Foundation",
+    "label": "Future Foundation"
+   },
+   {
+    "target": "Fantastic Force",
+    "label": "Fantastic Force"
+   },
+   {
+    "target": "Herald of Galactus",
+    "label": "Herald of Galactus"
+   },
+   {
+    "target": "Fantastic Four Incorporated",
+    "label": "Fantastic Four Incorporated"
+   },
+   {
+    "target": "Uncanny Avengers",
+    "label": "Avengers Unity Division"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Invisible Man"
+  ],
+  "real_name": "Jonathan Lowell Spencer \"Johnny\" Storm",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby",
+   "original character"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Human_Torch_(android)": {
+  "has_infobox": true,
+  "debut": "Marvel Comics #1 (October 1939)",
+  "debut_year": 1939,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   },
+   {
+    "target": "All-Winners Squad",
+    "label": "All-Winners Squad"
+   },
+   {
+    "target": "V-Battalion",
+    "label": "V-Battalion"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Legion of the Unliving",
+    "label": "Legion of the Unliving"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": null,
+    "label": "The Descendants"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   }
+  ],
+  "partners": [
+   {
+    "target": "Toro (character)",
+    "label": "Toro"
+   },
+   {
+    "target": "Sun Girl (Marvel Comics)",
+    "label": "Sun Girl"
+   }
+  ],
+  "aliases": [
+   "The Torch"
+  ],
+  "real_name": "Jim Hammond",
+  "creators": [
+   "Carl Burgos"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hybrid_(Scott_Washington)": {
+  "has_infobox": true,
+  "debut": "'as Scott Washington': The New Warriors #21 (March 1992)<br>'as Hybrid': Venom: Along Came a Spider #1 (Jan. 1996)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Guardsman (character)",
+    "label": "The Guardsmen"
+   },
+   {
+    "target": "NYPD",
+    "label": "NYPD"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Scott Washington",
+  "creators": [
+   "Scott Washington",
+   "Fabian Nicieza",
+   "Mark Bagley",
+   "Hybrid",
+   "Evan Skolnick",
+   "Patrick Zircher"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Hyperion_(character)": {
+  "has_infobox": true,
+  "debut": "'Zhib-Ran':<br />The Avengers #69<br />(October 1969)<br />'Mark Milton':<br />The Avengers #85<br />(February 1971)<br />'Squadron Supreme's Mark Milton':<br /",
+  "debut_year": 1969,
+  "teams": [
+   {
+    "target": "Squadron Sinister",
+    "label": "Squadron Sinister"
+   },
+   {
+    "target": "Squadron Supreme",
+    "label": "Squadron Supreme"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Squadron Supreme",
+    "label": "Squadron Supreme"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Zhib-Ran<br />Mark Milton<br />Marcus Milton",
+  "creators": [
+   "Roy Thomas",
+   "Sal Buscema",
+   "Squadron member only:",
+   "John Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Ikaris": {
+  "has_infobox": true,
+  "debut": "The Eternals #1 (July 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Eternals (comics)",
+    "label": "Eternals"
+   },
+   {
+    "target": "Unlimited Class Wrestling Federation",
+    "label": "Unlimited Class Wrestling Federation"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Daedalus"
+  ],
+  "real_name": "",
+  "creators": [
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Illuminator_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Illuminator #1 (1993)",
+  "debut_year": 1993,
+  "teams": [],
+  "partners": [
+   {
+    "target": "God in Christianity",
+    "label": "God"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Andrew Prentiss",
+  "creators": [
+   "Glenn Herdling",
+   "Craig Brasfield"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Inferno_(Dante_Pertuz)": {
+  "has_infobox": true,
+  "debut": "Inhuman #1<br />(June 2014)",
+  "debut_year": 2014,
+  "teams": [
+   {
+    "target": null,
+    "label": "New Attilan Security Force"
+   },
+   {
+    "target": "Inhumans",
+    "label": "Inhuman Royal Family"
+   },
+   {
+    "target": null,
+    "label": "Warriors"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Kamala Khan",
+    "label": "Ms. Marvel"
+   },
+   {
+    "target": "Black Bolt",
+    "label": "Black Bolt"
+   },
+   {
+    "target": "Medusa (Marvel Comics)",
+    "label": "Medusa"
+   },
+   {
+    "target": "Gorgon (Inhuman)",
+    "label": "Gorgon"
+   },
+   {
+    "target": "Daisy Johnson",
+    "label": "Quake"
+   }
+  ],
+  "aliases": [
+   "Inferno"
+  ],
+  "real_name": "Dante Pertuz",
+  "creators": [
+   "Charles Soule",
+   "Joe Madureira"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Iron_Fist_(character)": {
+  "has_infobox": true,
+  "debut": "'As Iron Fist:'<br />Marvel Premiere #15 (May 1974)<br />'As Thunderer:'<br />Iron Fist: The Living Weapon #12 (May 2015)<br />'As Ghost Fist:'<br />The Undead ",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Immortal Weapons",
+    "label": "Immortal Weapons"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Colleen Wing",
+    "label": "Colleen Wing"
+   },
+   {
+    "target": "Misty Knight",
+    "label": "Misty Knight"
+   },
+   {
+    "target": "Shang-Chi",
+    "label": "Shang-Chi"
+   },
+   {
+    "target": "Luke Cage",
+    "label": "Power Man (Luke Cage)"
+   },
+   {
+    "target": "Power Man (Victor Alvarez)",
+    "label": "Power Man (Victor Alvarez)"
+   },
+   {
+    "target": "Pei (comics)",
+    "label": "Iron Fist (Pei)"
+   },
+   {
+    "target": "Lin Lie",
+    "label": "Iron Fist (Lin Lie)"
+   }
+  ],
+  "aliases": [
+   "Daredevil"
+  ],
+  "real_name": "Daniel Thomas \"Danny\" Rand-K'ai",
+  "creators": [
+   "Roy Thomas",
+   "Gil Kane"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Iron_Lad": {
+  "has_infobox": true,
+  "debut": "Young Avengers #1 (April 2005)",
+  "debut_year": 2005,
+  "teams": [
+   {
+    "target": "Young Avengers",
+    "label": "Young Avengers"
+   },
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Cassie Lang",
+    "label": "Cassie Lang / Stature"
+   },
+   {
+    "target": "Ravonna",
+    "label": "Ravonna"
+   },
+   {
+    "target": null,
+    "label": "M'Kraan"
+   }
+  ],
+  "aliases": [
+   "Kang the Conqueror",
+   "Kid Immortus",
+   "Teen Immortus"
+  ],
+  "real_name": "Nathaniel Richards",
+  "creators": [
+   "Allan Heinberg",
+   "Jim Cheung"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Iron_Man_(Ultimate_Marvel_character)": {
+  "has_infobox": true,
+  "debut": "Ultimate Marvel Team-Up #4 (July 2001)",
+  "debut_year": 2001,
+  "teams": [
+   {
+    "target": "Stark Industries",
+    "label": "Stark Industries"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Ultimates",
+    "label": "Ultimates"
+   },
+   {
+    "target": "Ultimate Comics: New Ultimates",
+    "label": "New Ultimates"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Captain America (Ultimate Marvel character)",
+    "label": "Captain America"
+   },
+   {
+    "target": "Thor (Ultimate Marvel)",
+    "label": "Thor"
+   },
+   {
+    "target": "War Machine",
+    "label": "War Machine"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Antonio \"Tony\" Stark",
+  "creators": [
+   "Brian Michael Bendis",
+   "Mike Allred",
+   "Mark Millar",
+   "Bryan Hitch"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Iron_Man_2020": {
+  "has_infobox": true,
+  "debut": "Machine Man #2 (Nov. 1984)",
+  "debut_year": 1984,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Arno Stark",
+  "creators": [
+   "Tom DeFalco",
+   "Herb Trimpe"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Isaiah_Bradley": {
+  "has_infobox": true,
+  "debut": "Truth: Red, White & Black #1 (Jan. 2003)",
+  "debut_year": 2003,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Captain America"
+  ],
+  "real_name": "Isaiah Bradley",
+  "creators": [
+   "Axel Alonso",
+   "Robert Morales",
+   "Kyle Baker"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Jack_Frost_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "U.S.A. Comics #1 (August 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "Liberty Legion",
+    "label": "Liberty Legion"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The God in the Ice"
+  ],
+  "real_name": "Isabrot",
+  "creators": [
+   "Stan Lee",
+   "Charles Wojtkoski"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Jack_Monroe_(character)": {
+  "has_infobox": true,
+  "debut": "'As Bucky:'<br>Captain America #153 (September 1972); appearances in Captain America stories from Young Men #24 (Dec. 1953) through to 1955 retroactively ascrib",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": "Secret Defenders",
+    "label": "Secret Defenders"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Captain America",
+    "label": "Captain America"
+   },
+   {
+    "target": "William Burnside (character)",
+    "label": "Captain America/William Burnside"
+   }
+  ],
+  "aliases": [
+   "Bucky"
+  ],
+  "real_name": "Jack Monroe",
+  "creators": [
+   "Bucky:",
+   "Don Rico",
+   "John Romita Sr.",
+   "Nomad:",
+   "J. M. DeMatteis",
+   "Mike Zeck"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Janice_Lincoln": {
+  "has_infobox": true,
+  "debut": "Captain America #607<br />(August 2010)",
+  "debut_year": 2010,
+  "teams": [
+   {
+    "target": "Sinister Syndicate",
+    "label": "Sinister Syndicate"
+   },
+   {
+    "target": "Sinister Six",
+    "label": "Sinister Six"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Lady Beetle",
+   "Beetle"
+  ],
+  "real_name": "Janice Lincoln",
+  "creators": [
+   "Ed Brubaker",
+   "Jackson Guice"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Jean_Grey": {
+  "has_infobox": true,
+  "debut": "The X-Men #1<br />(September 1963)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Quiet Council of Krakoa",
+    "label": "Quiet Council of Krakoa"
+   },
+   {
+    "target": null,
+    "label": "Brides of Set"
+   },
+   {
+    "target": "X-Men",
+    "label": "Muir Island X-Men"
+   },
+   {
+    "target": null,
+    "label": "Clan Rebellion"
+   },
+   {
+    "target": "X-Terminators",
+    "label": "X-Terminators"
+   },
+   {
+    "target": "Hellfire Club (comics)",
+    "label": "Hellfire Club"
+   },
+   {
+    "target": null,
+    "label": "The Twelve"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Marvel Girl",
+   "Phoenix",
+   "Dark Phoenix",
+   "White Phoenix of the Crown",
+   "Redd Dayspring",
+   "Jean Grey-Summers"
+  ],
+  "real_name": "Jean Elaine Grey-Summers",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Jean_Grey_(X-Men_film_series)": {
+  "has_infobox": true,
+  "debut": "X-Men (2000)",
+  "debut_year": 2000,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Dr. Jean Elaine Grey",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Jeffrey_Mace": {
+  "has_infobox": true,
+  "debut": "Human Torch Comics #4 (March 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "Daily Bugle",
+    "label": "Daily Bugle"
+   },
+   {
+    "target": "Liberty Legion",
+    "label": "Liberty Legion"
+   },
+   {
+    "target": "All-Winners Squad",
+    "label": "All-Winners Squad"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Miss Patriot",
+    "label": "Miss Patriot"
+   }
+  ],
+  "aliases": [
+   "Captain America"
+  ],
+  "real_name": "Jeffrey Solomon Mace",
+  "creators": [
+   "Ray Gill",
+   "George Mandel"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Jericho_Drumm": {
+  "has_infobox": true,
+  "debut": "Strange Tales #169 (September 1973)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": "Uncanny Avengers",
+    "label": "Avengers Unity Division"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Nick Fury's Howling Commandos",
+    "label": "S.H.I.E.L.D. Paranormal Containment Unit"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Savage Avengers",
+    "label": "Savage Avengers"
+   },
+   {
+    "target": "Strange Academy",
+    "label": "Strange Academy"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Sorcerer Supreme"
+  ],
+  "real_name": "Jericho Drumm",
+  "creators": [
+   "Stan Lee",
+   "Len Wein",
+   "John Romita Sr."
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Jessica_Jones": {
+  "has_infobox": true,
+  "debut": "{{ubl|'As Peter's classmate: (Retroactive)'|The Amazing Spider-Man #4 (June 1963)|'As Jessica Jones:'|Alias #1 (November 2001)}}",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "The Pulse (comics)",
+    "label": "The Pulse Magazine"
+   },
+   {
+    "target": "A-Force",
+    "label": "A-Force"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Alias (comics)",
+    "label": "Alias Private Investigations"
+   },
+   {
+    "target": "Daily Bugle",
+    "label": "Daily Bugle"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Luke Cage",
+    "label": "Luke Cage"
+   },
+   {
+    "target": "Carol Danvers",
+    "label": "Carol Danvers"
+   }
+  ],
+  "aliases": [
+   "Jewel",
+   "Knightress",
+   "Power Woman"
+  ],
+  "real_name": "Jessica Campbell Jones-Cage",
+  "creators": [
+   "Brian Michael Bendis",
+   "Michael Gaydos",
+   "Jessica Drew"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "John_Jameson_(character)": {
+  "has_infobox": true,
+  "debut": "The Amazing Spider-Man #1 (March 1963)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "Agents of Wakanda",
+    "label": "Agents of Wakanda"
+   },
+   {
+    "target": "Symbiote (comics)",
+    "label": "Symbiote"
+   },
+   {
+    "target": null,
+    "label": "Task Force"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Colonel Jupiter",
+   "Man-Wolf",
+   "Stargod",
+   "Carnage"
+  ],
+  "real_name": "John Jonah Jameson III",
+  "creators": [
+   "John Jameson:",
+   "Stan Lee",
+   "Steve Ditko",
+   "Man-Wolf:",
+   "Gerry Conway",
+   "Roy Thomas"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Jubilee_(character)": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #244 (May 1989)",
+  "debut_year": 1989,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": null,
+    "label": "Forgiven"
+   },
+   {
+    "target": "Generation X (comics)",
+    "label": "Generation X"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   },
+   {
+    "target": "X-Corps",
+    "label": "X-Corps"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": null,
+    "label": "Patsy Walker Temp Agency"
+   },
+   {
+    "target": "Excalibur (comics)",
+    "label": "Excalibur"
+   },
+   {
+    "target": "X-Terminators",
+    "label": "X-Terminators"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Wondra"
+  ],
+  "real_name": "Jubilation Lee",
+  "creators": [
+   "Chris Claremont",
+   "Marc Silvestri"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Junior_Juniper": {
+  "has_infobox": true,
+  "debut": "Sgt. Fury and the Howling Commandos #1<br/>(May 1963)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "Howling Commandos",
+    "label": "Howling Commandos"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Jonathan Juniper",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Justice_(New_Universe)": {
+  "has_infobox": true,
+  "debut": "Justice #1 (November 1986)",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": null,
+    "label": "Forsaken"
+   },
+   {
+    "target": "NSA",
+    "label": "NSA"
+   },
+   {
+    "target": "Drug Enforcement Administration",
+    "label": "DEA"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Thor"
+  ],
+  "real_name": "John Roger Tensen",
+  "creators": [
+   "Archie Goodwin"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Karnak_(character)": {
+  "has_infobox": true,
+  "debut": "Fantastic Four #45 (December 1965)",
+  "debut_year": 1965,
+  "teams": [
+   {
+    "target": "Inhuman Royal Family",
+    "label": "Inhuman Royal Family"
+   },
+   {
+    "target": "Secret Warriors (Team White)",
+    "label": "Secret Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Shatterer"
+  ],
+  "real_name": "Karnak Mander-Azur",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Kid_Colt": {
+  "has_infobox": true,
+  "debut": "Kid Colt #1 (Aug. 1948)",
+  "debut_year": 1948,
+  "teams": [
+   {
+    "target": null,
+    "label": "The Sensational Seven"
+   }
+  ],
+  "partners": [
+   {
+    "target": null,
+    "label": "Steel"
+   }
+  ],
+  "aliases": [
+   "Mr. Jones, various other aliases"
+  ],
+  "real_name": "Blaine Colt",
+  "creators": [
+   "Ernie Hart",
+   "Bill Walsh",
+   "Chu Hing"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Killpower": {
+  "has_infobox": true,
+  "debut": "Motormouth #1 (June 1992)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": "MI-13 (comics)",
+    "label": "MI-13"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Julius Mullarkey",
+  "creators": [
+   "Gary Frank",
+   "Graham Mark"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Killraven": {
+  "has_infobox": true,
+  "debut": "Amazing Adventures vol. 2, #18 (May 1973)",
+  "debut_year": 1970,
+  "teams": [
+   {
+    "target": null,
+    "label": "Freemen"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "K.R."
+  ],
+  "real_name": "Jonathan Raven",
+  "creators": [
+   "Roy Thomas",
+   "Neal Adams",
+   "Gerry Conway"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Kismet_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "'As Paragon:'<br />The Incredible Hulk vol. 2 Annual #6 (1977)<br />'As Her/Kismet':<br />Marvel Two-in-One #61 (March 1980)<br />'As Ayesha:'<br />Fantastic Fo",
+  "debut_year": 1977,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Paragon",
+   "Her",
+   "Ayesha"
+  ],
+  "real_name": "",
+  "creators": [
+   "Len Wein",
+   "David Kraft",
+   "Herb Trimpe"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Korvus": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #478 (November 2006)",
+  "debut_year": 2006,
+  "teams": [
+   {
+    "target": "Starjammers",
+    "label": "Starjammers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Korvus Rook'Shir",
+  "creators": [
+   "Ed Brubaker",
+   "Billy Tan"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Kristoff_Vernard": {
+  "has_infobox": true,
+  "debut": "'As Kristoff':<br>Fantastic Four #247 (October 1982)<br>'As Doctor Doom':<br>Fantastic Four #278 (May 1985)",
+  "debut_year": 1982,
+  "teams": [
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Doctor Doom",
+   "Kristoff Von Doom"
+  ],
+  "real_name": "",
+  "creators": [
+   "John Byrne"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Leech_(character)": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #179 (March 1984)",
+  "debut_year": 1984,
+  "teams": [
+   {
+    "target": "Future Foundation",
+    "label": "Future Foundation"
+   },
+   {
+    "target": "Weapon X",
+    "label": "Weapon X"
+   },
+   {
+    "target": "X-Men: The 198",
+    "label": "The 198"
+   },
+   {
+    "target": "Generation X (comics)",
+    "label": "Generation X"
+   },
+   {
+    "target": null,
+    "label": "Daydreamers"
+   },
+   {
+    "target": "X-Terminators",
+    "label": "X-Terminators"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "Morlocks (comics)",
+    "label": "Morlocks"
+   },
+   {
+    "target": "Xavier Institute",
+    "label": "Xavier Institute"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Cure",
+   "Kid Incredible"
+  ],
+  "real_name": "James \"Jimmy\" (X-Men films)<br />Dorian Leach (X-Men: Evolution)",
+  "creators": [
+   "Chris Claremont",
+   "John Romita Jr."
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Lei_Kung_(character)": {
+  "has_infobox": true,
+  "debut": "Marvel Premiere #15 (May 1974)",
+  "debut_year": 1974,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Thunderer"
+  ],
+  "real_name": "Lei Kung",
+  "creators": [
+   "Len Wein",
+   "Roy Thomas",
+   "Larry Hama"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Living_Lightning": {
+  "has_infobox": true,
+  "debut": "Avengers West Coast #63 (October 1990)",
+  "debut_year": 1990,
+  "teams": [
+   {
+    "target": "Pacific Overlords",
+    "label": "Pacific Overlords"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Rangers (comics)",
+    "label": "Rangers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Lightning, Relampago Vivo"
+  ],
+  "real_name": "Miguel Santos",
+  "creators": [
+   "Dann Thomas",
+   "Roy Thomas",
+   "Paul Ryan"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Luke_Cage": {
+  "has_infobox": true,
+  "debut": "Luke Cage, Hero for Hire #1 (June 1972)",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "Marvel Knights",
+    "label": "Marvel Knights"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "The Crew (comics)",
+    "label": "The Crew"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Iron Fist (character)",
+    "label": "Iron Fist"
+   },
+   {
+    "target": "Misty Knight",
+    "label": "Misty Knight"
+   },
+   {
+    "target": "Colleen Wing",
+    "label": "Colleen Wing"
+   },
+   {
+    "target": "Jessica Jones",
+    "label": "Jessica Jones"
+   }
+  ],
+  "aliases": [
+   "Power Man",
+   "Lucas Cage"
+  ],
+  "real_name": "Lucas Cage (legally changed from Carl Lucas)",
+  "creators": [
+   "Archie Goodwin",
+   "George Tuska",
+   "Roy Thomas",
+   "John Romita Sr."
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Machine_Man": {
+  "has_infobox": true,
+  "debut": "2001: A Space Odyssey #8 (July 1977)",
+  "debut_year": 2001,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Nextwave",
+    "label": "Nextwave"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Heavy Metal (Marvel Comics)",
+    "label": "Heavy Metal"
+   },
+   {
+    "target": "A.R.M.O.R.",
+    "label": "A.R.M.O.R."
+   },
+   {
+    "target": null,
+    "label": "Operation: Lightning Storm"
+   },
+   {
+    "target": null,
+    "label": "Ancient Order of the Shield"
+   },
+   {
+    "target": "Mercs for Money",
+    "label": "Mercs for Money"
+   },
+   {
+    "target": "A.I. Army",
+    "label": "A.I. Army"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "X-51, Mister Machine"
+  ],
+  "real_name": "Aaron Stack",
+  "creators": [
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Magician_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Tales to Astonish #56 (June 1964)",
+  "debut_year": 1964,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Lee Guardineer",
+  "creators": [
+   "Stan Lee",
+   "Dick Ayers"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Mahr_Vehl": {
+  "has_infobox": true,
+  "debut": "Ultimate Secret #1<br />(March 2005)",
+  "debut_year": 2005,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Kree",
+    "label": "Kree"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Doctor Philip Lawson"
+  ],
+  "real_name": "Geheneris Hala`son Mahr Vehl",
+  "creators": [
+   "Warren Ellis"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Makkari_(character)": {
+  "has_infobox": true,
+  "debut": "'As Mercury:'<br>Red Raven Comics #1<br>(August 1940)<br>'As Hurricane:'<br>Captain America Comics #1<br>(March 1941)<br>'As Makkari:'<br>The Eternals #5<br>(No",
+  "debut_year": 1940,
+  "teams": [
+   {
+    "target": "Eternals (comics)",
+    "label": "Eternals"
+   },
+   {
+    "target": "First Line (comics)",
+    "label": "First Line"
+   },
+   {
+    "target": "Monster Hunters",
+    "label": "Monster Hunters"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Mike Khary",
+   "Frank Harper",
+   "Mark Curry",
+   "Jake Curtiss",
+   "Major Mercury",
+   "Hurricane",
+   "Mercury",
+   "Adam Clayton",
+   "Mac Curry",
+   "Michael Gray",
+   "Thoth"
+  ],
+  "real_name": "Makkari",
+  "creators": [
+   "Martin Bursten",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Man-Thing": {
+  "has_infobox": true,
+  "debut": "Savage Tales #1 (May 1971)",
+  "debut_year": 1971,
+  "teams": [
+   {
+    "target": null,
+    "label": "Nexus of All Realities"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": null,
+    "label": "Daydreamers"
+   },
+   {
+    "target": "Legion of Monsters",
+    "label": "Legion of Monsters"
+   },
+   {
+    "target": null,
+    "label": "Avengers of the Supernatural"
+   },
+   {
+    "target": null,
+    "label": "Ancient Order of the Shield"
+   },
+   {
+    "target": "S.T.A.K.E.",
+    "label": "S.T.A.K.E."
+   }
+  ],
+  "partners": [
+   {
+    "target": "Howard the Duck",
+    "label": "Howard the Duck"
+   }
+  ],
+  "aliases": [
+   "Vorgornus Koth"
+  ],
+  "real_name": "Dr. Theodore \"Ted\" Sallis",
+  "creators": [
+   "Stan Lee",
+   "Roy Thomas",
+   "Gerry Conway",
+   "Gray Morrow"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Mania_(character)": {
+  "has_infobox": true,
+  "debut": "Venom #1 (June 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Venomverse",
+    "label": "Venom-Army"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Venom",
+   "Scream",
+   "Lee Price: Maniac"
+  ],
+  "real_name": "Various hosts",
+  "creators": [
+   "Original depiction and Patricia Robertson:",
+   "Daniel Way",
+   "Francisco Herrera",
+   "Mania symbiote and",
+   "Andi Benton:",
+   "Cullen Bunn",
+   "Pepe Larraz",
+   "Declan Shalvey",
+   "Lee Price:",
+   "Mike Costa",
+   "Gerardo Sandoval"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Mark_Hazzard:_Merc": {
+  "has_infobox": true,
+  "debut": "Mark Hazzard: Merc #1",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Mark Hazzard",
+  "creators": [
+   "Archie Goodwin"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Marvel_Boy_(Robert_Grayson)": {
+  "has_infobox": true,
+  "debut": "Marvel Boy #1 (Dec. 1950)",
+  "debut_year": 1950,
+  "teams": [
+   {
+    "target": "Agents of Atlas",
+    "label": "Agents of Atlas"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Crusader"
+  ],
+  "real_name": "",
+  "creators": [
+   "Stan Lee",
+   "Russ Heath"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Mayday_Parker": {
+  "has_infobox": true,
+  "debut": "What If #105 (February 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "A-Next",
+    "label": "A-Next"
+   },
+   {
+    "target": "Fantastic Five",
+    "label": "Fantastic Five"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Web Warriors: Protectors of the Spider-Verse",
+    "label": "Web Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Spidey, Spider-Girl Red, Spider-Woman"
+  ],
+  "real_name": "May \"Mayday\" Parker",
+  "creators": [
+   "Tom DeFalco",
+   "Ron Frenz"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Miracleman_(character)": {
+  "has_infobox": true,
+  "debut": "Marvelman #25",
+  "debut_year": null,
+  "teams": [
+   {
+    "target": "Miracleman Family",
+    "label": "Miracleman Family"
+   }
+  ],
+  "partners": [
+   {
+    "target": null,
+    "label": "Young Miracleman"
+   },
+   {
+    "target": "Kid Miracleman",
+    "label": "Kid Miracleman"
+   },
+   {
+    "target": "Miraclewoman",
+    "label": "Miraclewoman"
+   },
+   {
+    "target": null,
+    "label": "Qys"
+   },
+   {
+    "target": "Warpsmith",
+    "label": "Warpsmith"
+   },
+   {
+    "target": null,
+    "label": "Huey Moon"
+   }
+  ],
+  "aliases": [
+   "Micky",
+   "Marvelman"
+  ],
+  "real_name": "Michael John \"Mike\" Moran",
+  "creators": [
+   "Mick Anglo"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Misty_Knight": {
+  "has_infobox": true,
+  "debut": "Marvel Premiere #21<br />(March 1975)",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "New York City Police Department",
+    "label": "New York City Police Department"
+   },
+   {
+    "target": null,
+    "label": "Knightwing Restorations Ltd"
+   },
+   {
+    "target": "Daughters of the Dragon",
+    "label": "Daughters of the Dragon"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Valkyrior",
+    "label": "Valkyrior"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Colleen Wing",
+    "label": "Colleen Wing"
+   },
+   {
+    "target": "Luke Cage",
+    "label": "Luke Cage"
+   },
+   {
+    "target": "Iron Fist (character)",
+    "label": "Iron Fist"
+   }
+  ],
+  "aliases": [
+   "Maya Corday",
+   "Artemis-5",
+   "Control"
+  ],
+  "real_name": "Mercedes \"Misty\" Knight",
+  "creators": [
+   "Jenny Blake Isabella",
+   "Arvell Jones"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Mockingbird_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "{{ubl|'As Dr. Barbara Morse':|Astonishing Tales #6 (June 1971)|'Full appearance':|Astonishing Tales #12 (June 1972)|'As Agent 19 of S.H.I.E.L.D.':|Astonishing T",
+  "debut_year": 1971,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Great Lakes Avengers",
+    "label": "Great Lakes Avengers"
+   },
+   {
+    "target": "Night Shift (comics)",
+    "label": "Night Shift"
+   },
+   {
+    "target": "Legion of the Unliving",
+    "label": "Legion of the Unliving"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "World Counter-terrorism Agency",
+    "label": "World Counter-terrorism Agency"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Parker Industries",
+    "label": "Parker Industries"
+   },
+   {
+    "target": "Force Works",
+    "label": "Force Works"
+   },
+   {
+    "target": null,
+    "label": "G.I.R.L"
+   },
+   {
+    "target": "Advanced Idea Mechanics",
+    "label": "Advanced Idea Mechanics"
+   },
+   {
+    "target": null,
+    "label": "Underground"
+   },
+   {
+    "target": "Daughters of Liberty (comics)",
+    "label": "Daughters of Liberty"
+   },
+   {
+    "target": "Agents of Wakanda",
+    "label": "Agents of Wakanda"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Ka-Zar (Kevin Plunder)",
+    "label": "Kevin Plunder/Ka-Zar"
+   },
+   {
+    "target": "Hawkeye (Clint Barton)",
+    "label": "Clint Barton/Hawkeye"
+   },
+   {
+    "target": "Spider-Man",
+    "label": "Peter Parker/Spider-Man"
+   }
+  ],
+  "aliases": [
+   "Barbara Morse-Barton",
+   "Roberta Morse",
+   "Agent 19",
+   "The Huntress",
+   "Mockingbird"
+  ],
+  "real_name": "Barbara \"Bobbi\" Morse",
+  "creators": [
+   "Len Wein",
+   "Neal Adams"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Moon_Knight": {
+  "has_infobox": true,
+  "debut": "Werewolf by Night #32<br>(August 1975)",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "Marvel Knights",
+    "label": "Marvel Knights"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "United States Marine Corps Force Reconnaissance",
+    "label": "United States Marine Corps Force Reconnaissance"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Lunar Legionnaire",
+   "Fist of Khonshu",
+   "Moon Man",
+   "Mr. Knight"
+  ],
+  "real_name": "Marc Spector<br>Steven Grant<br>Jake Lockley",
+  "creators": [
+   "Doug Moench",
+   "Don Perlin"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Moondragon": {
+  "has_infobox": true,
+  "debut": "As Madam MacEvil:<br>Iron Man #54<br>(January 1973)<br>As Moondragon:<br>Daredevil #105<br>(November 1973)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Infinity Watch",
+    "label": "Infinity Watch"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Dragon of the Moon",
+   "Madame MacEvil",
+   "H.D. Steckley",
+   "Moondragon",
+   "Moon Lady"
+  ],
+  "real_name": "Heather Douglas",
+  "creators": [
+   "Bill Everett",
+   "Mike Friedrich",
+   "George Tuska"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Moonglow_(comics)": {
+  "has_infobox": true,
+  "debut": "Squadron Supreme #10 (June 1986)",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "America Redeemers",
+    "label": "Redeemers"
+   },
+   {
+    "target": "Squadron Supreme",
+    "label": "Squadron Supreme"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Melissa Hanover",
+  "creators": [
+   "Mark Gruenwald"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Morbius": {
+  "has_infobox": true,
+  "debut": "The Amazing Spider-Man #101 (October 1971)",
+  "debut_year": 1971,
+  "teams": [
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "A.R.M.O.R.",
+    "label": "A.R.M.O.R."
+   },
+   {
+    "target": "Legion of Monsters",
+    "label": "Legion of Monsters"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": null,
+    "label": "Agents of Wakanda"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Nikos Michaels",
+   "Dr. Morgan Michaels",
+   "Number Six"
+  ],
+  "real_name": "Michael Morbius",
+  "creators": [
+   "{{ubli",
+   "Roy Thomas",
+   "Gil Kane"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Motormouth_(comics)": {
+  "has_infobox": true,
+  "debut": "Motormouth 1 (June 1992)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": "MI-13 (comics)",
+    "label": "MI-13"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Killpower",
+    "label": "Killpower"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Harley Davis",
+  "creators": [
+   "Paul Neary",
+   "Graham Marks",
+   "Gary Frank"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Ms._Marvel": {
+  "has_infobox": true,
+  "debut": "Ms. Marvel #1",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": true,
+  "villain": false
+ },
+ "NFL_SuperPro": {
+  "has_infobox": true,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Nightmask": {
+  "has_infobox": true,
+  "debut": "Nightmask #1 (November 1986)",
+  "debut_year": 1986,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Keith Remsen",
+  "creators": [
+   "Archie Goodwin"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Nightwatch_(character)": {
+  "has_infobox": true,
+  "debut": "'As Kevin Trench:'<br>Web of Spider-Man #97 (February 1993)<br>'As Nightwatch:'<br>Web of Spider-Man #99<br>(April 1993)<br>'As Nighteater:'<br>She-Hulk (vol. 3",
+  "debut_year": 1993,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Warbringer",
+   "Trench"
+  ],
+  "real_name": "Kevin Barry Trench",
+  "creators": [
+   "Terry Kavanagh",
+   "Alex Saviuk",
+   "Joe Rubinstein"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Noh-Varr": {
+  "has_infobox": true,
+  "debut": "'As Noh-Varr:'<br />Marvel Boy #1<br>(August 2000)<br>'As Captain Marvel:'<br />Dark Avengers #1<br>(March 2009)<br>'As Protector:'<br />Ms. Marvel #50<br>(Apri",
+  "debut_year": 2000,
+  "teams": [
+   {
+    "target": "Supreme Intelligence",
+    "label": "Plex"
+   },
+   {
+    "target": "Kree",
+    "label": "Kree"
+   },
+   {
+    "target": null,
+    "label": "18th Kree Diplomatic Gestalt"
+   },
+   {
+    "target": "Dark Avengers",
+    "label": "Dark Avengers"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Young Avengers",
+    "label": "Young Avengers"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "Inhumans",
+    "label": "Inhumans"
+   },
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Marvel Boy",
+   "Captain Marvel",
+   "Protector"
+  ],
+  "real_name": "Noh-Varr",
+  "creators": [
+   "Grant Morrison",
+   "J. G. Jones"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Nomad_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "'Steve Rogers (as Nomad):'<br>Captain America #180 (December 1974)<br>'Edward Ferbel:'<br>Captain America #261 (September 1981)<br>'Jack Monroe (as Nomad):'<br>",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "Secret Defenders",
+    "label": "Secret Defenders"
+   }
+  ],
+  "partners": [
+   {
+    "target": "William Burnside (character)",
+    "label": "1950s \"Captain America\""
+   },
+   {
+    "target": "Captain America",
+    "label": "Captain America"
+   },
+   {
+    "target": "Falcon (comics)",
+    "label": "Falcon"
+   },
+   {
+    "target": "Demolition Man (character)",
+    "label": "D-Man"
+   }
+  ],
+  "aliases": [
+   "Bucky"
+  ],
+  "real_name": "Kochnik Goldavik",
+  "creators": [
+   "Steve Rogers:",
+   "Steve Englehart",
+   "Sal Buscema",
+   "Edward Ferbel:",
+   "J. M. DeMatteis",
+   "Mike Zeck",
+   "Jack Monroe:",
+   "Fabian Nicieza",
+   "James Fry",
+   "Pat Olliffe",
+   "S. Clarke Hawbaker"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Northstar_(character)": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #120 (April 1979)",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Children of the Vault",
+    "label": "Children of the Vault"
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   },
+   {
+    "target": "Alpha Flight",
+    "label": "Alpha Flight"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "FLQ",
+    "label": "FLQ"
+   },
+   {
+    "target": "Alpha Squadron (comics)",
+    "label": "Alpha Squadron"
+   },
+   {
+    "target": null,
+    "label": "Dawn of White Light"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Jean-Paul Martin"
+  ],
+  "real_name": "Jean-Paul Beaubier",
+  "creators": [
+   "Chris Claremont",
+   "John Byrne"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Nova_(Richard_Rider)": {
+  "has_infobox": true,
+  "debut": "The Man Called Nova #1 (September 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Annihilation (comics)",
+    "label": "United Front"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Champions of Xandar",
+    "label": "Champions of Xandar"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Nova Corps",
+    "label": "Nova Corps"
+   },
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": null,
+    "label": "Brotherhood of Arakko"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Nova Prime",
+   "Kid Nova",
+   "Nova #11249-44396",
+   "the Human Rocket",
+   "Quasar"
+  ],
+  "real_name": "Richard Rider",
+  "creators": [
+   "Marv Wolfman",
+   "John Romita Sr."
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Ogre_(Marvel_Comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Outlaw_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Punisher (vol. 2) #64 (June 1992)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": null,
+    "label": "Champions of Europe"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Nigel Higgins",
+  "creators": [
+   "Dan Abnett",
+   "Andy Lanning",
+   "Douglas Braithwaite"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Oya_(comics)": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #528<br/> (September 2010)",
+  "debut_year": 2010,
+  "teams": [
+   {
+    "target": "List of X-Men members",
+    "label": "X-Men in training"
+   },
+   {
+    "target": "Hope Summers (character)",
+    "label": "The Lights"
+   },
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "List of Xavier Institute students and staff",
+    "label": "Jean Grey School Students"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Idie Okonkwo",
+  "creators": [
+   "Matt Fraction",
+   "Kieron Gillen"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Paladin_(comics)": {
+  "has_infobox": true,
+  "debut": "Daredevil #150<br>(January 1978)",
+  "debut_year": 1978,
+  "teams": [
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Wild Pack",
+    "label": "The Intruders"
+   },
+   {
+    "target": "Thunderbolts (comic)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Wild Pack",
+    "label": "Wild Pack"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Paul Denning",
+   "Paul Dennis",
+   "Paladin"
+  ],
+  "real_name": "",
+  "creators": [
+   "Jim Shooter",
+   "Carmine Infantino"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Patsy_Walker": {
+  "has_infobox": true,
+  "debut": "{{Plainlist|\n* 'As Patsy Walker:'\n* Miss America Magazine #2 (Nov. 1944)\n* 'As Hellcat:'\n* The Avengers #144 (Feb. 1976)\n}}",
+  "debut_year": 1944,
+  "teams": [
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Lady Liberators (comics)",
+    "label": "Lady Liberators"
+   },
+   {
+    "target": "Legion of the Unliving",
+    "label": "Legion of the Unliving"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Mad Dog (Marvel Comics)",
+    "label": "Buzz Baxter / Mad Dog"
+   },
+   {
+    "target": "Daimon Hellstrom",
+    "label": "Daimon Hellstrom"
+   },
+   {
+    "target": "Iron Man",
+    "label": "Tony Stark / Iron Man"
+   }
+  ],
+  "aliases": [
+   "Hellcat",
+   "The Cat"
+  ],
+  "real_name": "",
+  "creators": [
+   "As Patsy Walker:",
+   "Stuart Little",
+   "Ruth Atkinson",
+   "As Hellcat:",
+   "Steve Englehart",
+   "George Pérez"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Peggy_Carter": {
+  "has_infobox": true,
+  "debut": "'Unnamed and obscured:' Tales of Suspense #75 (March 1966)<br>'Unnamed:' Tales of Suspense #77 (May 1966)<br>'As Peggy Carter:' Captain America #162 (March 1973",
+  "debut_year": 1966,
+  "teams": [
+   {
+    "target": "Daughters of Liberty (comics)",
+    "label": "Daughters of Liberty"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Dryad, Agent 13"
+  ],
+  "real_name": "Margaret Elizabeth \"Peggy\" Carter",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Phil_Urich": {
+  "has_infobox": true,
+  "debut": "'As Green Goblin:'<br />Web of Spider-Man #125 (June 1995)<br />'As Phil Urich:'<br /> Green Goblin #1 (October 1995)<br /> 'As Hobgoblin:'<br />The Amazing Spi",
+  "debut_year": 1995,
+  "teams": [
+   {
+    "target": "Loners (comics)",
+    "label": "Loners"
+   },
+   {
+    "target": "Goblin Nation",
+    "label": "Goblin Nation"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Green Goblin"
+  ],
+  "real_name": "Philip Benjamin Urich",
+  "creators": [
+   "Terry Kavanagh",
+   "Steven Butler"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Phoenix_Force": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #101 (October 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Hellfire Club (comics)",
+    "label": "Hellfire Club"
+   },
+   {
+    "target": "Galactic Guardians",
+    "label": "Galactic Guardians"
+   },
+   {
+    "target": null,
+    "label": "Phoenix Corps"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Phoenix",
+   "Jean Grey",
+   "White Phoenix of the Crown",
+   "Star-Child",
+   "The Black Angel",
+   "Chaos-Bringer",
+   "Black Queen",
+   "Dark Phoenix",
+   "Child of the M'Kraan Crystal",
+   "Thunderbird"
+  ],
+  "real_name": "Various hosts",
+  "creators": [
+   "Chris Claremont",
+   "Dave Cockrum"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Phyla-Vell": {
+  "has_infobox": true,
+  "debut": "Captain Marvel vol. 5 #16<br>(November 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Annihilation (comics)",
+    "label": "United Front"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Quasar",
+   "Captain Marvel",
+   "Martyr"
+  ],
+  "real_name": "Phyla-Vell",
+  "creators": [
+   "Peter David",
+   "Paul Azaceta"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Power_Man_(Victor_Alvarez)": {
+  "has_infobox": true,
+  "debut": "Shadowland: Power Man #1<br />(October 2010)",
+  "debut_year": 2010,
+  "teams": [
+   {
+    "target": "New Avengers (comic)",
+    "label": "Avengers Idea Mechanics"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Iron Fist (character)",
+    "label": "Iron Fist"
+   },
+   {
+    "target": null,
+    "label": "Pinpoint"
+   }
+  ],
+  "aliases": [
+   "Power Man"
+  ],
+  "real_name": "Victor Alvarez",
+  "creators": [
+   "Fred Van Lente",
+   "Mahmud Asrar"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Powerhouse_(Marvel_Comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Puck_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Alpha Flight #1<br /> (August 1983)",
+  "debut_year": 1983,
+  "teams": [
+   {
+    "target": "Alpha Flight",
+    "label": "Alpha Flight"
+   },
+   {
+    "target": "Beta Flight",
+    "label": "Beta Flight"
+   },
+   {
+    "target": null,
+    "label": "Gamma Flight"
+   },
+   {
+    "target": "Uncanny X-Force",
+    "label": "X-Force"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Geno"
+  ],
+  "real_name": "Eugene Milton Judd",
+  "creators": [
+   "John Byrne"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Quasar_(character)": {
+  "has_infobox": true,
+  "debut": "'Wendell Vaughn (as Quasar):'<br>The Incredible Hulk (vol. 2) #234 (April 1979)<br>'Phyla-Vell (as Quasar):'<br>Annihilation #6 (March 2007)<br>'Richard Rider (",
+  "debut_year": 1979,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Wendell Vaughn:",
+   "Don Glut",
+   "Avril Kincaid:",
+   "Nick Spencer"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Quicksilver_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The X-Men #4 (March 1964)",
+  "debut_year": 1964,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Brotherhood of Mutants",
+    "label": "Brotherhood of Mutants"
+   },
+   {
+    "target": "Inhumans",
+    "label": "Inhumans"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Scarlet Witch",
+    "label": "Scarlet Witch"
+   }
+  ],
+  "aliases": [
+   "Quicksilver",
+   "Pietro Frank",
+   "Mateo Maximoff"
+  ],
+  "real_name": "Pietro Django Maximoff",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Rachel_Summers": {
+  "has_infobox": true,
+  "debut": "The Uncanny X-Men #141 (Jan. 1981)",
+  "debut_year": 1981,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "X-Factor (2020 comic book)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "Hounds (comics)",
+    "label": "Hounds"
+   },
+   {
+    "target": "New Mutants",
+    "label": "New Mutants (Earth-811)"
+   },
+   {
+    "target": "Excalibur (comics)",
+    "label": "Excalibur"
+   },
+   {
+    "target": "Askani",
+    "label": "Clan Askani"
+   },
+   {
+    "target": "X-Treme Sanctions Executive",
+    "label": "X-Treme Sanctions Executive"
+   },
+   {
+    "target": "Starjammers",
+    "label": "Starjammers"
+   },
+   {
+    "target": null,
+    "label": "Knights of X"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Betsy Braddock",
+    "label": "Betsy Braddock"
+   },
+   {
+    "target": "Jean Grey",
+    "label": "Jean Grey"
+   },
+   {
+    "target": "Cyclops (Marvel Comics)",
+    "label": "Scott Summers"
+   },
+   {
+    "target": "Cable (character)",
+    "label": "Cable"
+   },
+   {
+    "target": "Spider-Girl",
+    "label": "Gwen Warren"
+   },
+   {
+    "target": "Corsair (character)",
+    "label": "Corsair"
+   },
+   {
+    "target": "Havok (character)",
+    "label": "Havok"
+   },
+   {
+    "target": "Vulcan (Marvel Comics)",
+    "label": "Vulcan"
+   }
+  ],
+  "aliases": [
+   "Phoenix",
+   "Mother Askani",
+   "Bright Lady",
+   "Alyzr'n Summerset",
+   "The Celestial Avatar",
+   "The Cosmic Avatar",
+   "R'Chell",
+   "Revenant",
+   "Marvel Girl",
+   "Prestige",
+   "Starchilde",
+   "Askani"
+  ],
+  "real_name": "Rachel Anne Summers",
+  "creators": [
+   "Chris Claremont",
+   "John Byrne",
+   "John Romita Jr."
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Radian_(Morituri)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Radioactive_Man_(comics)": {
+  "has_infobox": true,
+  "debut": "'(Chen)'<br>Journey into Mystery #93<br>(June 1963)<br>'(Stancheck)'<br>Black Panther (vol. 4) #3<br>(April 2005)",
+  "debut_year": 1963,
+  "teams": [
+   {
+    "target": "People's Defense Force (comics)",
+    "label": "People's Defense Force"
+   },
+   {
+    "target": "Masters of Evil",
+    "label": "Masters of Evil"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Titanic Three",
+    "label": "Titanic Three"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Radioactive Man",
+   "R-Man"
+  ],
+  "real_name": "Chen Lu<br>Igor Stancheck",
+  "creators": [
+   "Chen Lu:",
+   "Stan Lee",
+   "Jack Kirby",
+   "Igor Stancheck:",
+   "Reginald Hudlin",
+   "John Romita Jr."
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Ravage_2099": {
+  "has_infobox": true,
+  "debut": "Ravage 2099 #1 (December  1992)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": null,
+    "label": "ECO"
+   },
+   {
+    "target": "Alchemax",
+    "label": "Alchemax"
+   },
+   {
+    "target": null,
+    "label": "Green Berets"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Beast-Man"
+  ],
+  "real_name": "Paul-Phillip Ravage",
+  "creators": [
+   "Stan Lee"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Raza_Longknife": {
+  "has_infobox": true,
+  "debut": "The X-Men #107 (Oct. 1977)",
+  "debut_year": 1977,
+  "teams": [
+   {
+    "target": "Starjammers",
+    "label": "Starjammers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "ZZZXX"
+  ],
+  "real_name": "Raza Longknife",
+  "creators": [
+   "Dave Cockrum"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Red_Guardian": {
+  "has_infobox": true,
+  "debut": "{{ubl|'Alexei Shostakov:'|The Avengers #43 (August 1967)|'Dr. Tania Belinsky:'|The Defenders #35 (May 1976)|'Nikolai Krylenko:'|'Original character:' Iron Man #",
+  "debut_year": 1967,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "{{ubl|Alexei Shostakov (Алексей Шостаков)|Dr. Tania Belinsky|Josef Petkus|Aleksey Lebedev|Krassno Granitsky|Abdul al-Rahma|Anton|Nikolai Krylenko|Alexei Shostakov L.M.D.}}",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Red_Raven_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Red Raven Comics #1 (Aug. 1940)",
+  "debut_year": 1940,
+  "teams": [
+   {
+    "target": "Liberty Legion",
+    "label": "Liberty Legion"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Joe Simon",
+   "Louis Cazeneuve"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Red_Wolf_(comics)": {
+  "has_infobox": true,
+  "debut": "'(Talltrees)'<br>Avengers #80<br>(September 1970)<br>'(Wakely)'<br>Marvel Spotlight #1<br>(November 1971)<br>'(Thunderhead)'<br>Red Wolf #7<br>(May 1973)<br>'(W",
+  "debut_year": 1970,
+  "teams": [
+   {
+    "target": "Anachronauts (comics)",
+    "label": "The Anachronauts"
+   },
+   {
+    "target": null,
+    "label": "The Sensational Seven"
+   },
+   {
+    "target": "Rangers (comics)",
+    "label": "The Rangers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Owayodata"
+  ],
+  "real_name": "- Wildrun<br>- Johnny Wakely<br>- Thomas Thunderhead<br>- William Talltrees",
+  "creators": [
+   "Roy Thomas",
+   "John Buscema",
+   "Gardner Fox",
+   "Syd Shores",
+   "Mark Gruenwald",
+   "Herb Trimpe"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Redneck_(comics)": {
+  "has_infobox": true,
+  "debut": "New X-Men #126 (July 2002)",
+  "debut_year": 2001,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Xavier Institute student body",
+    "label": "Xavier Institute"
+   },
+   {
+    "target": "Omega Gang",
+    "label": "Omega Gang"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Skybolt"
+  ],
+  "real_name": "Vincent \"Vin\" Stewart",
+  "creators": [
+   "Grant Morrison",
+   "Frank Quitely"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Ricochet_(comics)": {
+  "has_infobox": true,
+  "debut": "Slingers #0 (December 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "Slingers (Marvel Comics)",
+    "label": "Slingers"
+   },
+   {
+    "target": "Loners (comics)",
+    "label": "Loners"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Jonathan \"Johnny\" Gallo",
+  "creators": [
+   "Joseph Harris",
+   "Adam Pollina"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Rikki_Barnes": {
+  "has_infobox": true,
+  "debut": "Heroes Reborn #½ (September 1996)",
+  "debut_year": 1996,
+  "teams": [
+   {
+    "target": "Young Allies (Marvel Comics)",
+    "label": "Young Allies (Counter-Earth)"
+   },
+   {
+    "target": "Young Allies (Marvel Comics)",
+    "label": "Young Allies (Heroic Age)"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Captain America",
+    "label": "Captain America"
+   }
+  ],
+  "aliases": [
+   "Bucky",
+   "Nomad",
+   "Rikki Baines",
+   "Becky Barnes"
+  ],
+  "real_name": "Rebecca Barnes",
+  "creators": [
+   "Jeph Loeb",
+   "Rob Liefeld"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Robbie_Baldwin": {
+  "has_infobox": true,
+  "debut": "'As Speedball:'<br>The Amazing Spider-Man Annual #22<br>(January 1988)<br>'As Penance:'<br>Civil War: Front Line #10<br>(January 2007)",
+  "debut_year": 1988,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Damage Control (comics)",
+    "label": "Damage Control"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Shadow Initiative",
+    "label": "Shadow Initiative"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Speedball",
+   "Penance",
+   "Masked Marvel"
+  ],
+  "real_name": "Robert \"Robbie\" Baldwin",
+  "creators": [
+   "Speedball:",
+   "Steve Ditko",
+   "Tom DeFalco",
+   "Penance:",
+   "Paul Jenkins",
+   "Steve Lieber"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Rocket_Raccoon": {
+  "has_infobox": true,
+  "debut": "Marvel Preview #7<br/>(July 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Nova Corps",
+    "label": "Nova Corps"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Groot",
+    "label": "Groot"
+   }
+  ],
+  "aliases": [
+   "Rocky Raccoon",
+   "Ranger Rocket"
+  ],
+  "real_name": "",
+  "creators": [
+   "Bill Mantlo",
+   "Keith Giffen"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Rockman_(character)": {
+  "has_infobox": true,
+  "debut": "U.S.A. Comics No. 1 (Aug. 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "The Twelve (comics)",
+    "label": "The Twelve"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Daniel Rose",
+  "creators": [
+   "Charles Nicholas",
+   "Basil Wolverton"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Rockslide_(character)": {
+  "has_infobox": true,
+  "debut": "New Mutants (vol. 2) #3 (September 2003)",
+  "debut_year": 2003,
+  "teams": [
+   {
+    "target": "Hellions (Marvel Comics)",
+    "label": "Hellions training squad"
+   },
+   {
+    "target": "New X-Men (2004 series)",
+    "label": "New X-Men"
+   },
+   {
+    "target": "X-Mansion",
+    "label": "Xavier Institute"
+   },
+   {
+    "target": "Young X-Men",
+    "label": "Young X-Men"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Santo Vaccarro",
+  "creators": [
+   "Nunzio DeFilippis",
+   "Christina Weir",
+   "Carlo Barberi"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Rom_the_Space_Knight": {
+  "has_infobox": true,
+  "debut": "Rom #1 (December 1979)",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": null,
+    "label": "Spaceknights"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Rom of Galador/Artour",
+  "creators": [
+   "Bing McCoy",
+   "Bill Mantlo",
+   "Sal Buscema"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Ronin_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "New Avengers #11",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": true,
+  "villain": false
+ },
+ "Ruby_Summers": {
+  "has_infobox": true,
+  "debut": "X-Factor: Layla Miller #1 <br>(Aug. 2008)",
+  "debut_year": 2008,
+  "teams": [
+   {
+    "target": null,
+    "label": "Summers Rebellion"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Ruby Summers",
+  "creators": [
+   "Peter David",
+   "Valentine De Landro"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Rusty_Collins": {
+  "has_infobox": true,
+  "debut": "X-Factor #1 (February 1986)",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "Acolytes (comics)",
+    "label": "Acolytes"
+   },
+   {
+    "target": "Mutant Liberation Front",
+    "label": "Mutant Liberation Front"
+   },
+   {
+    "target": "New Mutants",
+    "label": "New Mutants"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Terminators"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "United States Navy",
+    "label": "United States Navy"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Firefist"
+  ],
+  "real_name": "Russell \"Rusty\" Collins",
+  "creators": [
+   "Bob Layton",
+   "Jackson Guice"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Sabra_(character)": {
+  "has_infobox": true,
+  "debut": "'(Minor)'<br />The Incredible Hulk #250<br />(August 1980)<br />'(Full)'<br />The Incredible Hulk #256<br />(February 1981)",
+  "debut_year": 1980,
+  "teams": [
+   {
+    "target": "X-Corporation",
+    "label": "X-Corporation"
+   },
+   {
+    "target": "Mossad",
+    "label": "Mossad"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Ruth Bat-Seraph",
+  "creators": [
+   "Bill Mantlo",
+   "Sal Buscema"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Satana_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Vampire Tales #2 (October 1973)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": null,
+    "label": "The Avengers of the Supernatural"
+   },
+   {
+    "target": "Nick Fury's Howling Commandos",
+    "label": "Nick Fury's Howling Commandos"
+   },
+   {
+    "target": "Legion of Monsters",
+    "label": "Legion of Monsters"
+   },
+   {
+    "target": "Masters of Evil",
+    "label": "Masters of Evil"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Witches (Marvel Comics)",
+    "label": "Witches"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Devil's Daughter",
+   "Judith Camber",
+   "Melissa Ramos"
+  ],
+  "real_name": "Satana Hellstrom",
+  "creators": [
+   "Roy Thomas",
+   "John Romita Sr."
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Scaredycat": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Scarlet_Scarab": {
+  "has_infobox": true,
+  "debut": "{{ubl|'First':|The Invaders #23 (December 1977)|'Second':|The Mighty Thor #326 (December 1982)|'Third':|\"The Goldfish Problem\"|Moon Knight (March 2022)}}",
+  "debut_year": 1977,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "{{ubl|'First':|Abdul Faoul|'Second':|Mehemet Faoul|'Third':|Layla El-Faouly}}",
+  "creators": [
+   "First:",
+   "Roy Thomas",
+   "Archie Goodwin",
+   "Frank Robbins",
+   "Second:",
+   "Doug Moench",
+   "Alan Kupperberg",
+   "Third:",
+   "Jeremy Slater",
+   "Mohamed Diab"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Scarlet_Spider": {
+  "has_infobox": true,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": true,
+  "villain": true
+ },
+ "Scarlet_Witch": {
+  "has_infobox": true,
+  "debut": "The X-Men #4 (March 1964)",
+  "debut_year": 1964,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Brotherhood of Mutants",
+    "label": "Brotherhood of Mutants"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Force Works",
+    "label": "Force Works"
+   },
+   {
+    "target": "Lady Liberators",
+    "label": "Lady Liberators"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Quicksilver (Marvel Comics)",
+    "label": "Quicksilver"
+   },
+   {
+    "target": "Vision (Marvel Comics)",
+    "label": "Vision"
+   }
+  ],
+  "aliases": [
+   "Scarlet Witch",
+   "Wanda Frank",
+   "Queen of Chaos",
+   "Empress of Magic"
+  ],
+  "real_name": "",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Scatterbrain_(Morituri)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Scorpio_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "(as Jake Fury): Strange Tales #159 (August 1967)<br />(as Scorpio): Nick Fury, Agent of S.H.I.E.L.D. #1 (June 1968)",
+  "debut_year": 1967,
+  "teams": [
+   {
+    "target": "Zodiac (comics)",
+    "label": "Zodiac"
+   },
+   {
+    "target": null,
+    "label": "Great Wheel"
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Nick Fury"
+  ],
+  "real_name": "Jacob Fury",
+  "creators": [
+   "Jim Steranko"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Sean_and_Chris": {
+  "has_infobox": true,
+  "debut": "NEW-GEN #1 (May 2010)",
+  "debut_year": 2010,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Sean Daniels <br> Chris Daniels",
+  "creators": [
+   "J.D. Matonti",
+   "Chris Matonti",
+   "Julia Coppola"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Sentry_(Robert_Reynolds)": {
+  "has_infobox": true,
+  "debut": "The Sentry #1 (2000)",
+  "debut_year": 2000,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Dark Avengers",
+    "label": "Dark Avengers"
+   },
+   {
+    "target": "Horsemen of Apocalypse",
+    "label": "Horsemen of Death"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "{{collapsible list",
+   "Golden Guardian of Good",
+   "Golden Man",
+   "Golden Boy",
+   "The Void",
+   "Golden One",
+   "World Breaker",
+   "Revenant Prime"
+  ],
+  "real_name": "Robert \"Bob\" Reynolds",
+  "creators": [
+   "Paul Jenkins",
+   "Jae Lee",
+   "Rick Veitch"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Shamrock_(comics)": {
+  "has_infobox": true,
+  "debut": "Marvel Super Hero Contest of Champions #1 (Jun 1982)",
+  "debut_year": 1982,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Molly Fitzgerald",
+  "creators": [
+   "Mark Gruenwald"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Shang-Chi": {
+  "has_infobox": true,
+  "debut": "Special Marvel Edition #15 (December 1973)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Avengers Assemble (comics)",
+    "label": "Avengers Emergency Response Squad"
+   },
+   {
+    "target": "Agents of Atlas",
+    "label": "Agents of Atlas"
+   },
+   {
+    "target": "Five Weapons Society",
+    "label": "Five Weapons Society"
+   },
+   {
+    "target": "Secret Intelligence Service",
+    "label": "MI6"
+   },
+   {
+    "target": "Marvel Knights",
+    "label": "Marvel Knights"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Clive Reston",
+    "label": "Clive Reston"
+   },
+   {
+    "target": "Black Jack Tarr",
+    "label": "Black Jack Tarr"
+   },
+   {
+    "target": "Leiko Wu",
+    "label": "Leiko Wu"
+   },
+   {
+    "target": "Iron Fist (character)",
+    "label": "Iron Fist"
+   },
+   {
+    "target": "Lin Lie",
+    "label": "Lin Lie"
+   }
+  ],
+  "aliases": [
+   "Master of Kung Fu"
+  ],
+  "real_name": "",
+  "creators": [
+   "Steve Englehart",
+   "Jim Starlin"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Shatterstar": {
+  "has_infobox": true,
+  "debut": "The New Mutants #99 (March 1991)",
+  "debut_year": 1991,
+  "teams": [
+   {
+    "target": null,
+    "label": "The Cadre Alliance"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   },
+   {
+    "target": "New Mutants",
+    "label": "New Mutants"
+   },
+   {
+    "target": "X-Factor Investigations",
+    "label": "X-Factor Investigations"
+   },
+   {
+    "target": null,
+    "label": "Knights of X"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Benjamin Russell"
+  ],
+  "real_name": "Gaveedra-Seven",
+  "creators": [
+   "Fabian Nicieza",
+   "Rob Liefeld"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "She-Hulk": {
+  "has_infobox": true,
+  "debut": "The Savage She-Hulk #1 (November 1979)",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": null,
+    "label": "Ancient Order of the Shield"
+   },
+   {
+    "target": "A-Force",
+    "label": "A-Force"
+   },
+   {
+    "target": "The Last Defenders",
+    "label": "Defenders"
+   },
+   {
+    "target": "Fantastic Force",
+    "label": "Fantastic Force"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": null,
+    "label": "[[#Fearsome Four|Fearsome Four]]"
+   },
+   {
+    "target": "Future Foundation",
+    "label": "Future Foundation"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Hulkbusters",
+    "label": "Hulkbusters"
+   },
+   {
+    "target": "Fifty State Initiative",
+    "label": "The Initiative"
+   },
+   {
+    "target": "Lady Liberators",
+    "label": "Lady Liberators"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": null,
+    "label": "Seven Brides Of Set"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Hulk",
+    "label": "Hulk"
+   }
+  ],
+  "aliases": [
+   "She-Hulk",
+   "Sensational She-Hulk",
+   "Savage She-Hulk",
+   "Agent Walters",
+   "Jen"
+  ],
+  "real_name": "Jennifer Susan Walters{{efn|Her middle name was revealed to be Sue in 1984's The Avengers Annual #13. In Heralds (2010) #1, Emma Frost refers to her as \"Jennifer Susan Walters\".}}",
+  "creators": [
+   "Stan Lee",
+   "John Buscema"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "She-Hulk_(Lyra)": {
+  "has_infobox": true,
+  "debut": "Hulk: Raging Thunder #1<br>(August 2008)",
+  "debut_year": 2008,
+  "teams": [
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": null,
+    "label": "The Sisterhood"
+   },
+   {
+    "target": "Frightful Four",
+    "label": "Frightful Four"
+   },
+   {
+    "target": "A.R.M.O.R.",
+    "label": "A.R.M.O.R."
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Savage She-Hulk",
+   "Lyra Walters",
+   "She-Hulk"
+  ],
+  "real_name": "Lyra",
+  "creators": [
+   "Jeff Parker",
+   "Mitch Breitweiser"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Shear_(character)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Shuri_(character)": {
+  "has_infobox": true,
+  "debut": "'As Shuri:'<br>Black Panther #2 (May 2005)<br>'As Black Panther:'<br>Black Panther #1 (April 2009)",
+  "debut_year": 2005,
+  "teams": [],
+  "partners": [
+   {
+    "target": "Black Panther (character)",
+    "label": "T'Challa"
+   }
+  ],
+  "aliases": [
+   "Black Panther",
+   "Aja-Adanna",
+   "Princess",
+   "Griot"
+  ],
+  "real_name": "Shuri",
+  "creators": [
+   "Reginald Hudlin",
+   "John Romita Jr."
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Silencer_(comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Silhouette_(comics)": {
+  "has_infobox": true,
+  "debut": "The New Warriors (vol. 1) #2 (August 1990)",
+  "debut_year": 1990,
+  "teams": [
+   {
+    "target": "Civil War (comics)",
+    "label": "Secret Avengers (Civil War)"
+   },
+   {
+    "target": "Folding Circle",
+    "label": "Folding Circle"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": null,
+    "label": "Concrete Dragons"
+   },
+   {
+    "target": null,
+    "label": "The Concrete Carrion Gang"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Silhouette Chord (Silhouette is the English translation of her Cambodian name Roubpheap Sramol)",
+  "creators": [
+   "Fabian Nicieza",
+   "Mark Bagley"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Silk_(character)": {
+  "has_infobox": true,
+  "debut": "'Cameo appearance:'<br />The Amazing Spider-Man #1 (April 2014)<br />'Full appearance:'<br />The Amazing Spider-Man #4 (July 2014)",
+  "debut_year": 2014,
+  "teams": [
+   {
+    "target": null,
+    "label": "Protectors"
+   },
+   {
+    "target": "Spider-Verse",
+    "label": "Spider-Army / Web-Warriors"
+   },
+   {
+    "target": "Agents of Atlas",
+    "label": "Agents of Atlas"
+   },
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Spider-Man",
+    "label": "Peter Parker / Spider-Man"
+   }
+  ],
+  "aliases": [
+   "Silk",
+   "Silkworm",
+   "Spider-Woman",
+   "Spider-Girl",
+   "Spider-Bride",
+   "Spectacular Spinning Jenny",
+   "Velvet Weaver"
+  ],
+  "real_name": "Cindy Moon",
+  "creators": [
+   "Dan Slott",
+   "Humberto Ramos"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Skull_the_Slayer": {
+  "has_infobox": true,
+  "debut": "Skull the Slayer #1 (August 1975)",
+  "debut_year": 1975,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Blazing Skull"
+  ],
+  "real_name": "James Patrick \"Jim\" Scully",
+  "creators": [
+   "Marv Wolfman",
+   "Steve Gan"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Snapdragon_(Morituri)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Solarman": {
+  "has_infobox": true,
+  "debut": "'Pendulum Press:'<br />Solarman #1: The Beginning (1979)<br />'Marvel Comics:'<br />Solarman #1 (January 1989)<br />'Scout Comics':<br>Solarman #1 (July 2016)",
+  "debut_year": 1979,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Davos<br>Benjamin Tucker",
+  "creators": [
+   "David Oliphant",
+   "Deborah Kalman"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Solo_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Web of Spider-Man #19 (October 1986)",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "Six Pack (comics)",
+    "label": "Six Pack"
+   },
+   {
+    "target": null,
+    "label": "Omega Strike"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Mercs for Money",
+    "label": "Mercs for Money"
+   },
+   {
+    "target": "Force Works",
+    "label": "Force Works"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "James Bourne",
+  "creators": [
+   "David Michelinie",
+   "Marc Silvestri"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Solomon_Kane_(comics)": {
+  "has_infobox": true,
+  "debut": "Monsters Unleashed #1",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Robert E. Howard"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Speed_(character)": {
+  "has_infobox": true,
+  "debut": "'As Thomas Maximoff:'<br>The Vision and the Scarlet Witch #12 (September 1986)<br>'As Thomas Shepherd:'<br>Young Avengers #10 (March 2006)",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "Champions (2016 team)",
+    "label": "Champions"
+   },
+   {
+    "target": "Young Avengers",
+    "label": "Young Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Wiccan (character)",
+    "label": "Wiccan"
+   },
+   {
+    "target": "List of Marvel Comics characters: M",
+    "label": "M'Kraan"
+   }
+  ],
+  "aliases": [
+   "Tommy Maximoff",
+   "Patriot"
+  ],
+  "real_name": "Thomas \"Tommy\" Shepherd",
+  "creators": [
+   "Thomas Maximoff:",
+   "Steve Englehart",
+   "Richard Howell",
+   "Thomas Shepherd:",
+   "Allan Heinberg",
+   "Jim Cheung"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Spider-Bitch_(Ashley_Barton)": {
+  "has_infobox": true,
+  "debut": "{{ubl|'As Ashley:'|Wolverine #67 (September 2008)|'As Spider-Bitch:'|Wolverine #68 (October 2008)}}",
+  "debut_year": 2008,
+  "teams": [
+   {
+    "target": "Spider-Verse",
+    "label": "Spider-Army/Amazing Arachnids/Spider-Force"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Hawkeye (Clint Barton)",
+    "label": "Clint Barton / Hawkeye"
+   },
+   {
+    "target": "Alternative versions of Spider-Man",
+    "label": "Tonya Parker"
+   },
+   {
+    "target": "Ultron",
+    "label": "Ultron 8 (Eight)"
+   },
+   {
+    "target": "Doctor Octopus",
+    "label": "Otto Octavius / Superior Spider-Man"
+   }
+  ],
+  "aliases": [
+   "Spider-Bitch",
+   "Spider-Woman",
+   "Spider-Girl",
+   "Spider-Lady",
+   "Spider-Kingpin",
+   "Kingpin of the Wastelands",
+   "Kingpin of Crime",
+   "Lady Barton",
+   "Ash Barton-Morse",
+   "King Zemo"
+  ],
+  "real_name": "Ashley Parker Barton",
+  "creators": [
+   "Mark Millar",
+   "Steve McNiven"
+  ],
+  "hero": false,
+  "villain": true
+ },
+ "Spider-Girl": {
+  "has_infobox": true,
+  "debut": "What If #7 (November 1977)",
+  "debut_year": 1977,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": true,
+  "villain": true
+ },
+ "Spider-Man": {
+  "has_infobox": true,
+  "debut": "Amazing Fantasy #15<br>(August 1962)",
+  "debut_year": 1962,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Daily Bugle",
+    "label": "Daily Bugle"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "Future Foundation",
+    "label": "Future Foundation"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "Spider-Verse",
+    "label": "Spider-Army / Web-Warriors"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Black Cat (Marvel Comics)",
+    "label": "Black Cat"
+   },
+   {
+    "target": "Miles Morales",
+    "label": "Miles Morales"
+   },
+   {
+    "target": "Silk (character)",
+    "label": "Silk"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Peter Benjamin Parker",
+  "creators": [
+   "Stan Lee",
+   "Steve Ditko"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Spider-Man_(Marvel_Mangaverse)": {
+  "has_infobox": true,
+  "debut": "Marvel Mangaverse: Spider-Man (2002)",
+  "debut_year": 2002,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Peter Parker",
+  "creators": [
+   "Kaare Andrews"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Spider-Man_Noir": {
+  "has_infobox": true,
+  "debut": "Spider-Man: Noir #1 (February 2009)",
+  "debut_year": 2009,
+  "teams": [
+   {
+    "target": "Spider-Verse",
+    "label": "Web Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Peter Benjamin Parker",
+  "creators": [
+   "David Hine",
+   "Fabrice Sapolsky",
+   "Carmine Di Giandomenico",
+   "Marko Djurdjević",
+   "Spider-Man"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Spider-UK": {
+  "has_infobox": true,
+  "debut": "Edge of Spider-Verse #2 (September 2014)",
+  "debut_year": 2014,
+  "teams": [
+   {
+    "target": "Captain Britain Corps",
+    "label": "Captain Britain Corps"
+   },
+   {
+    "target": null,
+    "label": "Web Warriors"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Lady Spider",
+    "label": "Lady Spider"
+   }
+  ],
+  "aliases": [],
+  "real_name": "William \"Billy\" Braddock",
+  "creators": [
+   "Jason Latour",
+   "Robbi Rodriguez"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Spider-Woman": {
+  "has_infobox": true,
+  "debut": "{{ubl|'Jessica Drew:'|Marvel Spotlight #32 (February 1977)|'Julia Carpenter:'|Marvel Super Heroes Secret Wars #6 (October 1984)|'Mattie Franklin:'|The Spectacul",
+  "debut_year": 1977,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Archie Goodwin",
+   "Marie Severin"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Spider-Woman_(Gwen_Stacy)": {
+  "has_infobox": true,
+  "debut": "Edge of Spider-Verse #2 (September 2014)",
+  "debut_year": 2014,
+  "teams": [
+   {
+    "target": "Spider-Verse",
+    "label": "Spider-Army/Web-Warriors"
+   },
+   {
+    "target": "Spider-Society",
+    "label": "Spider-Society"
+   },
+   {
+    "target": "Time Variance Authority",
+    "label": "Time Variance Authority"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Carnage (Mary Jane Watson)",
+    "label": "Mary Jane Watson / Carnage"
+   },
+   {
+    "target": "Kingpin (Matt Murdock)",
+    "label": "Matt Murdock / Kingpin"
+   }
+  ],
+  "aliases": [
+   "Gwenom"
+  ],
+  "real_name": "Gwendolyne \"Gwen\" Stacy",
+  "creators": [
+   "Jason Latour",
+   "Robbi Rodriguez",
+   "Spider-Man"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Spider-Woman_(Jessica_Drew)": {
+  "has_infobox": true,
+  "debut": "Marvel Spotlight #32 (February 1977)",
+  "debut_year": 1977,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Daughters of Liberty (comics)",
+    "label": "Daughters of Liberty"
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   },
+   {
+    "target": "Lady Liberators",
+    "label": "Lady Liberators"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Strikeforce (comics)",
+    "label": "Strikeforce"
+   },
+   {
+    "target": "S.W.O.R.D.",
+    "label": "S.W.O.R.D."
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Spider-Verse",
+    "label": "Spider-Army/Web-Warriors"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Carol Danvers",
+    "label": "Captain Marvel"
+   },
+   {
+    "target": "Porcupine (character)",
+    "label": "Porcupine (Roger Gocking)"
+   }
+  ],
+  "aliases": [
+   "Arachne",
+   "Ariadne Hyde",
+   "Hunter"
+  ],
+  "real_name": "Jessica Miriam Drew",
+  "creators": [
+   "Archie Goodwin",
+   "Marie Severin"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Spitfire_(character)": {
+  "has_infobox": true,
+  "debut": "'As Jacqueline Falsworth:'<br>The Invaders #7 (July 1976)<br>'As Spitfire:'<br>The Invaders #12 (December 1976)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "MI-13 (Marvel Comics)",
+    "label": "MI-13"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   },
+   {
+    "target": "Hellfire Club (comics)",
+    "label": "Hellfire Club"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Lady Jacqueline Falsworth Crichton",
+  "creators": [
+   "Roy Thomas",
+   "Frank Robbins"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Star_Brand": {
+  "has_infobox": true,
+  "debut": "Star Brand #1",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Jim Shooter"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Star-Lord": {
+  "has_infobox": true,
+  "debut": "Marvel Preview #4<br>(January 1976, overall debut)<br>Thanos Vol. 1 #8<br>(March 2004, Earth-616 debut)",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Infinity Watch",
+    "label": "Infinity Watch"
+   },
+   {
+    "target": null,
+    "label": "Ravagers"
+   },
+   {
+    "target": "Annihilation (comics)",
+    "label": "United Front"
+   },
+   {
+    "target": "Nova Corps",
+    "label": "Nova Corps"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Gamora",
+    "label": "Gamora"
+   }
+  ],
+  "aliases": [
+   "Master of the Sun"
+  ],
+  "real_name": "Peter Jason Quill",
+  "creators": [
+   "Steve Englehart",
+   "Steve Gan"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Starhawk_(character)": {
+  "has_infobox": true,
+  "debut": "The Defenders #27 (September 1975) (cameo)<br>The Defenders #28 (October 1975) (full appearance)",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "Guardians of the Galaxy (1969 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "\"One Who Knows\", \"Giver of Light\""
+  ],
+  "real_name": "Stakar of the House of Ogord",
+  "creators": [
+   "Steve Gerber",
+   "Sal Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Starr_the_Slayer": {
+  "has_infobox": true,
+  "debut": "Chamber of Darkness #4 (April 1970)",
+  "debut_year": 1970,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Roy Thomas",
+   "Barry Windsor-Smith"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Steel_Spider": {
+  "has_infobox": true,
+  "debut": "'(As Ollie Osnick)':<br>The Spectacular Spider-Man #72 (Nov 1982)<br>'(As Spider-Kid)':<br>The Amazing Spider-Man #263 (April 1985)<br>'(As Steel Spider)':<br>S",
+  "debut_year": 1982,
+  "teams": [
+   {
+    "target": null,
+    "label": "The Misfits"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Kid Ock, Spider-Kid"
+  ],
+  "real_name": "Oliver \"Ollie\" Osnick",
+  "creators": [
+   "Bill Mantlo",
+   "Ed Hannigan"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Stingray_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "'As Walter Newell':<br>Tales to Astonish #95<br>(September 1967)<br>'As Stingray':<br>Sub-Mariner #19<br>(November 1969)",
+  "debut_year": 1967,
+  "teams": [
+   {
+    "target": "List of Avengers members",
+    "label": "Astonishing Avengers"
+   },
+   {
+    "target": "Mercs for Money",
+    "label": "Mercs for Money"
+   },
+   {
+    "target": "Civil War (comics)",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Fifty State Initiative",
+    "label": "The Initiative"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Point Men",
+    "label": "Point Men"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Namor",
+    "label": "Namor"
+   }
+  ],
+  "aliases": [
+   "Stingray"
+  ],
+  "real_name": "Dr. Walter Newell",
+  "creators": [
+   "Roy Thomas",
+   "Bill Everett"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Storm_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Giant-Size X-Men #1<br>(May 1975)",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "Fantastic Four"
+   },
+   {
+    "target": "X of Swords",
+    "label": "Swordbearers of Krakoa"
+   },
+   {
+    "target": "Great Ring of Arakko",
+    "label": "Great Ring of Arakko"
+   },
+   {
+    "target": null,
+    "label": "Brotherhood of Arakko"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Weather Witch",
+   "White King",
+   "Windrider"
+  ],
+  "real_name": "Ororo Munroe",
+  "creators": [
+   "Len Wein",
+   "Dave Cockrum"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Straw_Man_(comics)": {
+  "has_infobox": true,
+  "debut": "Dead of Night #11 (August 1975)",
+  "debut_year": 1975,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Scarecrow,  Skirra Corvus"
+  ],
+  "real_name": "",
+  "creators": [
+   "Scott Edelman",
+   "Rico Rival"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Super_Rabbit": {
+  "has_infobox": true,
+  "debut": "Comedy Comics #14 (Mar. 1943)",
+  "debut_year": 1943,
+  "teams": [
+   {
+    "target": "Lockjaw and the Pet Avengers",
+    "label": "Pet Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Marvel of the Age"
+  ],
+  "real_name": "Waffles Bunny",
+  "creators": [
+   "Ernie Hart"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Surge_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "New Mutants (vol. 2) #8 (January 2004)",
+  "debut_year": 2004,
+  "teams": [
+   {
+    "target": "New Mutants",
+    "label": "New Mutants training squad"
+   },
+   {
+    "target": "List of X-Men members",
+    "label": "X-Men in training"
+   },
+   {
+    "target": "New X-Men (2004 series)",
+    "label": "New X-Men"
+   },
+   {
+    "target": "X-Mansion",
+    "label": "Xavier Institute"
+   },
+   {
+    "target": "List of Xavier Institute students and staff",
+    "label": "Jean Grey School Students"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Noriko \"Nori\" Ashida",
+  "creators": [
+   "Nunzio DeFilippis",
+   "Christina Weir",
+   "Keron Grant"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Synapse_(character)": {
+  "has_infobox": true,
+  "debut": "Daredevil #377 (July 1998)",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "Emissaries of Evil",
+    "label": "Emissaries of Evil"
+   }
+  ],
+  "partners": [
+   {
+    "target": null,
+    "label": "La Concierge"
+   }
+  ],
+  "aliases": [],
+  "real_name": "Max Mullins",
+  "creators": [
+   "Scott Lobdell",
+   "Tom Morgan"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Tarantula_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "The Amazing Spider-Man #134 (July 1974)",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "Roxxon Energy Corporation",
+    "label": "Brand Corporation"
+   },
+   {
+    "target": null,
+    "label": "Boca Del Rios revolutionist forces"
+   },
+   {
+    "target": null,
+    "label": "Boca Del Rios fascist government"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Tarantula, Taranty, El Tarántula, Mr. Valdez"
+  ],
+  "real_name": "Antonio \"Anton\" Miguel Rodriquez",
+  "creators": [
+   "Gerry Conway",
+   "Ross Andru"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "The_Union_(Marvel)": {
+  "has_infobox": true,
+  "debut": "The Union #1 (2020)<br/>(part of King in Black)",
+  "debut_year": 2020,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [
+   "Paul Grist",
+   "Andrea Di Vito"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "The_Witness_(character)": {
+  "has_infobox": true,
+  "debut": "Mystic Comics #7 (Dec. 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "The Twelve (comics)",
+    "label": "The Twelve"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Judge",
+   "Juror",
+   "Avenger of Evil"
+  ],
+  "real_name": "",
+  "creators": [
+   "Stan Lee"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Thena": {
+  "has_infobox": true,
+  "debut": "'As Minerva:'<br>Red Raven Comics #1<br>(August 1940)<br>'As Thena:'<br>The Eternals #5<br>(November 1976)<br>'As Corona:'<br>New Eternals: Apocalypse Now #1<br",
+  "debut_year": 1940,
+  "teams": [
+   {
+    "target": null,
+    "label": "Eternals"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "Stark International",
+    "label": "Stark International"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Thena Eliot",
+   "Athena",
+   "Zura",
+   "Betty Sue Bialovsky",
+   "Prime Eternal"
+  ],
+  "real_name": "Azura",
+  "creators": [
+   "Martin A. Bursten",
+   "Jack Kirby"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Thin_Man_(character)": {
+  "has_infobox": true,
+  "debut": "Mystic Comics #4, June 1940",
+  "debut_year": 1940,
+  "teams": [
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   },
+   {
+    "target": "Liberty Legion",
+    "label": "Liberty Legion"
+   },
+   {
+    "target": "New Invaders",
+    "label": "New Invaders"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Bruce Dickson",
+  "creators": [
+   "Unknown writer",
+   "Klaus Nordling"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Thor_Girl": {
+  "has_infobox": true,
+  "debut": "Thor vol. 2 #22<br>(April 2000)",
+  "debut_year": 2000,
+  "teams": [
+   {
+    "target": "Fifty State Initiative",
+    "label": "The Initiative"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Designate",
+   "The Supreme",
+   "Thunder Girl",
+   "Thor Girl"
+  ],
+  "real_name": "Tarene",
+  "creators": [
+   "Dan Jurgens",
+   "John Romita Jr."
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Thunderbolt_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "Daredevil #69 (Oct 1970)<br>(as Thunderbolt): Power Man #41",
+  "debut_year": 1970,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "William Carver",
+  "creators": [
+   "Roy Thomas",
+   "Gene Colan",
+   "Syd Shores"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Thunderclap_(comics)": {
+  "has_infobox": true,
+  "debut": "Spider-Man Weekly #607 (October 1984)",
+  "debut_year": 1984,
+  "teams": [
+   {
+    "target": null,
+    "label": "None"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Stanley George Johnson",
+  "creators": [
+   "Mike Collins",
+   "Barry Kitson"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Timeslip_(comics)": {
+  "has_infobox": true,
+  "debut": "New Warriors #59<br/>(May 1995)",
+  "debut_year": 1995,
+  "teams": [
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": null,
+    "label": "C.R.A.D.L.E."
+   },
+   {
+    "target": null,
+    "label": "Secret Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Rina Patel",
+  "creators": [
+   "Evan Skolnick",
+   "Patrick Zircher"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Toro_(character)": {
+  "has_infobox": true,
+  "debut": "Human Torch Comics #2 (Fall 1940)",
+  "debut_year": 1940,
+  "teams": [
+   {
+    "target": "Invaders (comics)",
+    "label": "The Invaders"
+   },
+   {
+    "target": null,
+    "label": "Kid Commandos"
+   },
+   {
+    "target": "Young Allies (Marvel Comics)",
+    "label": "Young Allies"
+   },
+   {
+    "target": "All-Winners Squad",
+    "label": "All-Winners Squad"
+   },
+   {
+    "target": "Legion of the Unliving",
+    "label": "Legion of the Unliving"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Human Torch (android)",
+    "label": "Human Torch"
+   }
+  ],
+  "aliases": [
+   "Human Torch"
+  ],
+  "real_name": "Thomas Raymond",
+  "creators": [
+   "Carl Burgos"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Toxyn": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Turbo_(comics)": {
+  "has_infobox": true,
+  "debut": "'(Musashi)' The New Warriors #28 (October 1992)<br>'(Jeffries)' The New Warriors #33 (March 1993)",
+  "debut_year": 1992,
+  "teams": [
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": "Loners (comics)",
+    "label": "Loners"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   ": Torpedo Sue"
+  ],
+  "real_name": "Michiko \"Mickey\" Musashi<br>Michael Brent \"Mike\" Jeffries",
+  "creators": [
+   "Evan Skolnick",
+   "Dwight Coye",
+   "James Brock"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Two-Gun_Kid": {
+  "has_infobox": true,
+  "debut": "Clay Harder: Two-Gun Kid #1 (March 1948)<br />Matt Hawk: Two-Gun Kid #60 (Nov. 1962)",
+  "debut_year": 1948,
+  "teams": [],
+  "partners": [],
+  "aliases": [
+   "Matt Hawk, Matthew Liebowicz"
+  ],
+  "real_name": "Matthew J. Hawkins",
+  "creators": [
+   "Stan Lee",
+   "Jack Kirby"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Typeface_(character)": {
+  "has_infobox": true,
+  "debut": "Peter Parker: Spider-Man vol. 2 #23 (November 2000)",
+  "debut_year": 2000,
+  "teams": [],
+  "partners": [
+   {
+    "target": null,
+    "label": "Secret Avengers"
+   }
+  ],
+  "aliases": [
+   "Geordie, Captain A-Face, Sesame Street Pete, Shakespeare"
+  ],
+  "real_name": "Gordon Thomas",
+  "creators": [
+   "Paul Jenkins",
+   "Mark Buckingham"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "U.S._Agent": {
+  "has_infobox": true,
+  "debut": "'As Super-Patriot:'<br>Captain America #323<br>(November 1986)<br>'As Captain America:'<br>Captain America #333<br>(September 1987)<br>'As U.S. Agent:'<br>Capta",
+  "debut_year": 1986,
+  "teams": [
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "Omega Flight",
+    "label": "Omega Flight"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "New Invaders"
+   },
+   {
+    "target": null,
+    "label": "S.T.A.R.S."
+   },
+   {
+    "target": "The Jury (comics)",
+    "label": "The Jury"
+   },
+   {
+    "target": "Force Works",
+    "label": "Force Works"
+   },
+   {
+    "target": "Secret Defenders",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   },
+   {
+    "target": "Dark Avengers",
+    "label": "Dark Avengers"
+   },
+   {
+    "target": "Commission on Superhuman Activities",
+    "label": "Commission on Superhuman Activities"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "List of Avengers members",
+    "label": "Astonishing Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Battlestar (character)",
+    "label": "Battlestar"
+   }
+  ],
+  "aliases": [
+   "Jack Daniels",
+   "Super-Patriot",
+   "Captain America"
+  ],
+  "real_name": "John F. Walker",
+  "creators": [
+   "Mark Gruenwald",
+   "Paul Neary"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Ulysses_Bloodstone": {
+  "has_infobox": true,
+  "debut": "Marvel Presents #1: Dweller From the Depths! (October 1975), as Ulysses Bloodstone",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "Monster Hunters",
+    "label": "Monster Hunters"
+   },
+   {
+    "target": null,
+    "label": "Fury's Black Ops Initiative"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Frank",
+   "Ahab",
+   "Captain Ahab",
+   "Red Stone Kid",
+   "Redstone Kid",
+   "Major Bloodstone"
+  ],
+  "real_name": "",
+  "creators": [
+   "John Warner",
+   "Mike Vosburg",
+   "Len Wein",
+   "Pat Boyette"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Union_Jack_(Joseph_Chapman)": {
+  "has_infobox": true,
+  "debut": "Captain America #253 (January 1981)<br>The Union #1<br>(December 2021)",
+  "debut_year": 1981,
+  "teams": [
+   {
+    "target": "Knights of Pendragon",
+    "label": "Knights of Pendragon"
+   },
+   {
+    "target": "New Invaders",
+    "label": "New Invaders"
+   },
+   {
+    "target": "MI5",
+    "label": "MI5"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   },
+   {
+    "target": "MI-13 (comics)",
+    "label": "MI-13"
+   },
+   {
+    "target": "The Union (Marvel Team)",
+    "label": "The Union"
+   },
+   {
+    "target": null,
+    "label": "Union Jack is the current leader of The Union."
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Joseph \"Joe\" Chapman",
+  "creators": [
+   "Roger Stern",
+   "John Byrne"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Union_Jack_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "'(James)'<br>The Invaders #7 (July 1976)<br>'(Brian)'<br><small>'(as Destroyer)'</small><br>The Invaders #18 (July 1977)<br><small>'(as Union Jack)'</small><br>",
+  "debut_year": 1976,
+  "teams": [
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   },
+   {
+    "target": "British Army",
+    "label": "British Army"
+   },
+   {
+    "target": "Freedom's Five",
+    "label": "Freedom's Five"
+   },
+   {
+    "target": null,
+    "label": "V-Battalion"
+   },
+   {
+    "target": "The Union (Marvel Team)",
+    "label": "The Union"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "The Mighty Destroyer"
+  ],
+  "real_name": "-Lord James Falsworth<br>-Brian Falsworth<br>-Joseph Chapman",
+  "creators": [
+   "Roy Thomas",
+   "Frank Robbins"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Ursa_Major_(character)": {
+  "has_infobox": true,
+  "debut": "The Incredible Hulk (vol. 2) #258 (April 1981)",
+  "debut_year": 1981,
+  "teams": [
+   {
+    "target": "Winter Guard",
+    "label": "Winter Guard"
+   },
+   {
+    "target": "Soviet Super-Soldiers",
+    "label": "Soviet Super-Soldiers"
+   },
+   {
+    "target": null,
+    "label": "Siberforce"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Большая Медведица , Major Ursus"
+  ],
+  "real_name": "Mikhail Uriokovitch Ursus",
+  "creators": [
+   "Bill Mantlo",
+   "Sal Buscema"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Vance_Astrovik": {
+  "has_infobox": true,
+  "debut": "Giant-Size Defenders #5 (July 1975)",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "Counter Force (Marvel Comics)",
+    "label": "Counter Force"
+   },
+   {
+    "target": "Avengers: The Initiative",
+    "label": "The Initiative"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "Unlimited Class Wrestling Federation",
+    "label": "Unlimited Class Wrestling Federation"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": null,
+    "label": "C.R.A.D.L.E."
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Vance Astrovik",
+  "creators": [
+   "Don Heck",
+   "Gerry Conway"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Venom_(character)": {
+  "has_infobox": true,
+  "debut": "{{Plainlist|\n* 'As \"The Alien Costume\":'\n* The Amazing Spider-Man #252 (May 1984)\n* 'As Venom:'\n* {{small|'Cameo appearance:'}} The Amazing Spider-Man #299 (Apr",
+  "debut_year": 1984,
+  "teams": [
+   {
+    "target": "Sinister Six",
+    "label": "Sinister Six"
+   },
+   {
+    "target": "Dark Avengers",
+    "label": "Dark Avengers"
+   },
+   {
+    "target": "Weapon Plus",
+    "label": "Project Rebirth"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Guardians of the Galaxy (2008 team)",
+    "label": "Guardians of the Galaxy"
+   },
+   {
+    "target": "New Warriors",
+    "label": "New Warriors"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": null,
+    "label": "Agents of Cosmos"
+   },
+   {
+    "target": "Venomverse",
+    "label": "Venom-Army"
+   },
+   {
+    "target": "X-Men Blue",
+    "label": "X-Men Blue"
+   },
+   {
+    "target": null,
+    "label": "Symbiote Imperium"
+   },
+   {
+    "target": "Kree",
+    "label": "Kree Empire"
+   },
+   {
+    "target": "Savage Avengers",
+    "label": "Savage Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Spider-Man"
+  ],
+  "real_name": "Various hosts",
+  "creators": [
+   "\"The Alien Costume\":",
+   "Randy Schueller",
+   "Roger Stern",
+   "Tom DeFalco",
+   "Mike Zeck",
+   "Rick Leonardi",
+   "Ron Frenz",
+   "Venom:",
+   "David Michelinie",
+   "Todd McFarlane"
+  ],
+  "hero": false,
+  "villain": true
+ },
+ "Vindicator_(comics)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "Vulcan_(Marvel_Comics)": {
+  "has_infobox": true,
+  "debut": "X-Men: Deadly Genesis #1 (January 2006)",
+  "debut_year": 2006,
+  "teams": [
+   {
+    "target": "Shi'ar",
+    "label": "Shi'ar Imperium"
+   },
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Emperor Vulcan"
+  ],
+  "real_name": "Gabriel Summers",
+  "creators": [
+   "Ed Brubaker",
+   "Trevor Hairsine"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Vyking": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "War_Machine": {
+  "has_infobox": true,
+  "debut": "{{ubl|'James' \"'Rhodey'\" 'Rhodes':|Iron Man #118 (January 1979)|'As Iron Man':|Iron Man #169 (April 1983)|'As War Machine':|Iron Man #291 (April 1993)|'As Iron ",
+  "debut_year": 1979,
+  "teams": [
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "The Crew (comics)",
+    "label": "The Crew"
+   },
+   {
+    "target": "Force Works",
+    "label": "Force Works"
+   },
+   {
+    "target": "Avengers: The Initiative",
+    "label": "Initiative"
+   },
+   {
+    "target": "Iron Legion",
+    "label": "Iron Legion"
+   },
+   {
+    "target": "Office of National Emergency",
+    "label": "Office of National Emergency"
+   },
+   {
+    "target": "Secret Avengers",
+    "label": "Secret Avengers"
+   },
+   {
+    "target": "Secret Defenders",
+    "label": "Secret Defenders"
+   },
+   {
+    "target": "Stark Industries",
+    "label": "Stark Enterprises"
+   },
+   {
+    "target": "United States Department of Defense",
+    "label": "United States Department of Defense"
+   },
+   {
+    "target": "United States Marine Corps",
+    "label": "United States Marine Corps"
+   },
+   {
+    "target": "West Coast Avengers",
+    "label": "West Coast Avengers"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Iron Man",
+    "label": "Iron Man"
+   }
+  ],
+  "aliases": [
+   "Iron Man",
+   "Iron Patriot",
+   "Commander Rhodes",
+   "Hulk Machine",
+   "Iron Man 2.0",
+   "Rhodey",
+   "Shellshock",
+   "The Pilot",
+   "Kellen Focht"
+  ],
+  "real_name": "Col. James Rupert Rhodes",
+  "creators": [
+   "David Michelinie",
+   "John Byrne",
+   "Bob Layton"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Werewolf_by_Night": {
+  "has_infobox": true,
+  "debut": "Marvel Spotlight #2<br />(February 1972)",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": "Legion of Monsters",
+    "label": "Legion of Monsters"
+   },
+   {
+    "target": "Midnight Sons",
+    "label": "Midnight Sons"
+   },
+   {
+    "target": "Night Shift (comics)",
+    "label": "Night Shift"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Jack Russell (born Jacob Russoff)",
+  "creators": [
+   "Roy Thomas",
+   "Jean Thomas",
+   "Gerry Conway",
+   "Mike Ploog"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "White_Tiger_(Heroes_for_Hire)": {
+  "has_infobox": false,
+  "debut": "",
+  "debut_year": null,
+  "teams": [],
+  "partners": [],
+  "aliases": [],
+  "real_name": "",
+  "creators": [],
+  "hero": false,
+  "villain": false
+ },
+ "White_Tiger_(comics)": {
+  "has_infobox": true,
+  "debut": "'(Hector Ayala)'<br />Deadly Hands of Kung Fu #19<br />(December 1975)<br />'(Bengal tigress)'<br />Heroes for Hire #1 (July 1997)<br />'(Kevin Cole)'<br />Blac",
+  "debut_year": 1975,
+  "teams": [
+   {
+    "target": "Sons of the Tiger",
+    "label": "Sons of the Tiger"
+   },
+   {
+    "target": "Defenders (comics)",
+    "label": "Defenders"
+   },
+   {
+    "target": "Avengers Academy",
+    "label": "Avengers Academy"
+   },
+   {
+    "target": "Heroes for Hire",
+    "label": "Heroes for Hire"
+   },
+   {
+    "target": "The Mighty Avengers",
+    "label": "Mighty Avengers"
+   },
+   {
+    "target": "New Avengers",
+    "label": "New Avengers"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "El Tigre Blanco"
+  ],
+  "real_name": "Hector Ayala<br />Kasper Cole<br />Angela del Toro<br />Ava Ayala",
+  "creators": [
+   "Bill Mantlo",
+   "George Pérez"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Whizzer_(Robert_Frank)": {
+  "has_infobox": true,
+  "debut": "USA Comics #1 (Aug. 1941)",
+  "debut_year": 1941,
+  "teams": [
+   {
+    "target": "Liberty Legion",
+    "label": "Liberty Legion"
+   },
+   {
+    "target": "Invaders (comics)",
+    "label": "Invaders"
+   },
+   {
+    "target": "All-Winners Squad",
+    "label": "All-Winners Squad"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Robert L. Frank",
+  "creators": [
+   "Al Avison"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Wild_Child_(character)": {
+  "has_infobox": true,
+  "debut": "Alpha Flight #1 (Aug 1983) (cameo)<br>(full introduction) Alpha Flight #11",
+  "debut_year": 1983,
+  "teams": [
+   {
+    "target": "Weapon X",
+    "label": "Weapon X"
+   },
+   {
+    "target": "Alpha Flight",
+    "label": "Alpha Flight"
+   },
+   {
+    "target": "X-Factor (comics)",
+    "label": "X-Factor"
+   },
+   {
+    "target": "Omega Flight",
+    "label": "Omega Flight"
+   },
+   {
+    "target": "Gamma Flight",
+    "label": "Gamma Flight"
+   },
+   {
+    "target": "Hellions (Marvel Comics)",
+    "label": "Hellions"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Weapon Omega",
+   "Wildheart"
+  ],
+  "real_name": "Kyle Gibney",
+  "creators": [
+   "John Byrne"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Will_o'_the_Wisp_(comics)": {
+  "has_infobox": true,
+  "debut": "The Amazing Spider-Man #167 (April 1977)",
+  "debut_year": 1977,
+  "teams": [
+   {
+    "target": "Roxxon Energy Corporation",
+    "label": "Roxxon Energy Corporation"
+   },
+   {
+    "target": "The Outlaws (comics)",
+    "label": "The Outlaws"
+   }
+  ],
+  "partners": [
+   {
+    "target": "Jonas Harrow",
+    "label": "Jonas Harrow"
+   },
+   {
+    "target": "Scarecrow (Marvel Comics)",
+    "label": "Scarecrow"
+   },
+   {
+    "target": "Molten Man",
+    "label": "Molten Man"
+   }
+  ],
+  "aliases": [
+   "The Wisp"
+  ],
+  "real_name": "Jackson Arvad",
+  "creators": [
+   "Len Wein",
+   "Ross Andru"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "William_Burnside_(character)": {
+  "has_infobox": true,
+  "debut": "Captain America #153 (Sept. 1972). (Captain America stories from Young Men #24 (Dec. 1953) through to 1955 retroactively ascribed to the character)",
+  "debut_year": 1972,
+  "teams": [
+   {
+    "target": "Federal government of the United States",
+    "label": "United States Government"
+   },
+   {
+    "target": "National Force",
+    "label": "National Force"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Captain America"
+  ],
+  "real_name": "William Burnside, PhD.; legally changed to Steven \"Steve\" Rogers",
+  "creators": [
+   "As Captain America:",
+   "Steve Englehart",
+   "Sal Buscema",
+   "As The Grand Director:",
+   "Roger McKenzie",
+   "Jim Shooter"
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Wolverine_(Ultimate_Marvel_character)": {
+  "has_infobox": true,
+  "debut": "Ultimate X-Men #1 (February 2001)",
+  "debut_year": 2001,
+  "teams": [
+   {
+    "target": "Brotherhood of Mutants",
+    "label": "Brotherhood of Mutant Supremacy"
+   },
+   {
+    "target": "X-Men",
+    "label": "Ultimate X-Men"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Logan",
+   "Cable",
+   "Mutant X",
+   "Mutant 0",
+   "Stryfe",
+   "Weapon X"
+  ],
+  "real_name": "James \"Lucky Jim\" Howlett",
+  "creators": [
+   "Mark Millar",
+   "Adam Kubert",
+   "(Based on",
+   "Wolverine",
+   "Roy Thomas",
+   "Len Wein",
+   "John Romita Sr."
+  ],
+  "hero": false,
+  "villain": false
+ },
+ "Wolverine_(character)": {
+  "has_infobox": true,
+  "debut": "The Incredible Hulk #180 (October 1974)",
+  "debut_year": 1974,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Avengers (comics)",
+    "label": "Avengers"
+   },
+   {
+    "target": "X-Force",
+    "label": "X-Force"
+   },
+   {
+    "target": "Team X (comics)",
+    "label": "Team X"
+   },
+   {
+    "target": "Savage Avengers",
+    "label": "Savage Avengers"
+   },
+   {
+    "target": "Alpha Flight",
+    "label": "Alpha Flight"
+   },
+   {
+    "target": "Canadian Army",
+    "label": "Canadian Army"
+   },
+   {
+    "target": "Fantastic Four",
+    "label": "New Fantastic Four"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Weapon X"
+  ],
+  "real_name": "James \"Logan\" Howlett",
+  "creators": [
+   "Len Wein",
+   "John Romita Sr.",
+   "Herb Trimpe"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Xorn": {
+  "has_infobox": true,
+  "debut": "New X-Men Annual 2001 (September 2001)",
+  "debut_year": 2001,
+  "teams": [
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   },
+   {
+    "target": "Brotherhood of Mutants",
+    "label": "Brotherhood of Mutants"
+   },
+   {
+    "target": "X-Mansion",
+    "label": "Xavier Institute"
+   },
+   {
+    "target": "X-Men",
+    "label": "X-Men"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Magneto"
+  ],
+  "real_name": "Kuan-Yin Xorn<br/>Shen Xorn",
+  "creators": [
+   "Grant Morrison",
+   "Frank Quitely"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Yelena_Belova": {
+  "has_infobox": true,
+  "debut": "{{ubl|'Design:'| Marvel Knights: Wave 2 Sketchbook #1 (January 1998)|'Character:'|Inhumans #5 (January 1999)}}",
+  "debut_year": 1998,
+  "teams": [
+   {
+    "target": "Russian Federation",
+    "label": "Russian Federation"
+   },
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Hydra (comics)",
+    "label": "Hydra"
+   },
+   {
+    "target": "Thunderbolts (comics)",
+    "label": "Thunderbolts"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Black Widow",
+   "Super-Adaptoid",
+   "White Widow"
+  ],
+  "real_name": "",
+  "creators": [
+   "Devin Grayson",
+   "J.G. Jones",
+   "Paul Jenkins",
+   "Jae Lee"
+  ],
+  "hero": true,
+  "villain": true
+ },
+ "Yo-Yo_Rodriguez": {
+  "has_infobox": true,
+  "debut": "The Mighty Avengers #13<br>(July 2008)",
+  "debut_year": 2008,
+  "teams": [
+   {
+    "target": "S.H.I.E.L.D.",
+    "label": "S.H.I.E.L.D."
+   },
+   {
+    "target": "Secret Warriors (Team White)",
+    "label": "Secret Warriors"
+   }
+  ],
+  "partners": [],
+  "aliases": [
+   "Slingshot"
+  ],
+  "real_name": "",
+  "creators": [
+   "Brian Michael Bendis",
+   "Alex Maleev"
+  ],
+  "hero": true,
+  "villain": false
+ },
+ "Zombie_(comics)": {
+  "has_infobox": true,
+  "debut": "Tales of the Zombie #1 (August 1973)<br/>Menace #5 (July 1953, retroactive)",
+  "debut_year": 1973,
+  "teams": [
+   {
+    "target": "Howling Commandos",
+    "label": "Howling Commandos"
+   }
+  ],
+  "partners": [],
+  "aliases": [],
+  "real_name": "Simon William Garth",
+  "creators": [
+   "Atlas:",
+   "Stan Lee",
+   "Bill Everett",
+   "Marvel:",
+   "Roy Thomas",
+   "Steve Gerber",
+   "John Buscema",
+   "Tom Palmer"
+  ],
+  "hero": true,
+  "villain": false
+ }
+}

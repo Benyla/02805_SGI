@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 1 · Return to Sender</title>
+<meta name="description" content="Every Marvel wiki-link is a letter from one page to another. Where on the page is it written, and does that decide whether it gets answered? Plus: re-deriving the course snapshot from the Wikipedia API.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gonuts.css">
+<style>
+  /* Week 1 is the post office: kraft paper, airmail stripes, typewriter
+     addresses, postmarks. Answered letters are blue, unanswered red. */
+  :root{
+    --kraft:#ece1c9; --kraft-2:#e2d3b3; --paper:#fbf7ee; --ink:#20232a; --ink-soft:#4b4f58; --ink-faint:#80786a;
+    --air-red:#c8322b; --air-blue:#1e4a9c; --stamp:#2f6b4f; --post:#6a3d8f;
+    --lead:#c8322b; --body:#1e4a9c; --infobox:#2f6b4f; --seealso:#b58a1b; --gone:#9a8f7c;
+    --type:"Special Elite", "Courier Prime", monospace; --mono:"Courier Prime", ui-monospace, monospace; --sans:"Work Sans", system-ui, sans-serif;
+    --gn-bar-bg: rgba(32,35,42,.94); --gn-bar-accent:#ffd27a;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:60px; }
+  body{ margin:0; color:var(--ink); font:18px/1.62 var(--sans); background:var(--kraft);
+    background-image: repeating-linear-gradient(115deg, rgba(0,0,0,.015) 0 2px, transparent 2px 7px); }
+  a{ color:var(--air-blue); } a:hover{ color:var(--air-red); }
+  :focus-visible{ outline:3px solid var(--air-blue); outline-offset:2px; }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 16px; }
+  h1,h2,h3{ margin:0; line-height:1.12; }
+  h2{ font:400 clamp(26px, 4vw, 36px)/1.15 var(--type); }
+  p{ margin:.65rem 0; }
+  .muted{ color:var(--ink-faint); }
+  code{ font:15px var(--mono); background:var(--kraft-2); padding:1px 4px; }
+  .airmail{ border:12px solid transparent; border-image: repeating-linear-gradient(45deg, var(--air-red) 0 14px, #fff 14px 22px, var(--air-blue) 22px 36px, #fff 36px 44px) 12; }
+
+  .envelope{ position:relative; background:var(--paper); margin:30px 0 10px; padding:34px 30px 26px; box-shadow:0 10px 30px rgba(60,40,10,.15); }
+  @media (max-width:640px){ .envelope{ padding:22px 16px 18px; } }
+  .stamp{ position:absolute; right:22px; top:22px; width:92px; height:110px; background:var(--stamp); color:#f4efe3; display:grid; place-items:center;
+    text-align:center; font:700 13px/1.1 var(--mono); padding:8px; outline:3px dotted var(--paper); outline-offset:-6px; transform:rotate(4deg); }
+  .stamp b{ display:block; font:400 34px var(--type); }
+  @media (max-width:640px){ .stamp{ width:78px; height:88px; right:10px; top:10px; font-size:10px; } .stamp b{ font-size:20px; } .envelope .to{ padding-right:84px; } }
+  .postmark{ position:absolute; right:110px; top:24px; width:110px; height:110px; border:3px double rgba(106,61,143,.6); border-radius:50%; color:rgba(106,61,143,.75);
+    display:grid; place-items:center; text-align:center; font:700 11px/1.2 var(--mono); transform:rotate(-12deg); }
+  @media (max-width:760px){ .postmark{ display:none; } }
+  .to{ font:400 15px var(--mono); color:var(--ink-faint); text-transform:uppercase; letter-spacing:.14em; }
+  h1{ font:400 clamp(44px, 9vw, 92px)/1 var(--type); margin:12px 0 10px; max-width:75%; }
+  .lede{ font-size:21px; max-width:720px; }
+  .stats{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; margin-top:18px; }
+  @media (max-width:700px){ .stats{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  .stats div{ border:2px dashed var(--ink-faint); padding:10px 12px; }
+  .stats b{ display:block; font:400 30px var(--type); }
+  .stats span{ font:13px var(--mono); color:var(--ink-soft); }
+
+  section.letter{ background:var(--paper); margin:30px 0; padding:26px 28px 18px; box-shadow:0 6px 18px rgba(60,40,10,.1); border-top:6px solid var(--air-blue); }
+  section.letter:nth-of-type(even){ border-top-color:var(--air-red); }
+  @media (max-width:640px){ section.letter{ padding:18px 14px 14px; } }
+  .no{ font:700 13px var(--mono); letter-spacing:.2em; color:var(--ink-faint); }
+  .slip{ margin-top:16px; background:#fff8d8; border:1px solid #e6d58a; padding:10px 14px; font:15px/1.55 var(--mono); transform:rotate(-.3deg); box-shadow:2px 3px 0 rgba(0,0,0,.05); }
+  .slip b.t{ text-transform:uppercase; letter-spacing:.12em; margin-right:6px; }
+  figure{ margin:14px 0 6px; }
+  figure svg{ display:block; width:100%; height:auto; overflow:visible; }
+  figcaption{ font:14px/1.5 var(--mono); color:var(--ink-soft); }
+  .axis text{ font:13px var(--mono); fill:var(--ink-soft); }
+  .axis path, .axis line{ stroke:var(--ink-faint); }
+  .key{ display:flex; flex-wrap:wrap; gap:4px 16px; font:14px var(--mono); margin:6px 0; }
+  .key span::before{ content:""; display:inline-block; width:12px; height:12px; margin-right:6px; background:var(--c); vertical-align:-1px; }
+
+  .controls{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; font:15px var(--mono); margin:10px 0; }
+  select{ font:15px var(--mono); padding:5px 8px; border:2px solid var(--ink); background:#fff; max-width:100%; }
+  .mailbag{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media (max-width:760px){ .mailbag{ grid-template-columns:1fr; } }
+  .bag h3{ font:700 15px var(--mono); text-transform:uppercase; letter-spacing:.14em; margin-bottom:8px; }
+  .mail{ display:flex; flex-wrap:wrap; gap:6px; max-height:330px; overflow:auto; padding:4px; }
+  .env{ position:relative; font:13px/1.2 var(--mono); padding:7px 26px 7px 9px; background:#fffdf7; border:1px solid #d8ccb3; border-left:5px solid var(--c); cursor:default; }
+  .env.r::after{ content:"✓"; position:absolute; right:7px; top:5px; color:var(--air-blue); font-weight:700; }
+  .env.u::after{ content:"✕"; position:absolute; right:7px; top:5px; color:var(--air-red); font-weight:700; }
+  .env.u{ opacity:.8; }
+  .verdict{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; margin-top:12px; }
+  @media (max-width:820px){ .verdict{ grid-template-columns:1fr; } }
+  .verdict div{ border:2px solid var(--ink); padding:12px 14px; background:#fff; }
+  .verdict .pm{ display:inline-block; border:2px solid currentColor; border-radius:50%; padding:6px 10px; font:700 12px var(--mono); letter-spacing:.1em; transform:rotate(-8deg); }
+  .verdict h3{ font:400 21px var(--type); margin:8px 0 4px; }
+  table.t{ width:100%; border-collapse:collapse; font:14px var(--mono); }
+  table.t td, table.t th{ border-bottom:1px dashed #cdbf9f; padding:5px 6px; text-align:left; }
+  table.t td.n, table.t th.n{ text-align:right; }
+  .notes{ columns:2 320px; column-gap:30px; font-size:16px; }
+  .notes h3{ font:700 13px var(--mono); letter-spacing:.14em; text-transform:uppercase; margin:6px 0 2px; break-after:avoid; }
+  .notes p{ break-inside:avoid; margin-top:0; }
+  footer.end{ text-align:center; font:13px var(--mono); color:var(--ink-faint); padding:16px; }
+</style>
+</head>
+<body>
+<nav class="gn-bar" aria-label="Go Nuts">
+  <a class="gn-home" href="../index.html">Go Nuts</a>
+  <div class="gn-toc"><a href="#where">Where</a><a href="#answered">Answered</a><a href="#mailbag">Mailbag</a><a href="#check">Check the post</a><a href="#verdict">Verdict</a></div>
+  <span class="gn-week">Week 1 · Networks</span>
+</nav>
+
+<main class="wrap">
+  <header class="envelope airmail">
+    <div class="stamp"><div><b>303</b>superheroes<br>1¢</div></div>
+    <div class="postmark">WIKIPEDIA<br>26 AUG 2026<br>SNAPSHOT</div>
+    <div class="to">Go Nuts · week 1 · to: every Marvel page</div>
+    <h1>Return to Sender</h1>
+    <p class="lede">Every wiki-link is a letter from one page to another. Only <span data-v="stats.recip_share" data-fmt="pct"></span> of them get an answer. Does it matter <em>where on the page</em> the letter is written?</p>
+    <div class="stats">
+      <div><b data-v="stats.edges" data-fmt="int">…</b><span>letters sent (directed links)</span></div>
+      <div><b data-v="stats.recip_edges" data-fmt="int">…</b><span>answered (the link goes back)</span></div>
+      <div><b data-v="recip.lead.share" data-fmt="pct">…</b><span>answered, if written in the opening</span></div>
+      <div><b data-v="recip.body.share" data-fmt="pct">…</b><span>answered, if written further down</span></div>
+    </div>
+  </header>
+
+  <p>The course network has an arrow from A to B whenever A's Wikipedia article links to B's. Of the <span data-v="stats.pairs" data-fmt="int"></span> connected pairs only <span data-v="stats.recip_pairs" data-fmt="int"></span> link both ways. Most mail goes unanswered. We wanted to know which letters do get answered, and the first week's tools suggested a simple angle: directed links, in- and out-degree, and the snapshot itself. The plain-text network files can't tell us where a link sits on a page, so we went back to the source. We fetched every page's wikitext from the Wikipedia API, which is the course page's stretch goal, and stamped each of the <span data-v="stats.edges" data-fmt="int"></span> links with where it's written.</p>
+
+  <!-- ================================================= 1 -->
+  <section class="letter" id="where">
+    <div class="no">No. 1 · Sorting the mail</div>
+    <h2>Where is the letter written?</h2>
+    <p>We sorted every link into one of five places on the sender's page. Links are matched through Wikipedia's own <span data-v="stats.redirects" data-fmt="int"></span> redirects, so a link to "Spidey" counts as Spider-Man.</p>
+    <div class="key" id="key"></div>
+    <figure id="figWhere" aria-label="Number of links by where on the page they are written"></figure>
+    <p>Most of the mail is written in the body of the article. A smaller set, <span data-v="counts.lead" data-fmt="int"></span> links, is in the <b>lead</b>, the opening paragraphs where Wikipedia says who a character <em>is</em>. Only <span data-v="lead_stats.pages_with_lead_links"></span> of the 303 pages put another superhero in their lead at all. <span data-v="counts.gone" data-fmt="int"></span> links in the August snapshot are no longer written in today's page text. <span data-v="stats.template_only_today"></span> of them survive only in a navigation template. Section 4 explains where the rest went.</p>
+  </section>
+
+  <!-- ================================================= 2 -->
+  <section class="letter" id="answered">
+    <div class="no">No. 2 · Which letters get answered</div>
+    <h2>Write it in the opening, and you get a reply</h2>
+    <p>For each kind of link, here is how often the link goes back (B's page also links to A). Big pages link a lot and get linked a lot, so they'd return many links by accident. The tick shows what the degrees alone would predict: the chance that B links to A is roughly out-degree(B) × in-degree(A) / number of links, as in the configuration model.</p>
+    <figure id="figAnswered" aria-label="Share of links returned, by location on the page, against a degree-only expectation"></figure>
+    <figcaption>Bar: share of links returned. Tick: share expected from the two endpoints' degrees alone. Categories with fewer than 20 links are shown faded.</figcaption>
+    <p>A link written in the lead is returned <b data-v="recip.lead.share" data-fmt="pct"></b> of the time (<span data-v="recip.lead.returned"></span> of <span data-v="recip.lead.n"></span>), against <b data-v="recip.body.share" data-fmt="pct"></b> for a link in the body. Degrees can't explain this. They predict about <span data-v="recip.lead.expected" data-fmt="pct"></span> for lead links and <span data-v="recip.body.expected" data-fmt="pct"></span> for body links. Both kinds beat that, but the lead beats it <span data-v="recip.lead.ratio" data-fmt="x"></span> over, against <span data-v="recip.body.ratio" data-fmt="x"></span> for the body. In <span data-v="lead_stats.lead_lead_returned"></span> cases the reply is <em>also</em> in the lead: two pages that introduce themselves through each other.</p>
+    <div class="slip"><b class="t">What we checked:</b> could this be namesakes? Lead links often join two holders of one name, like Ghost Rider (Johnny Blaze) and the Ghost Rider page. These pairs make up <span data-v="recip.lead.namesake_share" data-fmt="pct"></span> of lead links and only <span data-v="recip.body.namesake_share" data-fmt="pct"></span> of body links. Leave them out, and lead links are still returned <span data-v="recip.lead.share_no_namesake" data-fmt="pct"></span> of the time against <span data-v="recip.body.share_no_namesake" data-fmt="pct"></span>. The lead is where a page names the characters that define it: a partner, a sibling, an original. That kind of relationship runs both ways.</div>
+    <h3 style="font:400 22px var(--type);margin-top:18px">Who is in everyone's opening?</h3>
+    <p>Spider-Man is named in <span data-v="lead_top.0.lead_in"></span> other characters' leads, more than the next three combined. His supporting cast (Black Cat, Mayday Parker, John Jameson), his rogues (Venom, Morbius) and his Spider-themed legacies (Silk, Scarlet Spider, Spider-Man Noir) all introduce themselves through him.</p>
+    <table class="t" id="leadTable"></table>
+  </section>
+
+  <!-- ================================================= 3 -->
+  <section class="letter" id="mailbag">
+    <div class="no">No. 3 · Open the mailbag</div>
+    <h2>Every letter, sent and received</h2>
+    <div class="controls"><label for="who">Character:</label><select id="who"></select></div>
+    <div class="key"><span style="--c:var(--lead)">lead</span><span style="--c:var(--body)">body</span><span style="--c:var(--infobox)">infobox</span><span style="--c:var(--seealso)">see also</span><span style="--c:var(--gone)">gone since August</span><span>✓ answered · ✕ unanswered</span></div>
+    <div class="mailbag">
+      <div class="bag"><h3>Outbox · <span id="outN"></span> letters</h3><div class="mail" id="outbox"></div></div>
+      <div class="bag"><h3>Inbox · <span id="inN"></span> letters</h3><div class="mail" id="inbox"></div></div>
+    </div>
+    <p class="muted" style="font-size:15px">Hubs aren't hubs because they write a lot. Spider-Man receives <span id="spIn"></span> letters and sends only <span id="spOut"></span>.</p>
+  </section>
+
+  <!-- ================================================= 4 -->
+  <section class="letter" id="check">
+    <div class="no">No. 4 · Checking the post</div>
+    <h2>Re-deriving the snapshot</h2>
+    <p>The course page's stretch goal asks you to re-derive a corner of the network from the Wikipedia API and check the snapshot. We did it two ways.</p>
+    <p><b>The snapshot's own revisions.</b> For <span data-v="drift.pages"></span> pages we fetched the exact revision live on the snapshot date. Parsing its wikitext recovers <b><span data-v="drift.course_edges_found"></span> of <span data-v="drift.course_edges"></span></b> course links from those pages, every one. The other way round, the <span data-v="drift.written_links"></span> links to our characters written in those revisions' text include <b><span data-v="drift.written_not_in_course"></span></b> that the course data lacks. On these pages the snapshot is exactly "links written in the article's own wikitext", nothing more and nothing less.</p>
+    <p><b>Navigation templates are left out.</b> Most Marvel pages end with navigation boxes ("Avengers characters", "X-Men characters") that link to dozens of other characters. Those links are on the rendered page but not in the snapshot. Counting them would add <span data-v="stats.new_nav" data-fmt="int"></span> links and make the network <span data-v="stats.nav_multiplier" data-fmt="x"></span> as dense. Every degree in week 1 depends on that crawling decision. We checked it against rendered HTML for <span data-v="html_check.pages"></span> pages, and all <span data-v="html_check.prose_confirmed"></span> prose links we classified are in the article text above the navboxes.</p>
+    <p><b>Drift since August: addressee unknown.</b> Of the <span data-v="stats.edges" data-fmt="int"></span> snapshot links, <span data-v="stats.written_today" data-fmt="int"></span> are still written in today's page text, <span data-v="stats.template_only_today"></span> survive only inside a navigation template, and <span data-v="stats.vanished"></span> have vanished completely. The biggest change isn't edited links but deleted pages. <b><span data-v="merged_stats.pages"></span> of the 303 characters no longer have an article.</b> Their titles now redirect into a team article or a "List of Marvel Comics characters" page, several after a deletion discussion. The whole Strikeforce: Morituri team was folded into one article. These pages account for <span data-v="merged_stats.gone_from_merged"></span> of the <span data-v="counts.gone"></span> links no longer in the text. The other <span data-v="merged_stats.gone_removed"></span> were edited out of pages that still exist, and only <span data-v="stats.new_prose"></span> new links between our characters have appeared. That's why the course freezes a snapshot.</p>
+    <table class="t" id="mergedTable"></table>
+    <div class="slip"><b class="t">What we checked:</b> we searched today's wikitext of the sender for the target's title and all its redirects. Gone links from surviving pages mostly lost the target entirely, while a few still name it without linking (the Phoenix Force page still mentions the Scarlet Witch). On the <span data-v="drift.pages"></span> pages where we have both revisions, <span data-v="drift.removed"></span> links disappeared and none were added. Gone links are returned <span data-v="recip.gone.share" data-fmt="pct"></span> of the time, about as often as body links, so losing them doesn't bias the lead comparison.</div>
+  </section>
+
+  <!-- ================================================= verdict -->
+  <section class="letter" id="verdict">
+    <div class="no">Delivered</div>
+    <h2>What the mail tells us</h2>
+    <div class="verdict">
+      <div style="color:var(--lead)"><span class="pm">FIRST CLASS</span><h3 style="color:var(--ink)">Lead letters get answered</h3><p style="color:var(--ink)"><span data-v="recip.lead.share" data-fmt="pct"></span> returned, against <span data-v="recip.body.share" data-fmt="pct"></span> from the body. This holds with namesakes removed and is far above what degrees predict.</p></div>
+      <div style="color:var(--body)"><span class="pm">BULK MAIL</span><h3 style="color:var(--ink)">The body is most of the network</h3><p style="color:var(--ink)"><span data-v="counts.body" data-fmt="int"></span> of <span data-v="stats.edges" data-fmt="int"></span> links, and mostly one-way: a page mentions a guest star who never mentions it back.</p></div>
+      <div style="color:var(--post)"><span class="pm">POSTMASTER</span><h3 style="color:var(--ink)">The snapshot is prose only</h3><p style="color:var(--ink)">On every page we could check, the snapshot is exactly the article wikitext's links. Navboxes would make it <span data-v="stats.nav_multiplier" data-fmt="x"></span> as dense.</p></div>
+    </div>
+    <h3 style="font:400 22px var(--type);margin-top:20px">What surprised us</h3>
+    <p>We expected navigation templates to be behind the reciprocity, since a navbox is symmetric by construction. The crawl had already thrown them out. What's left is mail written by hand, and the hand-written letters that get answered are the ones in the first paragraph.</p>
+    <div class="notes">
+      <h3>Limitation</h3>
+      <p>Link locations come from today's wikitext (December 2026), because the API's rate limits made fetching 303 old revisions impractical. We checked the snapshot revision on <span data-v="drift.pages"></span> pages, but the lead/body split of the other pages could have changed since August. "Returned" also only means a link exists the other way, not that the two links describe the same relationship.</p>
+      <h3>Data</h3>
+      <p>The course's frozen week-1 network (303 characters, <span data-v="stats.edges" data-fmt="int"></span> links, 26 August 2026). Wikitext, templates and redirects come from the Wikipedia API (batched queries).</p>
+      <h3>Reproduce</h3>
+      <p><code>python docs/GoNuts/tools/fetch_wikitext.py</code> (about 10 minutes under rate limits), then <code>python docs/GoNuts/week1/build.py</code>, which writes <code>week1/sender.json</code>. <code>week1/crawl.py</code> fetched the rendered HTML used for the navbox check.</p>
+      <h3>AI use</h3>
+      <p>Drafted with an AI assistant. Every number is bound from the JSON. Smaller AI models reviewed the scope, the numbers and the page.</p>
+    </div>
+  </section>
+</main>
+<nav class="gn-pager" aria-label="Weeks">
+  <a href="../index.html">‹ All Go Nuts posts</a>
+  <a class="gn-next" href="week2.html">Week 2 · Old Money ›</a>
+</nav>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/gonuts.js"></script>
+<script src="../assets/week1.js"></script>
+</body>
+</html>

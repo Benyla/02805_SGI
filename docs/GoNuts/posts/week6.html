@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 6 · Written Differently</title>
+<meta name="description" content="Does Wikipedia write Marvel's women through their relationships and its men through their fights? Term contrasts, a relationship index with controls, and a Word2Vec gender axis.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🥜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Franklin:wght@400;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/gonuts.css">
+<style>
+  /* Week 6 is a broadsheet: newsprint, hairline rules, a masthead, columns and
+     an editor's red pen for "what we checked". Women's side = plum, men's = teal;
+     relationship words = plum ink, combat words = teal ink. */
+  :root{
+    --paper:#f6f1e7; --paper-2:#ece4d3; --ink:#1b1a17; --ink-soft:#4a463e; --ink-faint:#7b756a;
+    --rule:#1b1a17; --hair:#cfc6b4;
+    --w:#8e2c6f; --w-soft:#ecd3e3; --m:#16737a; --m-soft:#cde6e6; --pen:#c4261d; --neutral:#9a9387;
+    --head:"Playfair Display", Georgia, serif; --body:"Source Serif 4", Georgia, serif;
+    --sans:"Libre Franklin", system-ui, sans-serif; --mono:"IBM Plex Mono", ui-monospace, monospace;
+    --gn-bar-bg: rgba(27,26,23,.94); --gn-bar-accent:#f0c2dc;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:60px; }
+  body{ margin:0; background:var(--paper); color:var(--ink); font:18px/1.62 var(--body); }
+  a{ color:var(--w); } a:hover{ color:var(--pen); }
+  :focus-visible{ outline:2px solid var(--pen); outline-offset:2px; }
+  .wrap{ max-width:1080px; margin:0 auto; padding:0 16px; }
+  h1,h2,h3{ font-family:var(--head); margin:0; line-height:1.08; }
+  p{ margin:.7rem 0; }
+  .muted{ color:var(--ink-faint); }
+  code{ font:14px var(--mono); background:var(--paper-2); padding:1px 4px; }
+
+  /* masthead */
+  .mast{ text-align:center; padding:26px 0 10px; border-bottom:4px double var(--rule); }
+  .mast .ear{ display:flex; justify-content:space-between; gap:10px; font:600 12px/1.3 var(--sans); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); flex-wrap:wrap; }
+  .mast .name{ font:900 clamp(40px, 9vw, 92px)/1 var(--head); letter-spacing:-.01em; margin:10px 0 6px; }
+  .mast .dateline{ display:flex; justify-content:center; gap:18px; flex-wrap:wrap; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:5px 0; font:600 12px var(--sans); letter-spacing:.1em; text-transform:uppercase; }
+  .lead{ display:grid; grid-template-columns:2fr 1fr; gap:28px; padding:22px 0 8px; border-bottom:1px solid var(--rule); }
+  @media (max-width:820px){ .lead{ grid-template-columns:1fr; } }
+  .lead h1{ font-size:clamp(34px, 5.6vw, 58px); font-weight:900; }
+  .deck{ font:italic 600 clamp(19px, 2.4vw, 23px)/1.35 var(--body); color:var(--ink-soft); margin:12px 0; }
+  .byline{ font:600 13px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint); }
+  .dropcap::first-letter{ float:left; font:900 74px/0.85 var(--head); padding:6px 8px 0 0; color:var(--w); }
+  .sidebar{ border-left:1px solid var(--rule); padding-left:20px; }
+  @media (max-width:820px){ .sidebar{ border-left:none; padding-left:0; border-top:1px solid var(--rule); padding-top:14px; } }
+  .sidebar h3{ font:800 14px var(--sans); letter-spacing:.12em; text-transform:uppercase; margin-bottom:8px; }
+  .fig-num{ font:900 54px/1 var(--head); color:var(--w); }
+  .fig-num.m{ color:var(--m); }
+  .kpi{ margin:10px 0 14px; }
+  .kpi .cap{ display:block; font:14px/1.35 var(--sans); color:var(--ink-soft); }
+
+  /* sections */
+  section.story{ padding:26px 0 10px; border-bottom:1px solid var(--rule); }
+  .kicker{ font:800 12px var(--sans); letter-spacing:.16em; text-transform:uppercase; color:var(--pen); }
+  section.story h2{ font-size:clamp(28px, 4.2vw, 42px); font-weight:900; margin:6px 0 10px; }
+  .cols{ columns:2 340px; column-gap:32px; column-rule:1px solid var(--hair); }
+  .cols p{ margin-top:0; }
+  .pen{ position:relative; margin:18px 0 8px; padding:12px 14px 12px 16px; border:1.5px solid var(--pen); color:#3a1512;
+    background:linear-gradient(transparent, transparent), repeating-linear-gradient(0deg, transparent 0 27px, rgba(196,38,29,.07) 27px 28px);
+    font:16px/1.55 var(--body); transform:rotate(-.25deg); }
+  .pen b.t{ font:700 italic 18px var(--head); color:var(--pen); margin-right:6px; }
+  .tag{ display:inline-block; font:600 12px var(--sans); padding:0 6px; border-radius:2px; }
+  .tag.w{ background:var(--w-soft); color:var(--w); } .tag.m{ background:var(--m-soft); color:var(--m); }
+  .tag.r{ background:var(--w); color:#fff; } .tag.c{ background:var(--m); color:#fff; }
+
+  figure{ margin:16px 0 8px; }
+  figure svg{ display:block; width:100%; height:auto; overflow:visible; }
+  figcaption{ font:14px/1.45 var(--sans); color:var(--ink-soft); border-top:1px solid var(--hair); padding-top:6px; margin-top:6px; }
+  figcaption b{ color:var(--ink); }
+  .axis text{ font:12px var(--sans); fill:var(--ink-soft); }
+  .axis path, .axis line{ stroke:var(--ink-faint); }
+  .controls{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; font:14px var(--sans); margin:8px 0; }
+  .controls button, .controls input{ font:600 14px var(--sans); border:1px solid var(--rule); background:#fff; padding:5px 10px; cursor:pointer; color:var(--ink); }
+  .controls button[aria-pressed=true]{ background:var(--ink); color:var(--paper); }
+  .controls input{ cursor:text; min-width:0; width:200px; max-width:100%; }
+
+  .wordcard{ border:1px solid var(--rule); background:#fffdf8; padding:12px 14px; min-height:120px; font-size:16px; }
+  .wordcard h4{ margin:0 0 4px; font:900 26px var(--head); }
+  .wordcard .ex{ font-size:15px; border-left:3px solid var(--hair); padding-left:10px; margin:6px 0; color:var(--ink-soft); }
+  .two{ display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  @media (max-width:760px){ .two{ grid-template-columns:1fr; } }
+  .list{ font:15px/1.6 var(--sans); }
+  .list li{ margin:0; }
+  table.t{ border-collapse:collapse; width:100%; font:15px var(--sans); margin-top:6px; }
+  table.t th, table.t td{ padding:5px 6px; border-bottom:1px solid var(--hair); text-align:right; }
+  table.t th:first-child, table.t td:first-child{ text-align:left; }
+  table.t th{ font-weight:800; border-bottom:1.5px solid var(--rule); }
+
+  .verdict{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:0; border-top:4px double var(--rule); border-bottom:4px double var(--rule); margin:18px 0; }
+  @media (max-width:820px){ .verdict{ grid-template-columns:1fr; } }
+  .verdict > div{ padding:14px 16px; border-right:1px solid var(--rule); }
+  .verdict > div:last-child{ border-right:none; }
+  @media (max-width:820px){ .verdict > div{ border-right:none; border-bottom:1px solid var(--rule); } }
+  .verdict h3{ font-size:22px; margin:4px 0 6px; }
+  .notes{ columns:2 320px; column-gap:32px; font-size:16px; }
+  .notes h3{ font:800 14px var(--sans); letter-spacing:.12em; text-transform:uppercase; margin:6px 0 4px; break-after:avoid; }
+  .notes p{ break-inside:avoid; margin-top:0; }
+  footer.end{ text-align:center; font:13px var(--sans); color:var(--ink-faint); padding:16px; }
+</style>
+</head>
+<body>
+<nav class="gn-bar" aria-label="Go Nuts">
+  <a class="gn-home" href="../index.html">Go Nuts</a>
+  <div class="gn-toc"><a href="#who">Who</a><a href="#words">Words</a><a href="#index">Index</a><a href="#space">Space</a><a href="#verdict">Verdict</a></div>
+  <span class="gn-week">Week 6 · Language II</span>
+</nav>
+
+<main class="wrap">
+  <header class="mast">
+    <div class="ear"><span>Vol. 6 · From counts to meaning</span><span>Price: one term-document matrix</span></div>
+    <div class="name">The Wiki Ledger</div>
+    <div class="dateline"><span>303 pages</span><span>4.4 million characters</span><span>Late edition</span></div>
+  </header>
+
+  <div class="lead">
+    <div>
+      <h1>Written Differently</h1>
+      <p class="deck">Wikipedia describes Marvel's men by what they fight. Does it describe Marvel's women by whom they love?</p>
+      <p class="byline">Go Nuts · Week 6 · three representations, one question</p>
+      <p class="dropcap">Critics have long argued that comics introduce women as somebody's girlfriend, wife or sister, and of naming them after a man: She-Hulk, Spider-Woman, Ms. Marvel. Wikipedia is supposed to be neutral, but it summarises the comics and their critics. So the question is whether the encyclopedia passes the habit on. We read the 303 superhero pages three ways from this week's toolbox. First, which words separate women's pages from men's (a term contrast). Second, how much of each page's vocabulary is about relationships rather than combat, with controls for team and page length. Third, where those words sit in a word-embedding space trained on the pages themselves.</p>
+    </div>
+    <aside class="sidebar">
+      <h3>The numbers</h3>
+      <div class="kpi"><div class="fig-num" data-v="stats.women">…</div><span class="cap">women among the characters (pronouns, then Wikidata)</span></div>
+      <div class="kpi"><div class="fig-num m" data-v="stats.men">…</div><span class="cap">men</span></div>
+      <div class="kpi"><div class="fig-num" data-v="marked.W_female" data-fmt="pct">…</div><span class="cap">of women's pages use the word "female". Of men's pages, <b data-v="marked.M_male" data-fmt="pct"></b> use "male".</span></div>
+    </aside>
+  </div>
+
+  <!-- ================================================= 1 -->
+  <section class="story" id="who">
+    <div class="kicker">1 · Who is she?</div>
+    <h2>Gender from the page's own pronouns</h2>
+    <div class="cols">
+      <p>A character counts as a woman when at least 70% of the gendered pronouns on her page are <i>she/her/hers/herself</i>, out of at least ten. The same rule with <i>he/him/his/himself</i> marks a man. That settles <span data-v="stats.pron_decided"></span> pages. Wikidata records a gender for <span data-v="stats.wd_with_gender"></span> of the 303 characters, and where both sources have an answer they agree <b data-v="stats.wd_agree"></b> times out of <b data-v="stats.wd_checked"></b>.</p>
+      <p>Some women's pages miss the 70% bar because they're full of men: Shuri's page has 38 male pronouns against 65 female ones, mostly about T'Challa, and Mayday Parker's has many about her father, Peter. For these, <span data-v="stats.wd_filled"></span> characters in all, we take Wikidata's answer. That gives <b data-v="stats.women"></b> women and <b data-v="stats.men"></b> men. Of the <span data-v="stats.decided"></span> characters with a gender, <span data-v="stats.women_share" data-fmt="pct"></span> are women. <b data-v="stats.undecided"></b> stay undecided: teams and duos (Cloak and Dagger, the Union), mantles held by several people (Captain Marvel, Hawkeye, Ronin, White Tiger) and Devil Dinosaur.</p>
+    </div>
+    <div class="pen"><b class="t">What we checked:</b> the single disagreement is <span id="disagree"></span>. Wikidata says female. The page uses "he" <span id="disM"></span> times against <span id="disF"></span> "she", and describes Elton T. Morrow, a man. The pronouns are right and Wikidata is wrong. We kept pronouns as the first source because they cover more characters. The 189-of-190 agreement only covers pages the pronoun rule could already decide. For the <span data-v="stats.wd_filled"></span> hard cases filled from Wikidata (<span id="filled"></span>) we have one source, not two.</div>
+  </section>
+
+  <!-- ================================================= 2 -->
+  <section class="story" id="words">
+    <div class="kicker">2 · Term contrast</div>
+    <h2>The words that separate her page from his</h2>
+    <p>For every word we compare how often it appears on women's pages and on men's pages, using the log-odds ratio with an informative Dirichlet prior (Monroe, Colaresi &amp; Quinn, 2008). That's the statistic behind Scattertext. The <i>z</i>-score puts words that are rare and words that are everywhere on the same footing. Names are removed first: any word capitalised in more than 80% of its uses (<span data-v="stats.names_filtered" data-fmt="int"></span> of them), along with every character name, stopword and pronoun. Click a word to read it in context.</p>
+    <div class="controls" role="group" aria-label="highlight">
+      <span>Highlight:</span>
+      <button data-hl="rel" aria-pressed="true">relationship words</button>
+      <button data-hl="cmb" aria-pressed="true">combat words</button>
+      <input type="search" id="wq" placeholder="find a word…" aria-label="find a word">
+    </div>
+    <figure id="figWords" aria-label="Scatter of words: frequency against log-odds z-score, women's side up, men's side down"></figure>
+    <figcaption><b>Up = more typical of women's pages, down = of men's pages.</b> Horizontal: how common the word is overall (log scale). Words in <span class="tag r">plum</span> are on our relationship list, words in <span class="tag c">teal</span> on our combat list. Grey words are on neither list.</figcaption>
+    <div class="two" style="margin-top:14px">
+      <div class="wordcard" id="wordcard"><span class="muted">Click a word in the figure.</span></div>
+      <div>
+        <p style="margin-top:0">The term contrast supports the relationship story only weakly. Of the 30 most typical words on each side, <b data-v="mix_top30.f.rel"></b> on the women's side are relationship words (<i>daughter, relationship, husband, love</i>) and <b data-v="mix_top30.f.cmb"></b> are combat words. On the men's side it's <b data-v="mix_top30.m.rel"></b> relationship word (<i>son</i>) and <b data-v="mix_top30.m.cmb"></b> combat words. The men's list reads like an armoury crossed with a bestiary: <span id="topM"></span>.</p>
+        <p>The women's list has a louder signal, and it isn't romance. Its top words are <span id="topF"></span>. Two things stand out. Women's powers are written as powers of the <i>mind</i> (telepathy, psychic, telekinetic). And women's pages are full of <i>rankings</i>.</p>
+      </div>
+    </div>
+    <div class="pen"><b class="t">What we checked:</b> we read the sentences behind the top word, "female". It comes from the reception sections: <span id="rankEx"></span>. <b data-v="marked.W_ranked_as_woman" data-fmt="pct"></b> of women's pages put her on a list of the best <i>female</i> characters, heroines or women. Men are ranked too, but as characters, not as men. Gender is a topic on her page and not on his.</div>
+  </section>
+
+  <!-- ================================================= 3 -->
+  <section class="story" id="index">
+    <div class="kicker">3 · One number per page</div>
+    <h2>Relationships or combat?</h2>
+    <div class="cols">
+      <p>For each page, count the words from a relationship list (<span data-v="stats.n_rel_neutral"></span> words: <i>married, love, romance, family, parents, children…</i>) and from a combat list (<span data-v="params.n_cmb_words"></span> words: <i>fought, battle, armor, weapon, killed…</i>). Neither list contains a pronoun or a gendered noun. <i>Wife, husband, mother</i> and <i>sister</i> are left out on purpose, because they partly track the character's own gender: a woman's page says "her husband", a man's page "his wife". The <b>relationship index</b> is relationship ÷ (relationship + combat). It's 0 for a page that is all fights and 1 for a page that is all family.</p>
+      <p>The average woman's page scores <b data-v="stats.mean_W" data-fmt="f2"></b> and the average man's <b data-v="stats.mean_M" data-fmt="f2"></b>, a gap of <b data-v="stats.gap" data-fmt="f2"></b>. It doesn't hinge on our word choices. Putting the gendered kin words back gives <span data-v="variants.with_gendered_kin.gap" data-fmt="f2"></span>. Romance words alone give <span data-v="variants.romance_only.gap" data-fmt="f2"></span>. Dropping ambiguous words like <i>son, birth, shield</i> and <i>mission</i> gives <span data-v="variants.no_ambiguous.gap" data-fmt="f2"></span>. Dropping any single word keeps it between <span data-v="variants.drop_one_min.gap" data-fmt="f2"></span> and <span data-v="variants.drop_one_max.gap" data-fmt="f2"></span>. To test it we shuffled the gender labels <span data-v="params.perm" data-fmt="int"></span> times three ways. Freely, the gap never got that large (p <span data-v="tests.plain.p" data-fmt="p"></span>, the smallest p that many shuffles can show). Only <em>within</em> each Louvain community, which means comparing women to men in the same corner of the network (p <span data-v="tests.community.p" data-fmt="p"></span>). Only within the same page-length third, because women's pages are actually <em>longer</em> (median <span data-v="stats.len_W" data-fmt="int"></span> vs <span data-v="stats.len_M" data-fmt="int"></span> words) (p <span data-v="tests.length.p" data-fmt="p"></span>).</p>
+    </div>
+    <figure id="figIndex" aria-label="Relationship index for every character, women and men"></figure>
+    <figcaption><b>Every dot is a character.</b> The vertical bar marks the group mean. Hover to see who's who and their counts.</figcaption>
+    <h3 style="font-size:24px;margin:22px 0 4px">Inside the same team</h3>
+    <p>Here are the communities with at least three women and three men, each named after its best-connected member. In all but one of them, women's pages lean more towards relationships than the men's pages beside them.</p>
+    <figure id="figComm" aria-label="Relationship index of women and men inside each network community"></figure>
+    <div class="pen"><b class="t">What we checked:</b> words on the relationship list can be about plot, not character. "Mother" might be a villain's codename, and "Sister" a title. So we read the extremes. The highest-scoring men are <span id="highM"></span>. Their pages really are about marriages, twins, siblings and parents: Quicksilver's twin and his marriage to Crystal, the Summers family around Cyclops. The lowest-scoring women are <span id="lowW"></span>. These are short pages about minor team members that list fights and almost nothing else. The index measures what a page talks about, which is what we wanted. It doesn't measure how good or bad any portrayal is.</div>
+  </section>
+
+  <!-- ================================================= 4 -->
+  <section class="story" id="space">
+    <div class="kicker">4 · Word embeddings</div>
+    <h2>Where love sits on the she–he axis</h2>
+    <p>Train Word2Vec on the Marvel pages themselves (<span data-v="params.w2v"></span>). Build a <i>she–he direction</i> by averaging <span data-v="params.n_pairs"></span> difference vectors: she − he, her − his, woman − man, sister − brother, queen − king… Then project the relationship and combat words onto that direction, in the style of Kozlowski, Taddy &amp; Evans (2019): <span data-v="stats.w2v_n_rel"></span> relationship words and <span data-v="stats.w2v_n_cmb"></span> combat words, which are the ones frequent enough to get a vector. Gendered words like wife, mother and sister are left out, so the axis can't simply find itself. This is the same kind of measurement as the course's note that GloVe puts female pronouns near family and love, but here the embedding is learnt from the Marvel pages alone.</p>
+    <figure id="figAxis" aria-label="Relationship and combat words projected on the she–he axis of a Word2Vec model"></figure>
+    <figcaption><b>Left = closer to "he", right = closer to "she".</b> Every dot is a word from our lists, at its position averaged over five training seeds. The black bar marks each list's mean. Hover a dot for the word and its spread across seeds.</figcaption>
+    <p>Relationship words sit on the "she" side (mean <span data-v="stats.w2v_rel_mean" data-fmt="sign2"></span>) and combat words sit near zero or on the "he" side (mean <span data-v="stats.w2v_cmb_mean" data-fmt="sign2"></span>). The gap is between <span data-v="stats.w2v_gap_min" data-fmt="f2"></span> and <span data-v="stats.w2v_gap_max" data-fmt="f2"></span> across five seeds, so it never flips. The embedding has learnt the same thing the counts showed. On these pages, <i>love</i>, <i>marriage</i> and <i>romance</i> occur in the same contexts as <i>she</i>, while <i>armor</i> and <i>weapons</i> occur with <i>he</i>.</p>
+    <div class="pen"><b class="t">What we checked:</b> one combat word lands far on the "she" side: <i>duel</i>. We read all <span data-v="stats.n_duel"></span> sentences that contain it. <span data-v="stats.n_duel_game"></span> are about the video game <i>Marvel Duel</i>, which we should have filtered. About half the rest are women's duels: Betsy Braddock's psychic duel, Emma Frost's telepathic one, and Storm challenging Callisto. The others are men's, such as Killmonger and T'Challa, and Ares and Hercules. Two of those women's duels are psychic, which fits section 2's finding about mind powers. Storm's and Mayday Parker's are not. The axis itself also matters, since 12 pairs include family words like mother/father. Using only the three pronoun pairs (she/he, her/his, herself/himself), the gap is <span data-v="stats.w2v_gap_pron_min" data-fmt="f2"></span>–<span data-v="stats.w2v_gap_pron_max" data-fmt="f2"></span>. We also retrained without the 30 longest pages, which could dominate the vocabulary. The gap is still <span data-v="stats.w2v_gap_short" data-fmt="f2"></span>. With only <span data-v="stats.women"></span> women's pages, the "she" side of this space is built from far less text than the "he" side, so single word positions are noisy. Only the gap between the two lists is stable.</div>
+  </section>
+
+  <!-- ================================================= verdict -->
+  <section class="story" id="verdict">
+    <div class="kicker">The verdict</div>
+    <h2>Yes, but the loudest difference is the word "female"</h2>
+    <div class="verdict">
+      <div><span class="tag r">term contrast</span><h3>Different words</h3><p>Women's pages are typified by the word "female", by rankings and by mind powers, and only then by relationships. Men's pages are typified by armour, suits, shields, the military and monsters.</p></div>
+      <div><span class="tag r">relationship index</span><h3>Different balance</h3><p>Women's pages lean towards relationships by <span data-v="stats.gap" data-fmt="f2"></span> on a 0–1 scale. This holds at equal page length and in six of the seven communities with enough women to compare.</p></div>
+      <div><span class="tag r">Word2Vec</span><h3>Different neighbourhood</h3><p>In a space learnt from the pages, relationship words lean towards "she" and combat words towards "he". The gap holds in every seed and with a pronoun-only axis.</p></div>
+    </div>
+    <h3 style="font-size:24px">What surprised us</h3>
+    <p>We came looking for girlfriends and found rankings. The strongest marker of a woman's page isn't a relationship word. It's "female", because critics rank her <em>as a woman</em> ("7 Best Female Characters from the Spider-Man Multiverse") while men are ranked as heroes. We compare "female" with "male" rather than "woman" with "man", because "man" is inside many heroes' names (Spider-Man, Iron Man, Ant-Man). That's consistent with men being the default and women the marked category, even in an encyclopedia, though a count of two words can only suggest it.</p>
+    <div class="notes">
+      <h3>Limitation</h3>
+      <p>The page mixes in-universe biography with publication history and reception, and we treat it as one document. The gap could come from how the comics wrote these women, from how critics wrote about them, or from how Wikipedia's editors summarised both. We can't tell these apart without splitting the pages by section. There are only <span data-v="stats.women"></span> women's pages, so per-community comparisons rest on 3–13 women each. The word lists are ours, and the sensitivity checks above vary them but don't replace them. Gender is binary here, by construction of the pronoun rule.</p>
+      <h3>Data</h3>
+      <p>The course's 303 Marvel pages (frozen August 2026) and Wikidata P21 for the check. Our word lists are printed in <code>week6/written.json</code> under <code>lexicon</code>.</p>
+      <h3>Reproduce</h3>
+      <p><code>python docs/GoNuts/week6/build.py</code> takes about 90 s, mostly Word2Vec, and writes <code>week6/written.json</code>. Every number on this page is filled in from that file.</p>
+      <h3>AI use</h3>
+      <p>The analysis code and text were drafted with an AI assistant and checked against the JSON and the underlying sentences. Smaller AI models reviewed the scope and audited the numbers.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="gn-pager" aria-label="Weeks">
+  <a href="week5.html">‹ Week 5 · Frenemies</a>
+  <a class="gn-next" href="week7.html">Week 7 · The Shadow Network ›</a>
+</nav>
+<footer class="end">Go Nuts · 02805 Social Graphs and Interactions · Bertram, August &amp; Saxe</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/gonuts.js"></script>
+<script src="../assets/week6.js"></script>
+</body>
+</html>
